@@ -5,57 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - Jewell
-  server: game.celvixo.ir
+  server: tr.subscriptionservice.ir
   udp: true
-  port: 2087
-  type: vless
-  uuid: 6c645e26-b26b-4981-75ec-eeebe1c7de2e
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
-- name: 🇹🇷 土耳其 (Turkey) 02 R43 - Jewell
-  server: trn19.mobileemdad.top
-  udp: true
-  port: 443
-  type: vless
-  uuid: a49844f1-3e0e-46b9-a156-d2343a001ece
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    short-id: cbe2503ffd040d
-  servername: delivery.mp.microsoft.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 03 R43 - Jewell
-  server: trn32.mobileemdad.top
-  udp: true
-  port: 443
-  type: vless
-  uuid: a49844f1-3e0e-46b9-a156-d2343a001ece
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    short-id: 08
-  servername: delivery.mp.microsoft.com
-  client-fingerprint: ios
+  port: 2089
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Jewell
-  - 🇹🇷 土耳其 (Turkey) 02 R43 - Jewell
-  - 🇹🇷 土耳其 (Turkey) 03 R43 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Jewell
-  - 🇹🇷 土耳其 (Turkey) 02 R43 - Jewell
-  - 🇹🇷 土耳其 (Turkey) 03 R43 - Jewell
 rules:
 - MATCH,PROXIES

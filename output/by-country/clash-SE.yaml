@@ -5,31 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Jewell
-  server: 2.26.124.209
+  server: 138.199.55.243
+  udp: true
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  server: 188.225.77.71
   udp: true
   port: 443
   type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
+  uuid: faf6b8af-e741-4ef5-b1e2-25a3f413cc8e
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
-    short-id: '54325343'
-  servername: gateway.icloud.com
+  servername: spb2.b2ai.top
+  skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
-  server: 138.124.86.230
+- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  server: ws.dhafhdtjdti.site
   udp: true
-  port: 48115
+  port: 2053
   type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
   tls: true
-  servername: 138-124-86-230.sslip.io
+  servername: ws.dhafhdtjdti.site
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 rules:
 - MATCH,PROXIES

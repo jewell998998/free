@@ -5,6 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - Jewell
+  server: 150.241.87.52
+  udp: true
+  port: 443
+  type: vless
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  servername: pl.galacticworld.online
+  client-fingerprint: qq
+- name: 🇵🇱 波兰 (Poland) 02 - Jewell
   server: 45.194.66.177
   udp: true
   port: 443
@@ -14,21 +26,8 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 02 - Jewell
-  server: 82.118.22.161
-  udp: true
-  port: 443
-  type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
-  client-fingerprint: random
 - name: 🇵🇱 波兰 (Poland) 03 - Jewell
-  server: 177.202.76.30
+  server: lesson14.schoolpizorbz.xyz
   udp: true
   port: 443
   type: vless
@@ -41,7 +40,20 @@ proxies:
   servername: lesson14.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 04 - Jewell
-  server: lesson2.schoolpizorbz.xyz
+  server: lesson3.schoolpizorbz.xyz
+  udp: true
+  port: 443
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M
+    short-id: fda0df7561508080
+  servername: lesson3.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05 - Jewell
+  server: 201.58.178.207
   udp: true
   port: 443
   type: vless
@@ -53,8 +65,8 @@ proxies:
     short-id: fd417540c0fab072
   servername: lesson2.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05 - Jewell
-  server: 201.58.178.236
+- name: 🇵🇱 波兰 (Poland) 06 - Jewell
+  server: lesson1.schoolpizorbz.xyz
   udp: true
   port: 443
   type: vless
@@ -66,6 +78,34 @@ proxies:
     short-id: d14566fcec627162
   servername: lesson1.schoolpizorbz.xyz
   client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 07 - Jewell
+  server: 188.225.56.100
+  udp: true
+  port: 443
+  type: vless
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+  tls: true
+  servername: e2.cdnwh.icu
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /stream/segment/3078a41dd7eb/
+    headers:
+      Host: e2.cdnwh.icu
+- name: 🇵🇱 波兰 (Poland) 08 R50 - Jewell
+  server: lesson15.schoolpizorbz.xyz
+  udp: true
+  port: 443
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+  servername: lesson15.schoolpizorbz.xyz
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -76,6 +116,9 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - Jewell
   - 🇵🇱 波兰 (Poland) 04 - Jewell
   - 🇵🇱 波兰 (Poland) 05 - Jewell
+  - 🇵🇱 波兰 (Poland) 06 - Jewell
+  - 🇵🇱 波兰 (Poland) 07 - Jewell
+  - 🇵🇱 波兰 (Poland) 08 R50 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -86,5 +129,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - Jewell
   - 🇵🇱 波兰 (Poland) 04 - Jewell
   - 🇵🇱 波兰 (Poland) 05 - Jewell
+  - 🇵🇱 波兰 (Poland) 06 - Jewell
+  - 🇵🇱 波兰 (Poland) 07 - Jewell
+  - 🇵🇱 波兰 (Poland) 08 R50 - Jewell
 rules:
 - MATCH,PROXIES

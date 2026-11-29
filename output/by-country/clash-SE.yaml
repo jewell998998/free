@@ -12,18 +12,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
-  server: 2.26.124.209
+  server: 138.124.86.230
   udp: true
-  port: 443
+  port: 48115
   type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
-  flow: xtls-rprx-vision
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   tls: true
-  reality-opts:
-    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
-    short-id: '54325343'
-  servername: gateway.icloud.com
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
   server: 188.225.77.71
   udp: true
@@ -34,7 +34,7 @@ proxies:
   tls: true
   servername: spb2.b2ai.top
   skip-cert-verify: false
-  client-fingerprint: safari
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

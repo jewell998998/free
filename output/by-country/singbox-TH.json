@@ -4,9 +4,17 @@
   },
   "outbounds": [
     {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 01 - Jewell",
+      "server": "119.46.51.45",
+      "server_port": 37515,
+      "uuid": "9b76bc31-17a5-4454-934a-8d5fb602cd70",
+      "security": "auto"
+    },
+    {
       "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 01 (移动家宽) - Jewell",
-      "server": "130.94.95.126",
+      "tag": "🇹🇭 泰国 (Thailand) 02 - Jewell",
+      "server": "130.94.25.12",
       "server_port": 443,
       "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
       "tls": {
@@ -28,14 +36,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 (移动家宽) - Jewell"
+        "🇹🇭 泰国 (Thailand) 01 - Jewell",
+        "🇹🇭 泰国 (Thailand) 02 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 (移动家宽) - Jewell"
+        "🇹🇭 泰国 (Thailand) 01 - Jewell",
+        "🇹🇭 泰国 (Thailand) 02 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

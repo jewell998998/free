@@ -5,16 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 - Jewell
-  server: 150.230.229.100
-  udp: true
-  port: 20000
-  type: hysteria2
-  password: CyG0RFxMjzs41uQD4OLuHQ==
-  sni: hy2-br2.whuiy.xyz
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
-- name: 🇧🇷 巴西 (Brazil) 02 - Jewell
   server: 137.131.177.121
   udp: true
   type: hysteria2
@@ -24,7 +14,7 @@ proxies:
   obfs: salamander
   obfs-password: z/yIxn3sBV03PkAxbnX8rg==
   ports: 20000-30000
-- name: 🇧🇷 巴西 (Brazil) 03 - Jewell
+- name: 🇧🇷 巴西 (Brazil) 02 - Jewell
   server: 172.233.27.145
   udp: true
   port: 64552
@@ -36,7 +26,7 @@ proxies:
     public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
     short-id: 1f2519bb96e5589c
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +34,6 @@ proxy-groups:
   - AUTO
   - 🇧🇷 巴西 (Brazil) 01 - Jewell
   - 🇧🇷 巴西 (Brazil) 02 - Jewell
-  - 🇧🇷 巴西 (Brazil) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,6 +41,5 @@ proxy-groups:
   proxies:
   - 🇧🇷 巴西 (Brazil) 01 - Jewell
   - 🇧🇷 巴西 (Brazil) 02 - Jewell
-  - 🇧🇷 巴西 (Brazil) 03 - Jewell
 rules:
 - MATCH,PROXIES

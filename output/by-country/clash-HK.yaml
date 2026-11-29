@@ -5,13 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
-  server: 193d0c41-tm96o0-tnggms-6gn6.nw4.hyhuawei.com
+  server: 8.210.92.38
   udp: true
   port: 443
-  type: hysteria2
-  password: c12f73f6-e8c7-11ed-9246-f23c9164ca5d
-  sni: 193d0c41-tm96o0-tnggms-6gn6.nw4.hyhuawei.com
-  skip-cert-verify: false
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
   server: 210.0.244.227
   udp: true
@@ -24,15 +29,7 @@ proxies:
     short-id: d5e6
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
-  server: sfu.gosthk.site
-  udp: true
-  port: 57180
-  type: anytls
-  password: 235e318a-8bcb-4480-b256-7b65cc5d0b0a
-  sni: sfu.gosthk.site
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 04 R43 - Jewell
+- name: 🇭🇰 中国香港 (Hong Kong) 03 R43 - Jewell
   server: 91.199.84.134
   udp: true
   port: 443
@@ -48,8 +45,7 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
   - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 04 R43 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 R43 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,7 +53,6 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
   - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 04 R43 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 R43 - Jewell
 rules:
 - MATCH,PROXIES

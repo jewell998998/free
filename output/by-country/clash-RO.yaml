@@ -16,18 +16,28 @@ proxies:
     public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇷🇴 罗马尼亚 (Romania) 02 - Jewell
+  server: 89.37.192.54
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  sni: ro-87-58-205-146.sslip.io
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇴 罗马尼亚 (Romania) 01 - Jewell
+  - 🇷🇴 罗马尼亚 (Romania) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇴 罗马尼亚 (Romania) 01 - Jewell
+  - 🇷🇴 罗马尼亚 (Romania) 02 - Jewell
 rules:
 - MATCH,PROXIES

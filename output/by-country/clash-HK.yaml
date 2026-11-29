@@ -5,38 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
-  server: 8.210.92.38
+  server: 103.204.174.80
   udp: true
   port: 443
   type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
+    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
+    short-id: 9b1813e63f474741
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  server: 210.0.244.227
+  server: jp2music.xyy123.win
   udp: true
   port: 443
   type: vless
-  uuid: 9e087233-ea40-42df-95e1-2c2d577b2d5e
+  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dRsvngUdAySUs4ehRMa1sxISg4AhnG6j99seMSkohSw
-    short-id: d5e6
-  servername: cloudflare.com
+    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
+    short-id: 6a3c0a718181
+  servername: stg.nvbugspro.nvidia.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03 R43 - Jewell
-  server: 91.199.84.134
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
+  server: sfu.gosthk.site
   udp: true
-  port: 443
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
+  port: 57180
+  type: anytls
+  password: 235e318a-8bcb-4480-b256-7b65cc5d0b0a
+  sni: sfu.gosthk.site
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -45,7 +45,7 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
   - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 R43 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,6 +53,6 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
   - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 R43 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
 rules:
 - MATCH,PROXIES

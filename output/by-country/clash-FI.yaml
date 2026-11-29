@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - Jewell
-  server: 48.102.201.124
-  udp: true
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
-    short-id: a16c828fc2b70207
-  servername: lesson11.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 02 - Jewell
   server: 201.58.176.19
   udp: true
   port: 443
@@ -30,43 +17,8 @@ proxies:
     short-id: 06df4d3e93672c24
   servername: lesson9.schoolpizorbz.xyz
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03 - Jewell
-  server: 48.102.138.212
-  udp: true
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
-    short-id: 68bf8009e520f8da
-  servername: lesson13.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 04 - Jewell
-  server: 89.167.80.209
-  udp: true
-  port: 443
-  type: vless
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-  tls: true
-  servername: edge-test-01.arrowinout.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 05 - Jewell
-  server: 83.143.112.79
-  udp: true
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06 - Jewell
-  server: lesson5.schoolpizorbz.xyz
+- name: 🇫🇮 芬兰 (Finland) 02 - Jewell
+  server: 31.76.21.252
   udp: true
   port: 443
   type: vless
@@ -78,7 +30,7 @@ proxies:
     short-id: 190004e1840538bf
   servername: lesson5.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 07 - Jewell
+- name: 🇫🇮 芬兰 (Finland) 03 - Jewell
   server: fi3.nucu4ka.space
   udp: true
   port: 4443
@@ -90,8 +42,21 @@ proxies:
     public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
     short-id: b6e0c5d0f2d5f45d
   servername: bobaibiba.site
-  client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 08 - Jewell
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04 - Jewell
+  server: 83.143.112.79
+  udp: true
+  port: 443
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - Jewell
   server: 31.77.17.137
   udp: true
   port: 443
@@ -114,9 +79,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 - Jewell
   - 🇫🇮 芬兰 (Finland) 04 - Jewell
   - 🇫🇮 芬兰 (Finland) 05 - Jewell
-  - 🇫🇮 芬兰 (Finland) 06 - Jewell
-  - 🇫🇮 芬兰 (Finland) 07 - Jewell
-  - 🇫🇮 芬兰 (Finland) 08 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -127,8 +89,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 - Jewell
   - 🇫🇮 芬兰 (Finland) 04 - Jewell
   - 🇫🇮 芬兰 (Finland) 05 - Jewell
-  - 🇫🇮 芬兰 (Finland) 06 - Jewell
-  - 🇫🇮 芬兰 (Finland) 07 - Jewell
-  - 🇫🇮 芬兰 (Finland) 08 - Jewell
 rules:
 - MATCH,PROXIES

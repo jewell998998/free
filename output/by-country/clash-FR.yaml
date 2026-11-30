@@ -7,19 +7,6 @@ proxies:
 - name: 🇫🇷 法国 (France) 01 R41 - Jewell
   server: 79.137.99.183
   udp: true
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 02 - Jewell
-  server: v2ray.x0netbot.net
-  udp: true
-  port: 20302
-  type: vless
-  uuid: SoonTeam
-- name: 🇫🇷 法国 (France) 03 R41 - Jewell
-  server: 79.137.99.183
-  udp: true
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -28,7 +15,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 04 R41 - Jewell
+- name: 🇫🇷 法国 (France) 02 R41 - Jewell
   server: 46.105.222.157
   udp: true
   port: 1270
@@ -39,8 +26,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 05 R41 - Jewell
-  server: 162.19.82.57
+- name: 🇫🇷 法国 (France) 03 R41 - Jewell
+  server: 91.134.35.72
   udp: true
   port: 1270
   type: vmess
@@ -50,7 +37,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 06 R41 - Jewell
+- name: 🇫🇷 法国 (France) 04 R41 - Jewell
+  server: 46.105.222.156
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 05 R41 - Jewell
   server: 46.105.222.155
   udp: true
   port: 1270
@@ -61,36 +59,40 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 07 ⚠R - Jewell
-  server: 198.244.202.215
+- name: 🇫🇷 法国 (France) 06 - Jewell
+  server: wpbkgi5ov.vpvr4ib84nuv6hdkt.ru
   udp: true
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 3356
+  type: vless
+  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
+  tls: true
+  servername: wpbkgi5ov.vpvr4ib84nuv6hdkt.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇷 法国 (France) 01 R41 - Jewell
-  - 🇫🇷 法国 (France) 02 - Jewell
+  - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
-  - 🇫🇷 法国 (France) 06 R41 - Jewell
-  - 🇫🇷 法国 (France) 07 ⚠R - Jewell
+  - 🇫🇷 法国 (France) 06 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇷 法国 (France) 01 R41 - Jewell
-  - 🇫🇷 法国 (France) 02 - Jewell
+  - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
-  - 🇫🇷 法国 (France) 06 R41 - Jewell
-  - 🇫🇷 法国 (France) 07 ⚠R - Jewell
+  - 🇫🇷 法国 (France) 06 - Jewell
 rules:
 - MATCH,PROXIES

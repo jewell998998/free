@@ -4,30 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇱 以色列 (Israel) 01 - Jewell
-  server: 170.168.12.18
+- name: 🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell
+  server: 31.59.179.210
   udp: true
-  port: 8443
+  port: 443
   type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: 5f4052c9-180f-49a4-b99b-e8f2715e6fab
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: 6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg
-    short-id: 583da7ff2ec7efa9
-  servername: betmenvpn.store
+  servername: gr3.xt-game.top
+  skip-cert-verify: false
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇱 以色列 (Israel) 01 - Jewell
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇱 以色列 (Israel) 01 - Jewell
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell
 rules:
 - MATCH,PROXIES

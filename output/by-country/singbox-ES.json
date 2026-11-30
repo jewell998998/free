@@ -5,23 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇱 AL 01 - Jewell",
-      "server": "45.93.201.119",
-      "server_port": 12445,
-      "uuid": "0beec9ba-b59c-506d-ab9f-6a408cbc8972",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇪🇸 西班牙 (Spain) 01 - Jewell",
+      "server": "194.58.60.228",
+      "server_port": 443,
+      "uuid": "bbbee51e-021e-4e65-ba03-bf7de175116f",
       "tls": {
         "enabled": true,
-        "server_name": "tia.kunisosi.bid",
+        "server_name": "node43.lmdscdn.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k",
-          "short_id": "70a75d07aa1d1c04"
+          "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
+          "short_id": "c5548af15927b698"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "livestreamcontent"
       }
     },
     {
@@ -29,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - Jewell"
+        "🇪🇸 西班牙 (Spain) 01 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - Jewell"
+        "🇪🇸 西班牙 (Spain) 01 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,30 +4,50 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇾 塞浦路斯 (Cyprus) 01 (家宽) - Jewell
-  server: 94.183.234.245
+- name: 🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell
+  server: 31.59.179.210
   udp: true
   port: 443
   type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  uuid: 5f4052c9-180f-49a4-b99b-e8f2715e6fab
   flow: xtls-rprx-vision
   tls: true
+  servername: gr3.xt-game.top
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell
+  server: 3ae7b69c-toq2o0-tpolhi-1rgxu.hk2.hyhuawei.com
+  udp: true
+  port: 443
+  type: vless
+  uuid: ea93064c-176c-11f0-885d-f23c91cfbbc9
+  tls: true
   reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+  servername: download.windowsupdate.com
   client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - Jewell
+  server: 49.254.204.133
+  udp: true
+  port: 1774
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇾 塞浦路斯 (Cyprus) 01 (家宽) - Jewell
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇾 塞浦路斯 (Cyprus) 01 (家宽) - Jewell
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - Jewell
 rules:
 - MATCH,PROXIES

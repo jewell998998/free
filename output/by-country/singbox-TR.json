@@ -4,30 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - Jewell",
-      "server": "107.181.155.27",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "lZZzfo1mqH7PqnloAogdi2XBhlgiofMy"
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "uuid": "356b0b35-7309-4a67-0328-852971eaf316",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "cp.xelzano.ir"
+        }
+      }
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - Jewell",
-      "server": "b2f3fet.tr2.h1clayd.click",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 R62 - Jewell",
+      "server": "212.115.103.143",
       "server_port": 443,
-      "uuid": "32161ae2-1a2d-4016-b765-0057247b366c",
+      "uuid": "81fca083-427c-4832-b8c8-b6186ce544ee",
       "tls": {
         "enabled": true,
-        "server_name": "b2f3fet.tr2.h1clayd.click",
+        "server_name": "red.sorixset.ir",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE",
-          "short_id": "246659a22149b0bf"
         }
       }
     },
@@ -37,7 +39,7 @@
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - Jewell",
-        "🇹🇷 土耳其 (Turkey) 02 - Jewell"
+        "🇹🇷 土耳其 (Turkey) 02 R62 - Jewell"
       ]
     },
     {
@@ -45,7 +47,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - Jewell",
-        "🇹🇷 土耳其 (Turkey) 02 - Jewell"
+        "🇹🇷 土耳其 (Turkey) 02 R62 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

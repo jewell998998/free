@@ -4,30 +4,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇱 AL 01 - Jewell
-  server: 45.93.201.119
+- name: 🇮🇳 印度 (India) 01 - Jewell
+  server: 185.67.126.88
   udp: true
-  port: 12445
+  port: 443
   type: vless
-  uuid: 0beec9ba-b59c-506d-ab9f-6a408cbc8972
-  flow: xtls-rprx-vision
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  reality-opts:
-    public-key: G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k
-    short-id: 70a75d07aa1d1c04
-  servername: tia.kunisosi.bid
+  servername: kuruish.org
+  skip-cert-verify: false
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇱 AL 01 - Jewell
+  - 🇮🇳 印度 (India) 01 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇱 AL 01 - Jewell
+  - 🇮🇳 印度 (India) 01 - Jewell
 rules:
 - MATCH,PROXIES

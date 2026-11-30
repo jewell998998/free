@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - Jewell
-  server: leviko-ru0640.shopingggg.ir
+  server: vps3.nemnogogo.com
   udp: true
   port: 443
   type: vless
@@ -13,27 +13,44 @@ proxies:
   tls: true
   servername: vps3.nemnogogo.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: qq
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  server: 185.22.152.168
-  udp: true
-  port: 18443
-  type: ss
-  cipher: aes-256-gcm
-  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
-- name: 🇷🇺 俄罗斯 (Russia) 03 - Jewell
   server: 136.148.83.69
   udp: true
   port: 443
-  type: vless
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  tls: true
-  servername: szqbx-ru-77dc.my-fade.cloud
+  type: hysteria2
+  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
+  sni: szqbx-ru-77dc.my-fade.cloud
   skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 03 - Jewell
+  server: 46.254.18.157
+  udp: true
+  port: 4443
+  type: vless
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rEd6r4357AWQsw18QD15zCc2NfhGNHHxyPXpFWNslB4
+    short-id: e2db7aabfb2586b1
+  servername: st.mycdn.me
   client-fingerprint: qq
+- name: 🇷🇺 俄罗斯 (Russia) 04 - Jewell
+  server: app-ss-95.deep-aispb-analytics.com
+  udp: true
+  port: 443
+  type: vless
+  uuid: b8bc7065-dc18-4a1a-a376-e7385012cce9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y
+    short-id: d04a832fdfb2bc11
+  servername: assets-ss-95.deep-aispb-analytics.com
+  client-fingerprint: randomized
 proxy-groups:
 - name: PROXIES
   type: select
@@ -42,6 +59,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
+  - 🇷🇺 俄罗斯 (Russia) 04 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -50,5 +68,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
+  - 🇷🇺 俄罗斯 (Russia) 04 - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell
+  server: 31.58.212.76
+  udp: true
+  port: 8443
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  servername: frames.larchstatic.com
+  client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell
   server: 94.249.225.71
   udp: true
   port: 443
@@ -12,17 +25,34 @@ proxies:
   password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
   sni: nl2.nuvoryxdata.com
   skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell
+  server: 168.113.141.142
+  udp: true
+  port: 443
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell
 rules:
 - MATCH,PROXIES

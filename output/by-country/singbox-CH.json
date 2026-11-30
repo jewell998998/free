@@ -15,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,41 +25,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
-      "server": "87.120.222.237",
-      "server_port": 443,
-      "uuid": "9210aa8d-dd42-41c3-b7ca-e03828bd1760",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "izhevsk.autorazbor.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU",
-          "short_id": "6ba85179"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇭 瑞士 (Switzerland) 01 R54 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 R54 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇭 瑞士 (Switzerland) 01 R54 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 R54 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,14 +4,50 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 R63 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 01 - Jewell
+  server: 188.114.98.112
+  udp: true
+  port: 80
+  type: vless
+  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+  network: ws
+  ws-opts:
+    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY?ed=2560
+    headers:
+      Host: elenaaaaaaaaaa.cloudns.pro.
+- name: 🇬🇧 英国 (United Kingdom) 02 R63 - Jewell
   server: 66.163.117.245
   udp: true
   port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 03 R63 - Jewell
+  server: 136.176.68.34
+  udp: true
+  port: 443
+  type: vless
+  uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo
+    short-id: a6040129ad7f4b74
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 04 ⚠R - Jewell
+  server: uk1.connectsuite.org
+  udp: true
+  port: 443
+  type: vless
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  servername: uk1.connectsuite.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
   server: 193.188.21.253
   udp: true
   port: 14430
@@ -20,7 +56,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 06 - Jewell
   server: 213.176.92.168
   udp: true
   port: 14430
@@ -31,7 +67,7 @@ proxies:
     path: /vless
     headers:
       Host: 213.176.92.168
-- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 07 - Jewell
   server: 213.176.92.168
   udp: true
   port: 10444
@@ -44,7 +80,7 @@ proxies:
     short-id: 8debcf36f1cc69ff
   servername: video.yandex.ru
   client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 08 - Jewell
   server: 193.188.21.253
   udp: true
   port: 10444
@@ -56,26 +92,32 @@ proxies:
     public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
     short-id: 8debcf36f1cc69ff
   servername: video.yandex.ru
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 R63 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 02 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 01 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 02 R63 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 03 R63 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 ⚠R - Jewell
   - 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 08 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 R63 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 02 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 01 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 02 R63 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 03 R63 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 ⚠R - Jewell
   - 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 08 - Jewell
 rules:
 - MATCH,PROXIES

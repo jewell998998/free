@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 - Jewell
-  server: 83.141.91.113
-  udp: true
-  port: 443
-  type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI
-    short-id: 388b930d
-  servername: addons.mozilla.org
-  client-fingerprint: edge
-- name: 🇮🇪 爱尔兰 (Ireland) 02 - Jewell
   server: 83.141.74.58
   udp: true
   port: 443
@@ -36,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇪 爱尔兰 (Ireland) 01 - Jewell
-  - 🇮🇪 爱尔兰 (Ireland) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇪 爱尔兰 (Ireland) 01 - Jewell
-  - 🇮🇪 爱尔兰 (Ireland) 02 - Jewell
 rules:
 - MATCH,PROXIES

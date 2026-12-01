@@ -11,17 +11,26 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
+- name: 🇨🇦 加拿大 (Canada) 02 R54 - Jewell
+  server: 54.39.96.233
+  udp: true
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: gpw3chbi1bquce0s
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇦 加拿大 (Canada) 01 - Jewell
+  - 🇨🇦 加拿大 (Canada) 02 R54 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇦 加拿大 (Canada) 01 - Jewell
+  - 🇨🇦 加拿大 (Canada) 02 R54 - Jewell
 rules:
 - MATCH,PROXIES

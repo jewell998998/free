@@ -5,66 +5,50 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell",
-      "server": "31.59.179.210",
+      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - Jewell",
+      "server": "172.64.88.98",
       "server_port": 443,
-      "uuid": "5f4052c9-180f-49a4-b99b-e8f2715e6fab",
-      "flow": "xtls-rprx-vision",
+      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
       "tls": {
         "enabled": true,
-        "server_name": "gr3.xt-game.top",
+        "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell",
-      "server": "3ae7b69c-toq2o0-tpolhi-1rgxu.hk2.hyhuawei.com",
-      "server_port": 443,
-      "uuid": "ea93064c-176c-11f0-885d-f23c91cfbbc9",
-      "tls": {
-        "enabled": true,
-        "server_name": "download.windowsupdate.com",
-        "utls": {
-          "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo",
-          "short_id": ""
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
+        "headers": {
+          "Host": "1v5Vp5jsQ611A5dsm.PAges.dEV"
         }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 03 (家宽) - Jewell",
-      "server": "49.254.204.133",
-      "server_port": 1774,
-      "method": "aes-256-cfb",
-      "password": "1234!@#$"
+      "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - Jewell",
+      "server": "47.245.173.25",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell",
-        "🇰🇷 韩国 (South Korea) 03 (家宽) - Jewell"
+        "🇩🇪 德国 (Germany) 01 (家宽) - Jewell",
+        "🇩🇪 德国 (Germany) 02 (移动家宽) - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - Jewell",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell",
-        "🇰🇷 韩国 (South Korea) 03 (家宽) - Jewell"
+        "🇩🇪 德国 (Germany) 01 (家宽) - Jewell",
+        "🇩🇪 德国 (Germany) 02 (移动家宽) - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

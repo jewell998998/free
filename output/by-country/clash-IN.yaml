@@ -5,15 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - Jewell
-  server: 185.67.126.88
+  server: india.fastdbn.com
   udp: true
-  port: 443
+  port: 8443
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
   tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: ftp.debian.org
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ftp.debian.org
 proxy-groups:
 - name: PROXIES
   type: select

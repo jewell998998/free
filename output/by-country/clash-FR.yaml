@@ -4,7 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇷 法国 (France) 01 R41 - Jewell
+- name: 🇫🇷 法国 (France) 01 - Jewell
+  server: v2ray.x0netbot.net
+  udp: true
+  port: 20302
+  type: vless
+  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+- name: 🇫🇷 法国 (France) 02 R47 - Jewell
+  server: 194.87.242.41
+  udp: true
+  port: 443
+  type: vless
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
+    short-id: b0f839d2a5c7e146
+  servername: stream.selectus.ru
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 03 R41 - Jewell
   server: 79.137.99.183
   udp: true
   port: 1270
@@ -15,40 +34,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 02 R41 - Jewell
-  server: 46.105.222.157
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 03 R41 - Jewell
-  server: 91.134.35.72
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 R41 - Jewell
-  server: 46.105.222.156
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 05 R41 - Jewell
   server: 46.105.222.155
   udp: true
   port: 1270
@@ -59,40 +45,76 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 06 - Jewell
-  server: wpbkgi5ov.vpvr4ib84nuv6hdkt.ru
+- name: 🇫🇷 法国 (France) 05 R41 - Jewell
+  server: 46.105.222.156
   udp: true
-  port: 3356
-  type: vless
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: wpbkgi5ov.vpvr4ib84nuv6hdkt.ru
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+- name: 🇫🇷 法国 (France) 06 R41 - Jewell
+  server: 46.105.222.153
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 07 R41 - Jewell
+  server: 46.105.222.157
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 08 - Jewell
+  server: netherlands.vpnserverhub.com
+  udp: true
+  port: 443
+  type: vless
+  uuid: b4ce0b7d-6e59-4f35-83b3-d921486e42c3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: y8-hfUvs9-MScp_tjMFi5LKuULGmnodHbI5Q_sTk_A0
+  servername: yahoo.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 (France) 01 R41 - Jewell
-  - 🇫🇷 法国 (France) 02 R41 - Jewell
+  - 🇫🇷 法国 (France) 01 - Jewell
+  - 🇫🇷 法国 (France) 02 R47 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
-  - 🇫🇷 法国 (France) 06 - Jewell
+  - 🇫🇷 法国 (France) 06 R41 - Jewell
+  - 🇫🇷 法国 (France) 07 R41 - Jewell
+  - 🇫🇷 法国 (France) 08 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 (France) 01 R41 - Jewell
-  - 🇫🇷 法国 (France) 02 R41 - Jewell
+  - 🇫🇷 法国 (France) 01 - Jewell
+  - 🇫🇷 法国 (France) 02 R47 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
-  - 🇫🇷 法国 (France) 06 - Jewell
+  - 🇫🇷 法国 (France) 06 R41 - Jewell
+  - 🇫🇷 法国 (France) 07 R41 - Jewell
+  - 🇫🇷 法国 (France) 08 - Jewell
 rules:
 - MATCH,PROXIES

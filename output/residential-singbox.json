@@ -4,51 +4,44 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - Jewell",
-      "server": "172.64.88.98",
+      "type": "trojan",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - Jewell",
+      "server": "12.217.32.106",
       "server_port": 443,
-      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
       "tls": {
         "enabled": true,
-        "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
-        "headers": {
-          "Host": "1v5Vp5jsQ611A5dsm.PAges.dEV"
-        }
+        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "insecure": false
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 02 (移动家宽) - Jewell",
-      "server": "47.245.173.25",
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell",
+      "server": "251c04d2-tm96o0-0-1rnrp.nw4.hyhuawei.com",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "password": "989aa406-ea9b-11ef-97da-f23c91cfbbc9",
+      "tls": {
+        "enabled": true,
+        "server_name": "251c04d2-tm96o0-0-1rnrp.nw4.hyhuawei.com",
+        "insecure": false
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (家宽) - Jewell",
-        "🇩🇪 德国 (Germany) 02 (移动家宽) - Jewell"
+        "🇺🇸 美国 (United States) 01 (家宽) - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (家宽) - Jewell",
-        "🇩🇪 德国 (Germany) 02 (移动家宽) - Jewell"
+        "🇺🇸 美国 (United States) 01 (家宽) - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

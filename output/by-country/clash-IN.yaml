@@ -14,21 +14,32 @@ proxies:
   reality-opts:
     public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
   servername: ftp.debian.org
-  client-fingerprint: ios
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: ftp.debian.org
+- name: 🇮🇳 印度 (India) 02 - Jewell
+  server: 13.140.56.100
+  udp: true
+  port: 14430
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇳 印度 (India) 01 - Jewell
+  - 🇮🇳 印度 (India) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇳 印度 (India) 01 - Jewell
+  - 🇮🇳 印度 (India) 02 - Jewell
 rules:
 - MATCH,PROXIES

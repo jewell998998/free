@@ -4,20 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
-      "server": "45.12.237.79",
+      "server": "141.133.207.67",
       "server_port": 443,
-      "uuid": "fb721937-6284-4892-9cbd-c3ba2cb66b4a",
-      "flow": "xtls-rprx-vision",
+      "password": "fb721937-6284-4892-9cbd-c3ba2cb66b4a",
       "tls": {
         "enabled": true,
-        "server_name": "45-12-237-79.sslip.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "141-133-207-67.sslip.io",
+        "insecure": false
       }
     },
     {
@@ -45,28 +40,12 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇨🇭 瑞士 (Switzerland) 03 R56 - Jewell",
-      "server": "n50.neproxy.net",
-      "server_port": 443,
-      "password": "lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k",
-      "tls": {
-        "enabled": true,
-        "server_name": "n50.neproxy.net",
-        "insecure": false,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 03 R56 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
       ]
     },
     {
@@ -74,8 +53,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 03 R56 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

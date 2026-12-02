@@ -5,16 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 瑞士 (Switzerland) 01 - Jewell
-  server: 45.12.237.79
+  server: 141.133.207.67
   udp: true
   port: 443
-  type: vless
-  uuid: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 45-12-237-79.sslip.io
+  type: hysteria2
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 141-133-207-67.sslip.io
   skip-cert-verify: false
-  client-fingerprint: firefox
 - name: 🇨🇭 瑞士 (Switzerland) 02 - Jewell
   server: 153.56.229.45
   udp: true
@@ -30,14 +27,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: e5095a920705
-- name: 🇨🇭 瑞士 (Switzerland) 03 R56 - Jewell
-  server: n50.neproxy.net
-  udp: true
-  port: 443
-  type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  sni: n50.neproxy.net
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,7 +34,6 @@ proxy-groups:
   - AUTO
   - 🇨🇭 瑞士 (Switzerland) 01 - Jewell
   - 🇨🇭 瑞士 (Switzerland) 02 - Jewell
-  - 🇨🇭 瑞士 (Switzerland) 03 R56 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -53,6 +41,5 @@ proxy-groups:
   proxies:
   - 🇨🇭 瑞士 (Switzerland) 01 - Jewell
   - 🇨🇭 瑞士 (Switzerland) 02 - Jewell
-  - 🇨🇭 瑞士 (Switzerland) 03 R56 - Jewell
 rules:
 - MATCH,PROXIES

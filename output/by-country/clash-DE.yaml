@@ -5,68 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - Jewell
-  server: 153.56.229.218
+  server: 176.100.36.188
   udp: true
   port: 443
   type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
   tls: true
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 02 - Jewell
-  server: 191.217.218.23
-  udp: true
-  port: 10443
-  type: vless
-  uuid: 4b4bef53-7f9c-425b-8843-80588875e9c8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ZtM4WfkqHgqHmJWuUNFvkMFt5-7AT8VfQ5-Qj2EyfiM
-    short-id: 68c77ea73558e2da
-  servername: renault.fi
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: graff.cosmograff.com
   client-fingerprint: safari
-- name: 🇩🇪 德国 (Germany) 03 - Jewell
-  server: demsn.welnax.ir
-  udp: true
-  port: 9443
-  type: vless
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
-  flow: xtls-rprx-vision
-  tls: true
-  servername: demsn.welnax.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 04 - Jewell
-  server: 168.113.187.116
+- name: 🇩🇪 德国 (Germany) 02 - Jewell
+  server: 193.58.121.110
   udp: true
   port: 443
   type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  flow: xtls-rprx-vision
+  uuid: 0b5b95e6-2bf7-4e54-adf3-f0c5f718e4eb
   tls: true
-  servername: files.vpvi.store
+  servername: cat.meowcat.me
   skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 05 - Jewell
-  server: hw7.jirjirakirani.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: g30664a69a461
+- name: 🇩🇪 德国 (Germany) 03 ⚠R - Jewell
+  server: 91.107.169.224
   udp: true
-  port: 993
-  type: vless
-  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
-  tls: true
-  servername: hw7.jirjirakirani.com.
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 06 - Jewell
-  server: 196.196.149.18
+  port: 80
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+- name: 🇩🇪 德国 (Germany) 04 - Jewell
+  server: 185.255.115.118
   udp: true
   port: 443
   type: vless
@@ -77,20 +49,9 @@ proxies:
     public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
     short-id: 6976d670818644cc
   servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 07 - Jewell
-  server: 188.130.233.148
-  udp: true
-  port: 8501
-  type: vless
-  uuid: 197af7cf-339b-42d7-a398-a25c07be2dec
-  flow: xtls-rprx-vision
-  tls: true
-  servername: satube.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 08 - Jewell
-  server: eu02.123450908.xyz
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 05 - Jewell
+  server: 104.16.0.1
   udp: true
   port: 2052
   type: vless
@@ -98,6 +59,8 @@ proxies:
   network: ws
   ws-opts:
     path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,12 +68,9 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 - Jewell
   - 🇩🇪 德国 (Germany) 02 - Jewell
-  - 🇩🇪 德国 (Germany) 03 - Jewell
+  - 🇩🇪 德国 (Germany) 03 ⚠R - Jewell
   - 🇩🇪 德国 (Germany) 04 - Jewell
   - 🇩🇪 德国 (Germany) 05 - Jewell
-  - 🇩🇪 德国 (Germany) 06 - Jewell
-  - 🇩🇪 德国 (Germany) 07 - Jewell
-  - 🇩🇪 德国 (Germany) 08 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,11 +78,8 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01 - Jewell
   - 🇩🇪 德国 (Germany) 02 - Jewell
-  - 🇩🇪 德国 (Germany) 03 - Jewell
+  - 🇩🇪 德国 (Germany) 03 ⚠R - Jewell
   - 🇩🇪 德国 (Germany) 04 - Jewell
   - 🇩🇪 德国 (Germany) 05 - Jewell
-  - 🇩🇪 德国 (Germany) 06 - Jewell
-  - 🇩🇪 德国 (Germany) 07 - Jewell
-  - 🇩🇪 德国 (Germany) 08 - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,19 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - Jewell
-  server: 147.45.175.81
-  udp: true
-  port: 443
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xsru1.ddnsfree.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  server: vps3.nemnogogo.com
+  server: 201.51.12.98
   udp: true
   port: 443
   type: vless
@@ -25,19 +13,46 @@ proxies:
   tls: true
   servername: vps3.nemnogogo.com
   skip-cert-verify: false
-  client-fingerprint: safari
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
+- name: 🇷🇺 俄罗斯 (Russia) 02 - Jewell
+  server: 147.45.175.81
+  udp: true
+  port: 443
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xssite.webredirect.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-ru
 - name: 🇷🇺 俄罗斯 (Russia) 03 - Jewell
-  server: 136.148.83.71
+  server: 176.114.83.136
   udp: true
   port: 443
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
+  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
   skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 04 - Jewell
+  server: 194.87.45.100
+  udp: true
+  port: 443
+  type: vless
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
+    short-id: 6ba85179
+  servername: documentary-soundtrack-2022.poiskfilma.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,6 +61,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
+  - 🇷🇺 俄罗斯 (Russia) 04 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,5 +70,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
+  - 🇷🇺 俄罗斯 (Russia) 04 - Jewell
 rules:
 - MATCH,PROXIES

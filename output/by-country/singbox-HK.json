@@ -4,33 +4,63 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "tuic",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - Jewell",
-      "server": "515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com",
+      "server": "46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com",
       "server_port": 443,
-      "password": "a18ef18e-293a-11ef-b76e-f23c91cfbbc9",
+      "uuid": "f02ee2b4-d760-11ec-bd7c-f23c913c8d2b",
+      "password": "f02ee2b4-d760-11ec-bd7c-f23c913c8d2b",
+      "congestion_control": "bbr",
+      "udp_relay_mode": "native",
       "tls": {
         "enabled": true,
-        "server_name": "515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com",
+        "server_name": "46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - Jewell",
+      "server": "37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "51362ab6-b5e6-11ea-ad28-f23c913c8d2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com",
         "insecure": false
       }
     },
     {
       "type": "tuic",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - Jewell",
-      "server": "8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - Jewell",
+      "server": "09d8a4bf-tpneo0-tw661e-1isea.pccw6.hyhuawei.com",
       "server_port": 443,
-      "uuid": "f93486ce-cc84-11ed-9e98-f23c913c8d2b",
-      "password": "f93486ce-cc84-11ed-9e98-f23c913c8d2b",
+      "uuid": "d6abdbda-fe9d-11ec-bb74-f23c9164ca5d",
+      "password": "d6abdbda-fe9d-11ec-bb74-f23c9164ca5d",
       "congestion_control": "bbr",
       "udp_relay_mode": "native",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "09d8a4bf-tpneo0-tw661e-1isea.pccw6.hyhuawei.com",
         "insecure": false,
         "alpn": [
           "h3"
         ]
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - Jewell",
+      "server": "065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com",
+      "server_port": 443,
+      "password": "88f6e3c4-1d01-11ef-812c-f23c91cfbbc9",
+      "tls": {
+        "enabled": true,
+        "server_name": "065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com",
+        "insecure": false
       }
     },
     {
@@ -39,7 +69,9 @@
       "outbounds": [
         "auto",
         "🇭🇰 中国香港 (Hong Kong) 01 - Jewell",
-        "🇭🇰 中国香港 (Hong Kong) 02 - Jewell"
+        "🇭🇰 中国香港 (Hong Kong) 02 - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 03 - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 04 - Jewell"
       ]
     },
     {
@@ -47,7 +79,9 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01 - Jewell",
-        "🇭🇰 中国香港 (Hong Kong) 02 - Jewell"
+        "🇭🇰 中国香港 (Hong Kong) 02 - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 03 - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 04 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

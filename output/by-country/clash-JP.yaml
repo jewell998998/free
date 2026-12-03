@@ -4,15 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 - Jewell
-  server: 47.245.54.15
-  udp: true
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 02 R56 - Jewell
-  server: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
+- name: 🇯🇵 日本 (Japan) 01 R56 - Jewell
+  server: 104.105.139.38
   udp: true
   port: 443
   type: tuic
@@ -24,6 +17,14 @@ proxies:
   udp-relay-mode: native
   alpn:
   - h3
+- name: 🇯🇵 日本 (Japan) 02 - Jewell
+  server: jpk.wentibuxiaobuda.xyz
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
 - name: 🇯🇵 日本 (Japan) 03 R56 - Jewell
   server: jp.sth-outline.giize.com
   udp: true
@@ -31,268 +32,21 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: JGDTowVz1zQjcA3II5u6mA
-- name: 🇯🇵 日本 (Japan) 04 - Jewell
-  server: g03.jp02-e3-vm0.entry.fr0528.art
-  udp: true
-  port: 11775
-  type: vmess
-  uuid: a85150ba-dae3-3055-8984-700faca4d576
-  alterId: 1
-  cipher: auto
-- name: 🇯🇵 日本 (Japan) 05 - Jewell
-  server: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art
-  udp: true
-  port: 28788
-  type: vmess
-  uuid: a3b5a6fc-0b92-3b66-beda-eb2a49361a21
-  alterId: 1
-  cipher: auto
-  tls: true
-  servername: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 06 - Jewell
-  server: 172.238.18.103
-  udp: true
-  port: 443
-  type: vless
-  uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
-  tls: true
-  reality-opts:
-    public-key: BDt3yJpYIovC6b1iJF2h8qH4LfQAoSC0u3iVa0cFeSM
-    short-id: 6ff775ae
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 07 - Jewell
-  server: 172.237.27.143
-  udp: true
-  port: 443
-  type: vless
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-  tls: true
-  reality-opts:
-    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-    short-id: 27bb3638
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 08 - Jewell
-  server: 172.237.14.142
-  udp: true
-  port: 443
-  type: vless
-  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
-  tls: true
-  reality-opts:
-    public-key: UPeN2wAl3WQKsj-IchFF-81OnbhP1FQJ0EtcBFQn0Ak
-    short-id: 6093f81a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 09 R53 - Jewell
-  server: 172.104.105.212
-  udp: true
-  port: 443
-  type: vless
-  uuid: e8212bb6-b962-4c68-83e6-c2dbc81829a0
-  tls: true
-  reality-opts:
-    public-key: kiBL725AePA3-FPNDKwUgMrolmGl_P8YBRAwFj-_yzM
-    short-id: cdfc4883
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 10 R53 - Jewell
-  server: 172.105.216.21
-  udp: true
-  port: 443
-  type: vless
-  uuid: 76f1ce49-bcea-4680-b9ef-16592269445b
-  tls: true
-  reality-opts:
-    public-key: Mjv5qe_CrvfHdVwgtyqYbqPesZ-1oko2XYg3dguzvxg
-    short-id: c29f9af4
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 (Japan) 11 R53 - Jewell
-  server: 172.105.197.24
-  udp: true
-  port: 443
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 12 R53 - Jewell
-  server: 172.105.203.15
-  udp: true
-  port: 443
-  type: vless
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  tls: true
-  reality-opts:
-    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
-    short-id: 0784b134
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 (Japan) 13 R56 - Jewell
-  server: 139.162.91.247
-  udp: true
-  port: 443
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  tls: true
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 14 R56 - Jewell
-  server: 139.162.91.232
-  udp: true
-  port: 443
-  type: vless
-  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
-  tls: true
-  reality-opts:
-    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
-    short-id: dee2fdee
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 15 R56 - Jewell
-  server: 139.162.91.228
-  udp: true
-  port: 443
-  type: vless
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
-  tls: true
-  reality-opts:
-    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
-    short-id: d1244137
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 16 R56 - Jewell
-  server: 139.162.101.74
-  udp: true
-  port: 443
-  type: vless
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-  tls: true
-  reality-opts:
-    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
-    short-id: 7e1e09f4
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 17 R56 - Jewell
-  server: 139.162.91.200
-  udp: true
-  port: 443
-  type: vless
-  uuid: 847bdd83-9e2f-4708-81ed-729a2ca6eeec
-  tls: true
-  reality-opts:
-    public-key: -g20lzrrmgQb5wbq0vJ2OkZo_-j4KcFq_JDGVp5n_TQ
-    short-id: 7bae4b22
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 - Jewell
-  - 🇯🇵 日本 (Japan) 02 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 01 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 02 - Jewell
   - 🇯🇵 日本 (Japan) 03 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 04 - Jewell
-  - 🇯🇵 日本 (Japan) 05 - Jewell
-  - 🇯🇵 日本 (Japan) 06 - Jewell
-  - 🇯🇵 日本 (Japan) 07 - Jewell
-  - 🇯🇵 日本 (Japan) 08 - Jewell
-  - 🇯🇵 日本 (Japan) 09 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 10 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 11 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 12 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 13 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 14 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 15 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 16 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 17 R56 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 - Jewell
-  - 🇯🇵 日本 (Japan) 02 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 01 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 02 - Jewell
   - 🇯🇵 日本 (Japan) 03 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 04 - Jewell
-  - 🇯🇵 日本 (Japan) 05 - Jewell
-  - 🇯🇵 日本 (Japan) 06 - Jewell
-  - 🇯🇵 日本 (Japan) 07 - Jewell
-  - 🇯🇵 日本 (Japan) 08 - Jewell
-  - 🇯🇵 日本 (Japan) 09 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 10 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 11 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 12 R53 - Jewell
-  - 🇯🇵 日本 (Japan) 13 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 14 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 15 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 16 R56 - Jewell
-  - 🇯🇵 日本 (Japan) 17 R56 - Jewell
 rules:
 - MATCH,PROXIES

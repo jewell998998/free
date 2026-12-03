@@ -12,19 +12,10 @@
       "tls": {
         "enabled": true,
         "server_name": "a7x2a06a22.boredgamings.xyz",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell",
-      "server": "251c04d2-tm96o0-0-1rnrp.nw4.hyhuawei.com",
-      "server_port": 443,
-      "password": "989aa406-ea9b-11ef-97da-f23c91cfbbc9",
-      "tls": {
-        "enabled": true,
-        "server_name": "251c04d2-tm96o0-0-1rnrp.nw4.hyhuawei.com",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ]
       }
     },
     {
@@ -32,16 +23,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - Jewell",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell"
+        "🇺🇸 美国 (United States) 01 (家宽) - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - Jewell",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell"
+        "🇺🇸 美国 (United States) 01 (家宽) - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

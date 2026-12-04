@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 R56 - Jewell
-  server: 104.105.139.38
+- name: 🇯🇵 日本 (Japan) 01 R57 - Jewell
+  server: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
   udp: true
   port: 443
   type: tuic
@@ -18,6 +18,27 @@ proxies:
   alpn:
   - h3
 - name: 🇯🇵 日本 (Japan) 02 - Jewell
+  server: 8.216.17.86
+  udp: true
+  port: 6666
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 03 - Jewell
+  server: 168.110.21.56
+  udp: true
+  port: 18461
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+- name: 🇯🇵 日本 (Japan) 04 - Jewell
+  server: 209.33.171.73
+  udp: true
+  port: 443
+  type: hysteria2
+  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
+  sni: counterorder.newbuzideas.org
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 05 - Jewell
   server: jpk.wentibuxiaobuda.xyz
   udp: true
   port: 443
@@ -25,28 +46,83 @@ proxies:
   password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
   sni: jpk.wentibuxiaobuda.xyz
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 03 R56 - Jewell
-  server: jp.sth-outline.giize.com
+- name: 🇯🇵 日本 (Japan) 06 - Jewell
+  server: 3wdoup6-g01.jp02-e3-vm0.entry.fr0528.art
   udp: true
-  port: 1081
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: JGDTowVz1zQjcA3II5u6mA
+  port: 11773
+  type: vmess
+  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
+  alterId: 1
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 07 - Jewell
+  server: gwsumx2-g01.jp04-1d-vm0.entry.fr0528.art
+  udp: true
+  port: 444
+  type: vmess
+  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
+  alterId: 1
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 08 R56 - Jewell
+  server: 172.105.197.24
+  udp: true
+  port: 443
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 09 R57 - Jewell
+  server: 139.162.91.182
+  udp: true
+  port: 443
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 01 R57 - Jewell
   - 🇯🇵 日本 (Japan) 02 - Jewell
-  - 🇯🇵 日本 (Japan) 03 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 03 - Jewell
+  - 🇯🇵 日本 (Japan) 04 - Jewell
+  - 🇯🇵 日本 (Japan) 05 - Jewell
+  - 🇯🇵 日本 (Japan) 06 - Jewell
+  - 🇯🇵 日本 (Japan) 07 - Jewell
+  - 🇯🇵 日本 (Japan) 08 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 09 R57 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 01 R57 - Jewell
   - 🇯🇵 日本 (Japan) 02 - Jewell
-  - 🇯🇵 日本 (Japan) 03 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 03 - Jewell
+  - 🇯🇵 日本 (Japan) 04 - Jewell
+  - 🇯🇵 日本 (Japan) 05 - Jewell
+  - 🇯🇵 日本 (Japan) 06 - Jewell
+  - 🇯🇵 日本 (Japan) 07 - Jewell
+  - 🇯🇵 日本 (Japan) 08 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 09 R57 - Jewell
 rules:
 - MATCH,PROXIES

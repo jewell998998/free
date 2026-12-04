@@ -5,46 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
-  server: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
+  server: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
   udp: true
   port: 443
   type: tuic
-  uuid: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  password: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  sni: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
+  uuid: f93486ce-cc84-11ed-9e98-f23c913c8d2b
+  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
+  sni: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
   skip-cert-verify: false
   congestion-controller: bbr
   udp-relay-mode: native
   alpn:
   - h3
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  server: 37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com
+  server: 5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com
   udp: true
   port: 443
   type: hysteria2
-  password: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
-  sni: 37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
-  server: 09d8a4bf-tpneo0-tw661e-1isea.pccw6.hyhuawei.com
-  udp: true
-  port: 443
-  type: tuic
-  uuid: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
-  password: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
-  sni: 09d8a4bf-tpneo0-tw661e-1isea.pccw6.hyhuawei.com
-  skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - Jewell
-  server: 065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com
-  udp: true
-  port: 443
-  type: hysteria2
-  password: 88f6e3c4-1d01-11ef-812c-f23c91cfbbc9
-  sni: 065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  sni: 5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -53,8 +32,6 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
   - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 04 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,7 +39,5 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
   - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 04 - Jewell
 rules:
 - MATCH,PROXIES

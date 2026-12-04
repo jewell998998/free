@@ -7,20 +7,33 @@ proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - Jewell
   server: 188.132.174.237
   udp: true
-  port: 55164
+  port: 44309
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇹🇷 土耳其 (Turkey) 02 - Jewell
+  server: game.celvixo.ir
+  udp: true
+  port: 2087
+  type: vless
+  uuid: 605752aa-2393-47e6-4a8c-bd599733c1e6
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Jewell
+  - 🇹🇷 土耳其 (Turkey) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Jewell
+  - 🇹🇷 土耳其 (Turkey) 02 - Jewell
 rules:
 - MATCH,PROXIES

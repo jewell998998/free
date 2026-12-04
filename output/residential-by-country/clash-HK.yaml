@@ -4,27 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 - Jewell
-  server: 193.122.106.29
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Jewell
+  server: 203.198.86.142
   udp: true
-  port: 20000
+  port: 443
   type: hysteria2
-  password: C0DD7bgChaltqnh/T2az6ijM
-  sni: hy2-kr.whuiy.xyz
+  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
+  sni: 38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: C0DD7bgChaltqnh/T2az6ijM
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Jewell
 rules:
 - MATCH,PROXIES

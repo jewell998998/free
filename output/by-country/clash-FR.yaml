@@ -5,14 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R41 - Jewell
-  server: 79.137.99.183
+  server: 91.134.35.72
   udp: true
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 02 R41 - Jewell
-  server: 79.137.99.183
+  server: 46.105.222.153
   udp: true
   port: 1270
   type: vmess
@@ -23,7 +27,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 R41 - Jewell
-  server: 46.105.222.153
+  server: 79.137.99.183
   udp: true
   port: 1270
   type: vmess
@@ -44,35 +48,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 05 R41 - Jewell
-  server: 46.105.222.155
+- name: 🇫🇷 法国 (France) 05 - Jewell
+  server: 161.97.160.224
   udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 443
+  type: vless
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 06 R41 - Jewell
-  server: 46.105.222.156
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 07 - Jewell
-  server: 62.210.101.87
-  udp: true
-  port: 19327
-  type: ss
-  cipher: aes-128-gcm
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,9 +69,7 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
-  - 🇫🇷 法国 (France) 05 R41 - Jewell
-  - 🇫🇷 法国 (France) 06 R41 - Jewell
-  - 🇫🇷 法国 (France) 07 - Jewell
+  - 🇫🇷 法国 (France) 05 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -94,8 +79,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
-  - 🇫🇷 法国 (France) 05 R41 - Jewell
-  - 🇫🇷 法国 (France) 06 R41 - Jewell
-  - 🇫🇷 法国 (France) 07 - Jewell
+  - 🇫🇷 法国 (France) 05 - Jewell
 rules:
 - MATCH,PROXIES

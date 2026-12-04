@@ -4,14 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - Jewell",
-      "server": "12.217.32.106",
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - Jewell",
+      "server": "188.132.174.62",
+      "server_port": 42238,
+      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "transport": {
+        "type": "ws",
+        "path": "/websocket"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell",
+      "server": "203.198.86.142",
       "server_port": 443,
-      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
+      "password": "a305ac08-d136-11ee-b6db-f23c91cfbbc9",
       "tls": {
         "enabled": true,
-        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "server_name": "38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com",
         "insecure": false
       }
     },
@@ -20,14 +31,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - Jewell"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - Jewell"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - Jewell",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

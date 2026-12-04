@@ -16,6 +16,20 @@ proxies:
     headers:
       Host: 213.176.92.168
 - name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  server: xray-2-co69ox68-rapid-falcon-8.cloady.io
+  udp: true
+  port: 443
+  type: vless
+  uuid: d800b4d6-c1e8-f37b-80c1-49cbf4b0d630
+  tls: true
+  servername: xray-2-co69ox68-rapid-falcon-8.cloady.io
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /1a69c7c81fac97d8
+    headers:
+      Host: xray-2-co69ox68-rapid-falcon-8.cloady.io
+- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
   server: 193.188.21.253
   udp: true
   port: 14430
@@ -26,7 +40,7 @@ proxies:
     path: /vless
     headers:
       Host: 193.188.21.253
-- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
   server: 193.188.21.253
   udp: true
   port: 10444
@@ -38,8 +52,8 @@ proxies:
     public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
     short-id: 8debcf36f1cc69ff
   servername: video.yandex.ru
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  client-fingerprint: safari
+- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
   server: 213.176.92.168
   udp: true
   port: 10444
@@ -52,6 +66,19 @@ proxies:
     short-id: 8debcf36f1cc69ff
   servername: video.yandex.ru
   client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 06 - Jewell
+  server: dan.appict.vip
+  udp: true
+  port: 3443
+  type: vless
+  uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg
+    short-id: 419f18419de495ed
+  servername: dan.appict.vip
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +88,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,5 +99,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
 rules:
 - MATCH,PROXIES

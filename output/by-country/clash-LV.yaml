@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
+  server: 104.27.32.71
+  udp: true
+  port: 2053
+  type: vless
+  uuid: c732b8cc-0622-4765-a1f9-fc6a4c25c4ba
+  tls: true
+  servername: lt.arayuno.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-d0321c56
+    headers:
+      Host: lt.arayuno.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
+rules:
+- MATCH,PROXIES

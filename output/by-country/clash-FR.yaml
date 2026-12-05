@@ -5,21 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - Jewell
-  server: 62.210.101.87
+  server: 135.126.63.88
   udp: true
-  port: 19327
-  type: ss
-  cipher: aes-128-gcm
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
+  port: 33812
+  type: vless
+  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  tls: true
+  reality-opts:
+    public-key: rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c
+    short-id: 6fb688b3edeccf54
+  servername: fr.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 2cc6475aba20
 - name: 🇫🇷 法国 (France) 02 R41 - Jewell
-  server: 79.137.99.183
+  server: 46.105.222.155
   udp: true
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 R41 - Jewell
-  server: 46.105.222.153
+  server: 46.105.222.157
   udp: true
   port: 1270
   type: vmess
@@ -30,7 +42,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 R41 - Jewell
-  server: 91.134.35.72
+  server: 79.137.99.183
   udp: true
   port: 1270
   type: vmess
@@ -52,27 +64,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 R41 - Jewell
-  server: 79.137.99.183
+  server: 212.16.92.154
   udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 07 R41 - Jewell
-  server: 46.105.222.155
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +86,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
   - 🇫🇷 法国 (France) 06 R41 - Jewell
-  - 🇫🇷 法国 (France) 07 R41 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,6 +97,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
   - 🇫🇷 法国 (France) 06 R41 - Jewell
-  - 🇫🇷 法国 (France) 07 R41 - Jewell
 rules:
 - MATCH,PROXIES

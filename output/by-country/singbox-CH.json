@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
+      "type": "hysteria2",
+      "tag": "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
+      "server": "132.243.167.204",
+      "server_port": 443,
+      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "tls": {
+        "enabled": true,
+        "server_name": "ch.alderfield.apruxdomain.xyz",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 01 R47 - Jewell",
+      "tag": "🇨🇭 瑞士 (Switzerland) 02 R47 - Jewell",
       "server": "45.90.59.15",
       "server_port": 443,
       "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
@@ -25,32 +37,20 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
-      "server": "132.243.167.204",
-      "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
-      "tls": {
-        "enabled": true,
-        "server_name": "ch.alderfield.apruxdomain.xyz",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇭 瑞士 (Switzerland) 01 R47 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
+        "🇨🇭 瑞士 (Switzerland) 02 R47 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇭 瑞士 (Switzerland) 01 R47 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
+        "🇨🇭 瑞士 (Switzerland) 02 R47 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

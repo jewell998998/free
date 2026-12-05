@@ -5,30 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Jewell
-  server: 136.148.211.30
-  udp: true
-  port: 443
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
-  server: f3bca5t.se5.hopnode.icu
+  server: 48.103.230.79
   udp: true
   port: 443
   type: vless
   uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
   tls: true
   reality-opts:
-    public-key: -3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo
-    short-id: 7a1d77c38b46e553
-  servername: f3bca5t.se5.hopnode.icu
+    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
+    short-id: 4a77484861415543
+  servername: f1a8d9g.se5.hopnode.icu
   client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5cf02f416c89
+- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
   server: 144.31.179.230
   udp: true
   port: 2053
@@ -41,6 +32,18 @@ proxies:
     short-id: cc981b746a300649
   servername: www.samsung.com
   client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  server: 136.148.211.30
+  udp: true
+  port: 443
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

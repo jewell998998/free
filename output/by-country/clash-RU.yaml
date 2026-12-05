@@ -5,18 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - Jewell
-  server: 201.51.12.98
+  server: 103.88.243.142
   udp: true
-  port: 443
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  servername: vps3.nemnogogo.com
+  port: 11592
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
   skip-cert-verify: false
-  client-fingerprint: random
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Jewell
   server: xinnusvpn.duckdns.org
   udp: true
@@ -26,20 +21,12 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 03 - Jewell
-  server: 103.88.243.142
-  udp: true
-  port: 11592
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,7 +34,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +41,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
 rules:
 - MATCH,PROXIES

@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-      "server": "85.117.240.159",
+      "server": "136.148.211.30",
       "server_port": 443,
       "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "tls": {
@@ -24,18 +24,63 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+      "server": "f3bca5t.se5.hopnode.icu",
+      "server_port": 443,
+      "uuid": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
+      "tls": {
+        "enabled": true,
+        "server_name": "f3bca5t.se5.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo",
+          "short_id": "7a1d77c38b46e553"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+      "server": "144.31.179.230",
+      "server_port": 2053,
+      "uuid": "bd4b1b5e-bc2e-417c-8b42-5a4735beadab",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y",
+          "short_id": "cc981b746a300649"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 瑞典 (Sweden) 01 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 01 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 瑞典 (Sweden) 01 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 01 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

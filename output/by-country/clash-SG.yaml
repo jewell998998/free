@@ -5,42 +5,153 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 R57 - Jewell
-  server: 172.236.139.236
+  server: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
   udp: true
   port: 443
   type: hysteria2
-  password: 96c798f6-4645-11ee-b8a1-f23c9164ca5d
-  sni: b6ed6d0d-tpneo0-u10a65-1os43.sg7.hyhuawei.com
+  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
+  sni: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 02 R51 - Jewell
-  server: 68.183.235.240
+- name: 🇸🇬 新加坡 (Singapore) 02 - Jewell
+  server: chongshifei.cpminig.com
+  udp: true
+  port: 443
+  type: vless
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _FWajILyBmp1YxXzhfsYzuPAI3SJcJW4znG3nACVRHo
+    short-id: 38d163b13369
+  servername: www.singtel.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 03 - Jewell
+  server: chongshifei.cpminig.com
+  udp: true
+  port: 443
+  type: vless
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: EKJdiiNJmQvahGXyL6z8X3qXKEwrMClgb_Gmq0H8syI
+    short-id: 1a94f0a50b
+  servername: www.dbs.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  server: support.zoom.us
+  udp: true
+  port: 80
+  type: vless
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🇸🇬 新加坡 (Singapore) 05 R51 - Jewell
+  server: 128.199.172.224
   udp: true
   port: 8080
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 03 R51 - Jewell
+- name: 🇸🇬 新加坡 (Singapore) 06 R51 - Jewell
   server: 68.183.235.122
   udp: true
   port: 8080
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 07 - Jewell
+  server: www.zoom.us
+  udp: true
+  port: 443
+  type: vless
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 08 R51 - Jewell
+  server: 68.183.227.4
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 09 R54 - Jewell
+  server: 128.1.186.73
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 10 - Jewell
+  server: news.zoom.us
+  udp: true
+  port: 8443
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 11 - Jewell
+  server: 45.32.126.249
+  udp: true
+  port: 443
+  type: vless
+  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
+    short-id: aac3e885ab704d81
+  servername: www.microsoft.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇬 新加坡 (Singapore) 01 R57 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 02 R51 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 03 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 03 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 06 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 07 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 09 R54 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 10 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 11 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01 R57 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 02 R51 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 03 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 03 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 06 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 07 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 09 R54 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 10 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 11 - Jewell
 rules:
 - MATCH,PROXIES

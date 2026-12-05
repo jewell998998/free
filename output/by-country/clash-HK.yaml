@@ -17,17 +17,66 @@ proxies:
   udp-relay-mode: native
   alpn:
   - h3
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
+  server: 95b2376e-tpneo0-twjnjx-1q9g2.nw4.hyhuawei.com
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
+  sni: 95b2376e-tpneo0-twjnjx-1q9g2.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
+  server: chongshifei.cpminig.com
+  udp: true
+  port: 443
+  type: vless
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WCfaLWmrpEz4DGYsaRUdQ-7xn-kG1wBD9JYUHjpoaxc
+    short-id: 2aa0f8398c9c553e
+  servername: www.clp.com.hk
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - Jewell
+  server: 210.0.244.253
+  udp: true
+  port: 443
+  type: vless
+  uuid: 4f802645-ef89-4ad4-8bb9-92304a7dafe5
+  tls: true
+  reality-opts:
+    public-key: LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4
+    short-id: ccbf79e34616
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - Jewell
+  server: ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
+  sni: ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 04 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 05 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 04 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 05 - Jewell
 rules:
 - MATCH,PROXIES

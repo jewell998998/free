@@ -5,28 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - Jewell",
-      "server": "104.27.32.71",
-      "server_port": 2053,
-      "uuid": "c732b8cc-0622-4765-a1f9-fc6a4c25c4ba",
+      "tag": "🇦🇪 阿联酋 (UAE) 01 - Jewell",
+      "server": "217.60.147.54",
+      "server_port": 443,
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
       "tls": {
         "enabled": true,
-        "server_name": "lt.arayuno.ir",
+        "server_name": "217.60.147.54",
         "insecure": false,
         "alpn": [
           "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/ws-d0321c56",
-        "headers": {
-          "Host": "lt.arayuno.ir"
-        }
+        "type": "grpc"
       }
     },
     {
@@ -34,14 +30,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 拉脱维亚 (Latvia) 01 - Jewell"
+        "🇦🇪 阿联酋 (UAE) 01 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 拉脱维亚 (Latvia) 01 - Jewell"
+        "🇦🇪 阿联酋 (UAE) 01 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

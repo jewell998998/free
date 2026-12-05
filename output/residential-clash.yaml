@@ -4,36 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - Jewell
-  server: 188.132.174.62
-  udp: true
-  port: 42238
-  type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  network: ws
-  ws-opts:
-    path: /websocket
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell
-  server: 203.198.86.142
+- name: 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
+  server: 172.64.88.98
   udp: true
   port: 443
-  type: hysteria2
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
-  sni: 38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com
+  type: vless
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  tls: true
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome
+    headers:
+      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell
+  - 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Jewell
+  - 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Jewell
-  server: 85.117.240.159
+  server: 136.148.211.30
   udp: true
   port: 443
   type: vless
@@ -16,17 +16,46 @@ proxies:
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  server: f3bca5t.se5.hopnode.icu
+  udp: true
+  port: 443
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: -3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo
+    short-id: 7a1d77c38b46e553
+  servername: f3bca5t.se5.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  server: 144.31.179.230
+  udp: true
+  port: 2053
+  type: vless
+  uuid: bd4b1b5e-bc2e-417c-8b42-5a4735beadab
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+  servername: www.samsung.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 rules:
 - MATCH,PROXIES

@@ -4,32 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
-  server: 104.27.32.71
+- name: 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
+  server: 172.64.88.98
   udp: true
-  port: 2053
+  port: 443
   type: vless
-  uuid: c732b8cc-0622-4765-a1f9-fc6a4c25c4ba
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
   tls: true
-  servername: lt.arayuno.ir
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws-d0321c56
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome
     headers:
-      Host: lt.arayuno.ir
+      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
+  - 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
+  - 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
 rules:
 - MATCH,PROXIES

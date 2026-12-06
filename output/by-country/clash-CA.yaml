@@ -5,29 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - Jewell
-  server: 179.255.176.26
+  server: 212.193.6.205
   udp: true
-  port: 20129
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qXOkXQ1RuWoCcruQEaeJ9u
+- name: 🇨🇦 加拿大 (Canada) 02 - Jewell
+  server: 37.221.76.116
+  udp: true
+  port: 2093
   type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8
-    short-id: 0c68c075fb4afb06
-  servername: betmenvpn.store
-  client-fingerprint: firefox
+    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
+    short-id: 8a9725533854a7e8
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇦 加拿大 (Canada) 01 - Jewell
+  - 🇨🇦 加拿大 (Canada) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇦 加拿大 (Canada) 01 - Jewell
+  - 🇨🇦 加拿大 (Canada) 02 - Jewell
 rules:
 - MATCH,PROXIES

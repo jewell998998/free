@@ -5,29 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - Jewell
-  server: 176.114.83.147
-  udp: true
-  port: 443
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: okaqyrrjjtgvihuows.fcloudservices.site
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  server: 37.18.14.100
-  udp: true
-  port: 443
-  type: vless
-  uuid: 420fc68c-efa5-48bd-9b61-aa5846f2dcfe
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6h878fDL8wqhw0WsRq7xfDVSDHGkzOdH7eaEv9afgDc
-    short-id: 99aca601
-  servername: adaptation.sfera.x5.ru
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 03 - Jewell
   server: 176.57.215.54
   udp: true
   port: 37508
@@ -38,10 +15,20 @@ proxies:
     public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
     short-id: d3
   servername: www.oracle.com
-  client-fingerprint: firefox
+  client-fingerprint: ''
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇷🇺 俄罗斯 (Russia) 02 - Jewell
+  server: 176.114.83.149
+  udp: true
+  port: 443
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: ybozcecwygfzwnshos.fcloudservices.site
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,7 +36,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,6 +43,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - Jewell
   - 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  - 🇷🇺 俄罗斯 (Russia) 03 - Jewell
 rules:
 - MATCH,PROXIES

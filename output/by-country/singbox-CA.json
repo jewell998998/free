@@ -4,23 +4,31 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 01 - Jewell",
-      "server": "179.255.176.26",
-      "server_port": 20129,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "server": "212.193.6.205",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qXOkXQ1RuWoCcruQEaeJ9u"
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 02 - Jewell",
+      "server": "37.221.76.116",
+      "server_port": 2093,
+      "uuid": "8b7a8f61-74c0-491f-bbba-ea153edb1a4b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8",
-          "short_id": "0c68c075fb4afb06"
+          "public_key": "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM",
+          "short_id": "8a9725533854a7e8"
         }
       }
     },
@@ -29,14 +37,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇦 加拿大 (Canada) 01 - Jewell"
+        "🇨🇦 加拿大 (Canada) 01 - Jewell",
+        "🇨🇦 加拿大 (Canada) 02 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇦 加拿大 (Canada) 01 - Jewell"
+        "🇨🇦 加拿大 (Canada) 01 - Jewell",
+        "🇨🇦 加拿大 (Canada) 02 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

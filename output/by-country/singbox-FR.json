@@ -4,17 +4,9 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 01 R41 - Jewell",
-      "server": "79.137.99.183",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 02 R41 - Jewell",
-      "server": "162.19.82.57",
+      "tag": "🇫🇷 法国 (France) 01 R41 - Jewell",
+      "server": "46.105.222.153",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -25,22 +17,51 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 03 R41 - Jewell",
-      "server": "79.137.99.183",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 02 R41 - Jewell",
+      "server": "9.247.23.243",
+      "server_port": 443,
+      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "crops-video.download",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 03 R41 - Jewell",
+      "server": "nl-ams-ovh-03.kolhoz.fuck-rkn.xyz",
+      "server_port": 443,
+      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "crops-video.download",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
       }
     },
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 04 R41 - Jewell",
-      "server": "46.105.222.155",
+      "server": "91.134.35.72",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -53,7 +74,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 05 R41 - Jewell",
-      "server": "46.105.222.153",
+      "server": "79.137.99.183",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -77,9 +98,22 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇫🇷 法国 (France) 07 R41 - Jewell",
-      "server": "9.247.23.186",
+      "server": "162.19.82.57",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 08 R41 - Jewell",
+      "server": "212.16.92.154",
       "server_port": 443,
       "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
       "flow": "xtls-rprx-vision",
@@ -98,99 +132,29 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇫🇷 法国 (France) 08 - Jewell",
-      "server": "77.216.141.104",
-      "server_port": 2083,
-      "password": "86b37665aed94eb0e1673363e9ea4b6b",
-      "tls": {
-        "enabled": true,
-        "server_name": "v2.bitfabric.cam",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 09 - Jewell",
-      "server": "135.126.63.88",
-      "server_port": 33812,
-      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
-      "tls": {
-        "enabled": true,
-        "server_name": "fr.jetstoreapp.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c",
-          "short_id": "6fb688b3edeccf54"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "2cc6475aba20"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 10 R46 - Jewell",
-      "server": "ger10.starmy.store",
+      "tag": "🇫🇷 法国 (France) 09 R41 - Jewell",
+      "server": "194.122.84.180",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ger10.starmy.store",
+        "server_name": "fr3.starmy.store",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw",
-          "short_id": "7a0120ca0e48b68d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 11 - Jewell",
-      "server": "net-v2.bitfabric.cam",
-      "server_port": 443,
-      "uuid": "d1d12809-0eac-4599-a7e4-120379b08991",
-      "tls": {
-        "enabled": true,
-        "server_name": "net-v2.bitfabric.cam",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/aae83ad1a870",
-        "headers": {
-          "Host": "net-v2.bitfabric.cam"
+          "public_key": "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0",
+          "short_id": "ee91aef543760cea"
         }
       }
     },
     {
       "type": "trojan",
-      "tag": "🇫🇷 法国 (France) 12 - Jewell",
+      "tag": "🇫🇷 法国 (France) 10 - Jewell",
       "server": "77.216.138.73",
       "server_port": 2083,
       "password": "7b3109586b86483e3cfbe7acf298df37",
@@ -209,100 +173,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 13 R41 - Jewell",
-      "server": "99.86.127.15",
-      "server_port": 443,
-      "uuid": "7df34350-ff59-41a2-a5b4-cb6d335f7c0d",
-      "tls": {
-        "enabled": true,
-        "server_name": "d4afoyczh5tek.cloudfront.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "d4afoyczh5tek.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 14 R41 - Jewell",
-      "server": "99.86.127.15",
-      "server_port": 443,
-      "uuid": "7df34350-ff59-41a2-a5b4-cb6d335f7c0d",
-      "tls": {
-        "enabled": true,
-        "server_name": "dkfsoyk9ju2as.cloudfront.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "dkfsoyk9ju2as.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 15 R41 - Jewell",
-      "server": "nl-ams-ovh-02.kolhoz.fuck-rkn.xyz",
-      "server_port": 443,
-      "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "crops-video.download",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 16 - Jewell",
-      "server": "161.97.160.224",
-      "server_port": 443,
-      "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "passport.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
-          "short_id": "e6"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -314,15 +184,9 @@
         "🇫🇷 法国 (France) 05 R41 - Jewell",
         "🇫🇷 法国 (France) 06 R41 - Jewell",
         "🇫🇷 法国 (France) 07 R41 - Jewell",
-        "🇫🇷 法国 (France) 08 - Jewell",
-        "🇫🇷 法国 (France) 09 - Jewell",
-        "🇫🇷 法国 (France) 10 R46 - Jewell",
-        "🇫🇷 法国 (France) 11 - Jewell",
-        "🇫🇷 法国 (France) 12 - Jewell",
-        "🇫🇷 法国 (France) 13 R41 - Jewell",
-        "🇫🇷 法国 (France) 14 R41 - Jewell",
-        "🇫🇷 法国 (France) 15 R41 - Jewell",
-        "🇫🇷 法国 (France) 16 - Jewell"
+        "🇫🇷 法国 (France) 08 R41 - Jewell",
+        "🇫🇷 法国 (France) 09 R41 - Jewell",
+        "🇫🇷 法国 (France) 10 - Jewell"
       ]
     },
     {
@@ -336,15 +200,9 @@
         "🇫🇷 法国 (France) 05 R41 - Jewell",
         "🇫🇷 法国 (France) 06 R41 - Jewell",
         "🇫🇷 法国 (France) 07 R41 - Jewell",
-        "🇫🇷 法国 (France) 08 - Jewell",
-        "🇫🇷 法国 (France) 09 - Jewell",
-        "🇫🇷 法国 (France) 10 R46 - Jewell",
-        "🇫🇷 法国 (France) 11 - Jewell",
-        "🇫🇷 法国 (France) 12 - Jewell",
-        "🇫🇷 法国 (France) 13 R41 - Jewell",
-        "🇫🇷 法国 (France) 14 R41 - Jewell",
-        "🇫🇷 法国 (France) 15 R41 - Jewell",
-        "🇫🇷 法国 (France) 16 - Jewell"
+        "🇫🇷 法国 (France) 08 R41 - Jewell",
+        "🇫🇷 法国 (France) 09 R41 - Jewell",
+        "🇫🇷 法国 (France) 10 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

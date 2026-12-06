@@ -24,7 +24,22 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
+  client-fingerprint: ''
+- name: 🇫🇮 芬兰 (Finland) 03 - Jewell
+  server: 1d26beg.fi20.nodegate.club
+  udp: true
+  port: 443
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  tls: true
+  reality-opts:
+    public-key: TGOmiUnget78dwEpYneFUHdGj99FAyPK4HRnD_Pern4
+    short-id: 18dbafd9c9c8a645
+  servername: 1d26beg.fi20.nodegate.club
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 61545b06ab79
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +47,7 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - Jewell
   - 🇫🇮 芬兰 (Finland) 02 - Jewell
+  - 🇫🇮 芬兰 (Finland) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -39,5 +55,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - Jewell
   - 🇫🇮 芬兰 (Finland) 02 - Jewell
+  - 🇫🇮 芬兰 (Finland) 03 - Jewell
 rules:
 - MATCH,PROXIES

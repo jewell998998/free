@@ -4,9 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-      "server": "136.148.213.89",
+      "server": "2.26.101.147",
+      "server_port": 443,
+      "password": "26a4d668-904e-4fe9-874c-66860c593549",
+      "tls": {
+        "enabled": true,
+        "server_name": "se.alderfield.apruxdomain.xyz",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ]
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+      "server": "0ec80ag.se-p1.hopnode.icu",
       "server_port": 443,
       "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
       "tls": {
@@ -28,33 +43,9 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
-      "server": "2.27.23.242",
-      "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
-      "tls": {
-        "enabled": true,
-        "server_name": "se-reserv.alderfield.apruxdomain.xyz",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - Jewell",
-      "server": "se.alderfield.apruxdomain.xyz",
-      "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
-      "tls": {
-        "enabled": true,
-        "server_name": "se.alderfield.apruxdomain.xyz",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 - Jewell",
-      "server": "f1a8d9g.se5.hopnode.icu",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+      "server": "48.103.230.79",
       "server_port": 443,
       "uuid": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
       "tls": {
@@ -76,9 +67,21 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - Jewell",
+      "server": "se-reserv.alderfield.apruxdomain.xyz",
+      "server_port": 443,
+      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "tls": {
+        "enabled": true,
+        "server_name": "se-reserv.alderfield.apruxdomain.xyz",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 05 - Jewell",
-      "server": "136.148.211.30",
+      "server": "153.56.228.241",
       "server_port": 443,
       "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "tls": {
@@ -96,21 +99,19 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 06 - Jewell",
-      "server": "3.163.157.14",
-      "server_port": 443,
-      "password": "01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0",
+      "server": "188.130.231.29",
+      "server_port": 8508,
+      "uuid": "29b35931-5e4f-434f-8f5a-615b6bd6f0a6",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "divzqy20ehetp.cloudfront.net",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/trojan",
-        "headers": {
-          "Host": "divzqy20ehetp.cloudfront.net"
+        "server_name": "janena.karzino-connected.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     },

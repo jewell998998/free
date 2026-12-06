@@ -5,49 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
-  server: 243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com
+  server: 91.149.236.53
   udp: true
   port: 443
-  type: hysteria2
-  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
-  sni: 243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  server: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  udp: true
-  port: 443
-  type: tuic
-  uuid: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  password: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  sni: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
-  server: f12fc398-tpneo0-tqc4dn-2rrb.nw4.hyhuawei.com
-  udp: true
-  port: 443
-  type: hysteria2
-  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  sni: f12fc398-tpneo0-tqc4dn-2rrb.nw4.hyhuawei.com
-  skip-cert-verify: false
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: OCgJS1e4uikcNpqiu0hcf1
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 03 - Jewell
 rules:
 - MATCH,PROXIES

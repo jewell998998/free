@@ -4,12 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇰🇷 韩国 (South Korea) 01 - Jewell",
-      "server": "13.124.183.182",
+      "server": "kd1.kr.fastline0927.com",
       "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
+      "password": "LYJ3SvPxkqdHy1HvgeJcPfFU",
+      "tls": {
+        "enabled": true,
+        "server_name": "kd1.kr.fastline0927.com",
+        "insecure": false
+      }
     },
     {
       "type": "hysteria2",
@@ -28,15 +32,24 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇰🇷 韩国 (South Korea) 03 - Jewell",
-      "server": "27.102.129.91",
+      "server": "se1.kr.fastline0927.com",
       "server_port": 443,
-      "password": "LYJ3SvPxkqdHy1HvgeJcPfFU",
+      "uuid": "4f2a8d29-99ad-4775-a7a5-10f56a70414b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "kd1.kr.fastline0927.com",
-        "insecure": false
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M",
+          "short_id": "eae565feb749662c"
+        }
       }
     },
     {

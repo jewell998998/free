@@ -5,7 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Jewell
-  server: 48.103.230.79
+  server: 136.148.213.89
+  udp: true
+  port: 443
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  tls: true
+  reality-opts:
+    public-key: Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8
+    short-id: 95f0026670f74aee
+  servername: 0ec80ag.se-p1.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cc7ad600b3af
+- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  server: 2.27.23.242
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  server: se.alderfield.apruxdomain.xyz
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: se.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 04 - Jewell
+  server: f1a8d9g.se5.hopnode.icu
   udp: true
   port: 443
   type: vless
@@ -19,20 +50,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5cf02f416c89
-- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
-  server: 144.31.179.230
-  udp: true
-  port: 2053
-  type: vless
-  uuid: bd4b1b5e-bc2e-417c-8b42-5a4735beadab
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-  servername: www.samsung.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+- name: 🇸🇪 瑞典 (Sweden) 05 - Jewell
   server: 136.148.211.30
   udp: true
   port: 443
@@ -44,6 +62,17 @@ proxies:
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 06 - Jewell
+  server: 3.163.157.14
+  udp: true
+  port: 443
+  type: trojan
+  password: 01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0
+  sni: divzqy20ehetp.cloudfront.net
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /trojan
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,6 +81,9 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
   - 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 04 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 05 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 06 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +92,8 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
   - 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 04 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 05 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 06 - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,39 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - Jewell
-  server: 8.209.221.90
+  server: 168.110.21.56
   udp: true
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  port: 18461
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
 - name: 🇯🇵 日本 (Japan) 02 - Jewell
-  server: 8.216.14.94
+  server: 47.245.42.226
   udp: true
   port: 5555
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 (Japan) 03 R57 - Jewell
-  server: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
+- name: 🇯🇵 日本 (Japan) 03 - Jewell
+  server: 138.2.6.122
   udp: true
-  port: 443
-  type: tuic
-  uuid: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
-  password: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
-  sni: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
-  skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
+  port: 10001
+  type: ss
+  cipher: aes-128-gcm
+  password: Vk1Zid3Cjybl80vYCWPk/g==
 - name: 🇯🇵 日本 (Japan) 04 R57 - Jewell
-  server: jp.sth-outline.giize.com
+  server: 172.237.13.73
   udp: true
-  port: 1081
+  port: 1080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JGDTowVz1zQjcA3II5u6mA
+  password: 86d13a1c9e334f6b9e0373de70c51847
 - name: 🇯🇵 日本 (Japan) 05 - Jewell
   server: 209.33.171.73
   udp: true
@@ -47,15 +40,67 @@ proxies:
   sni: counterorder.newbuzideas.org
   skip-cert-verify: false
 - name: 🇯🇵 日本 (Japan) 06 R57 - Jewell
-  server: 139.162.91.209
+  server: jp.sth-outline.giize.com
+  udp: true
+  port: 1081
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: l687GgWVkR2hOKCmp799zA
+- name: 🇯🇵 日本 (Japan) 07 - Jewell
+  server: 154.31.112.237
+  udp: true
+  port: 26418
+  type: vless
+  uuid: 06aaca30-c533-40e2-b4d2-159587f74b09
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+- name: 🇯🇵 日本 (Japan) 08 - Jewell
+  server: 203.137.165.164
+  udp: true
+  port: 57554
+  type: vless
+  uuid: e5b2a063-a114-4bd0-802d-b2da1fe1d1da
+  tls: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 09 - Jewell
+  server: 203.137.165.164
+  udp: true
+  port: 57554
+  type: vless
+  uuid: 7fdb95f9-c758-486c-865a-7c1219823670
+  tls: true
+  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+- name: 🇯🇵 日本 (Japan) 10 - Jewell
+  server: 45.63.127.213
   udp: true
   port: 443
   type: vless
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   tls: true
   reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: 83fcd6d1
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -63,16 +108,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 07 R57 - Jewell
-  server: 139.162.91.182
+- name: 🇯🇵 日本 (Japan) 11 - Jewell
+  server: 45.76.100.165
   udp: true
   port: 443
   type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   tls: true
   reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -80,16 +125,31 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 08 R57 - Jewell
-  server: 139.162.91.137
+- name: 🇯🇵 日本 (Japan) 12 - Jewell
+  server: 154.31.112.237
+  udp: true
+  port: 26418
+  type: vless
+  uuid: d9ccfc03-5cc9-4393-86c5-59e0ae681cf0
+  tls: true
+  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+- name: 🇯🇵 日本 (Japan) 13 R56 - Jewell
+  server: 172.105.197.24
   udp: true
   port: 443
   type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
   tls: true
   reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -97,7 +157,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 09 R57 - Jewell
+- name: 🇯🇵 日本 (Japan) 14 R57 - Jewell
   server: 139.162.91.235
   udp: true
   port: 443
@@ -114,6 +174,72 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 15 R57 - Jewell
+  server: 139.162.91.137
+  udp: true
+  port: 443
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 16 R57 - Jewell
+  server: 139.162.91.182
+  udp: true
+  port: 443
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 17 R57 - Jewell
+  server: 139.162.91.247
+  udp: true
+  port: 443
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 18 - Jewell
+  server: 203.137.165.164
+  udp: true
+  port: 57554
+  type: vless
+  uuid: 12d65cdc-3391-4227-a2d5-52deb9948ae5
+  tls: true
+  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -121,13 +247,22 @@ proxy-groups:
   - AUTO
   - 🇯🇵 日本 (Japan) 01 - Jewell
   - 🇯🇵 日本 (Japan) 02 - Jewell
-  - 🇯🇵 日本 (Japan) 03 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 03 - Jewell
   - 🇯🇵 日本 (Japan) 04 R57 - Jewell
   - 🇯🇵 日本 (Japan) 05 - Jewell
   - 🇯🇵 日本 (Japan) 06 R57 - Jewell
-  - 🇯🇵 日本 (Japan) 07 R57 - Jewell
-  - 🇯🇵 日本 (Japan) 08 R57 - Jewell
-  - 🇯🇵 日本 (Japan) 09 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 07 - Jewell
+  - 🇯🇵 日本 (Japan) 08 - Jewell
+  - 🇯🇵 日本 (Japan) 09 - Jewell
+  - 🇯🇵 日本 (Japan) 10 - Jewell
+  - 🇯🇵 日本 (Japan) 11 - Jewell
+  - 🇯🇵 日本 (Japan) 12 - Jewell
+  - 🇯🇵 日本 (Japan) 13 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 14 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 15 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 16 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 17 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 18 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -135,12 +270,21 @@ proxy-groups:
   proxies:
   - 🇯🇵 日本 (Japan) 01 - Jewell
   - 🇯🇵 日本 (Japan) 02 - Jewell
-  - 🇯🇵 日本 (Japan) 03 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 03 - Jewell
   - 🇯🇵 日本 (Japan) 04 R57 - Jewell
   - 🇯🇵 日本 (Japan) 05 - Jewell
   - 🇯🇵 日本 (Japan) 06 R57 - Jewell
-  - 🇯🇵 日本 (Japan) 07 R57 - Jewell
-  - 🇯🇵 日本 (Japan) 08 R57 - Jewell
-  - 🇯🇵 日本 (Japan) 09 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 07 - Jewell
+  - 🇯🇵 日本 (Japan) 08 - Jewell
+  - 🇯🇵 日本 (Japan) 09 - Jewell
+  - 🇯🇵 日本 (Japan) 10 - Jewell
+  - 🇯🇵 日本 (Japan) 11 - Jewell
+  - 🇯🇵 日本 (Japan) 12 - Jewell
+  - 🇯🇵 日本 (Japan) 13 R56 - Jewell
+  - 🇯🇵 日本 (Japan) 14 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 15 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 16 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 17 R57 - Jewell
+  - 🇯🇵 日本 (Japan) 18 - Jewell
 rules:
 - MATCH,PROXIES

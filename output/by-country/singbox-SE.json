@@ -6,7 +6,55 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-      "server": "48.103.230.79",
+      "server": "136.148.213.89",
+      "server_port": 443,
+      "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
+      "tls": {
+        "enabled": true,
+        "server_name": "0ec80ag.se-p1.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8",
+          "short_id": "95f0026670f74aee"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "cc7ad600b3af"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+      "server": "2.27.23.242",
+      "server_port": 443,
+      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "tls": {
+        "enabled": true,
+        "server_name": "se-reserv.alderfield.apruxdomain.xyz",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+      "server": "se.alderfield.apruxdomain.xyz",
+      "server_port": 443,
+      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "tls": {
+        "enabled": true,
+        "server_name": "se.alderfield.apruxdomain.xyz",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - Jewell",
+      "server": "f1a8d9g.se5.hopnode.icu",
       "server_port": 443,
       "uuid": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
       "tls": {
@@ -29,28 +77,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
-      "server": "144.31.179.230",
-      "server_port": 2053,
-      "uuid": "bd4b1b5e-bc2e-417c-8b42-5a4735beadab",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.samsung.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y",
-          "short_id": "cc981b746a300649"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - Jewell",
       "server": "136.148.211.30",
       "server_port": 443,
       "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
@@ -69,13 +96,35 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇸🇪 瑞典 (Sweden) 06 - Jewell",
+      "server": "3.163.157.14",
+      "server_port": 443,
+      "password": "01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0",
+      "tls": {
+        "enabled": true,
+        "server_name": "divzqy20ehetp.cloudfront.net",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/trojan",
+        "headers": {
+          "Host": "divzqy20ehetp.cloudfront.net"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇪 瑞典 (Sweden) 01 - Jewell",
         "🇸🇪 瑞典 (Sweden) 02 - Jewell",
-        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 04 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 05 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 06 - Jewell"
       ]
     },
     {
@@ -84,7 +133,10 @@
       "outbounds": [
         "🇸🇪 瑞典 (Sweden) 01 - Jewell",
         "🇸🇪 瑞典 (Sweden) 02 - Jewell",
-        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 04 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 05 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 06 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

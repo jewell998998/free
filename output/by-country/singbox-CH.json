@@ -4,20 +4,56 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
-      "server": "132.243.167.204",
+      "server": "6484e3g.ch3.nodegate.club",
       "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "tls": {
         "enabled": true,
-        "server_name": "ch.alderfield.apruxdomain.xyz",
-        "insecure": false
+        "server_name": "6484e3g.ch3.nodegate.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI",
+          "short_id": "f385d1e19e771e35"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbc9077ac9ef"
       }
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 02 R47 - Jewell",
+      "tag": "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
+      "server": "fcbda2g.ch1.h1clayd.click",
+      "server_port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "tls": {
+        "enabled": true,
+        "server_name": "fcbda2g.ch1.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk",
+          "short_id": "382b3627f689eb99"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "e5095a920705"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇭 瑞士 (Switzerland) 03 R47 - Jewell",
       "server": "45.90.59.15",
       "server_port": 443,
       "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
@@ -27,7 +63,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -42,7 +78,8 @@
       "outbounds": [
         "auto",
         "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 R47 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
+        "🇨🇭 瑞士 (Switzerland) 03 R47 - Jewell"
       ]
     },
     {
@@ -50,7 +87,8 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 R47 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
+        "🇨🇭 瑞士 (Switzerland) 03 R47 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

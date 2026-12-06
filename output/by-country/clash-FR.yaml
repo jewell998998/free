@@ -4,56 +4,55 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇷 法国 (France) 01 - Jewell
-  server: 135.126.63.88
+- name: 🇫🇷 法国 (France) 01 R41 - Jewell
+  server: 46.105.222.153
   udp: true
-  port: 33812
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 02 R41 - Jewell
+  server: 9.247.23.243
+  udp: true
+  port: 443
   type: vless
-  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c
-    short-id: 6fb688b3edeccf54
-  servername: fr.jetstoreapp.ru
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 2cc6475aba20
-- name: 🇫🇷 法国 (France) 02 R41 - Jewell
-  server: 46.105.222.155
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 R41 - Jewell
-  server: 46.105.222.157
+  server: 9.247.23.153
   udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
 - name: 🇫🇷 法国 (France) 04 R41 - Jewell
-  server: 79.137.99.183
+  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
   udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
 - name: 🇫🇷 法国 (France) 05 R41 - Jewell
-  server: 46.105.222.156
+  server: 162.19.82.57
   udp: true
   port: 1270
   type: vmess
@@ -64,6 +63,32 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 R41 - Jewell
+  server: 79.137.99.183
+  udp: true
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 07 R41 - Jewell
+  server: 79.137.99.183
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 08 - Jewell
+  server: 77.216.141.104
+  udp: true
+  port: 2083
+  type: trojan
+  password: 86b37665aed94eb0e1673363e9ea4b6b
+  sni: v2.bitfabric.cam
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 09 R41 - Jewell
   server: 212.16.92.154
   udp: true
   port: 443
@@ -75,27 +100,82 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: crops-video.download
   client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 10 R46 - Jewell
+  server: ger10.starmy.store
+  udp: true
+  port: 443
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+  servername: ger10.starmy.store
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 11 R41 - Jewell
+  server: 99.86.127.15
+  udp: true
+  port: 443
+  type: vless
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  tls: true
+  servername: d4afoyczh5tek.cloudfront.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d4afoyczh5tek.cloudfront.net
+- name: 🇫🇷 法国 (France) 12 R41 - Jewell
+  server: 99.86.127.15
+  udp: true
+  port: 443
+  type: vless
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  tls: true
+  servername: dkfsoyk9ju2as.cloudfront.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dkfsoyk9ju2as.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 (France) 01 - Jewell
+  - 🇫🇷 法国 (France) 01 R41 - Jewell
   - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
   - 🇫🇷 法国 (France) 06 R41 - Jewell
+  - 🇫🇷 法国 (France) 07 R41 - Jewell
+  - 🇫🇷 法国 (France) 08 - Jewell
+  - 🇫🇷 法国 (France) 09 R41 - Jewell
+  - 🇫🇷 法国 (France) 10 R46 - Jewell
+  - 🇫🇷 法国 (France) 11 R41 - Jewell
+  - 🇫🇷 法国 (France) 12 R41 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 (France) 01 - Jewell
+  - 🇫🇷 法国 (France) 01 R41 - Jewell
   - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
   - 🇫🇷 法国 (France) 06 R41 - Jewell
+  - 🇫🇷 法国 (France) 07 R41 - Jewell
+  - 🇫🇷 法国 (France) 08 - Jewell
+  - 🇫🇷 法国 (France) 09 R41 - Jewell
+  - 🇫🇷 法国 (France) 10 R46 - Jewell
+  - 🇫🇷 法国 (France) 11 R41 - Jewell
+  - 🇫🇷 法国 (France) 12 R41 - Jewell
 rules:
 - MATCH,PROXIES

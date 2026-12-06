@@ -5,45 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 - Jewell
-  server: 47.254.74.103
+  server: 43.110.31.36
   udp: true
   port: 443
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇺🇸 美国 (United States) 02 - Jewell
+  server: 43.110.53.59
+  udp: true
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸 美国 (United States) 03 - Jewell
   server: 47.251.85.161
   udp: true
   port: 443
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇺🇸 美国 (United States) 03 R57 - Jewell
-  server: v53.emfast.top
+- name: 🇺🇸 美国 (United States) 04 - Jewell
+  server: 43.173.67.42
   udp: true
-  port: 8881
+  port: 47116
   type: vmess
-  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
   alterId: 0
   cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: pull.free.video.10010.com
-- name: 🇺🇸 美国 (United States) 04 R67 - Jewell
-  server: 15.204.97.219
+- name: 🇺🇸 美国 (United States) 05 - Jewell
+  server: 195.211.98.43
   udp: true
-  port: 23576
+  port: 443
   type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 05 - Jewell
+    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
+    short-id: 9c56fddf237e8eaf
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 06 - Jewell
   server: 192.255.149.219
   udp: true
   port: 443
@@ -56,30 +59,21 @@ proxies:
     short-id: 96c3071ad2ae0e73
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 06 R43 - Jewell
-  server: 108.181.9.202
-  udp: true
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: G5p6ww4o67HB
 - name: 🇺🇸 美国 (United States) 07 - Jewell
-  server: 172.236.241.130
+  server: singapore.com
   udp: true
-  port: 443
+  port: 8443
   type: vless
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   tls: true
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  servername: itunes.apple.com
-  client-fingerprint: ''
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: itunes.apple.com
+      Host: c7dabe95.proxy-978.pages.dev
 - name: 🇺🇸 美国 (United States) 08 - Jewell
   server: 172.235.32.253
   udp: true
@@ -97,16 +91,54 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 09 - Jewell
-  server: 172.233.129.172
+- name: 🇺🇸 美国 (United States) 09 R51 - Jewell
+  server: 138.197.89.234
+  udp: true
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸 美国 (United States) 10 - Jewell
+  server: 172.66.47.45
+  udp: true
+  port: 2083
+  type: vless
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  tls: true
+  servername: wk1.f1w.de5.net
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wk1.f1w.de5.net
+- name: 🇺🇸 美国 (United States) 11 - Jewell
+  server: 172.236.241.130
   udp: true
   port: 443
   type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
   tls: true
   reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  servername: itunes.apple.com
+  client-fingerprint: ''
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 12 - Jewell
+  server: 172.235.50.209
+  udp: true
+  port: 443
+  type: vless
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  tls: true
+  reality-opts:
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -114,23 +146,43 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 美国 (United States) 10 R42 - Jewell
-  server: US122201.ssgreen.org
+- name: 🇺🇸 美国 (United States) 13 - Jewell
+  server: 199.68.156.123
   udp: true
   port: 443
-  type: vmess
-  uuid: caf59ea6-b5a1-4881-88e7-d268b6762324
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
   tls: true
-  servername: US122201.ssgreen.org
+  servername: notls.lukongtou.eu.org
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /wes
+    path: Telegram-WangCai2
     headers:
-      Host: US122201.ssgreen.org
-- name: 🇺🇸 美国 (United States) 11 - Jewell
+      Host: notls.lukongtou.eu.org
+- name: 🇺🇸 美国 (United States) 14 - Jewell
+  server: 47.254.74.103
+  udp: true
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸 美国 (United States) 15 - Jewell
+  server: 45.135.235.123
+  udp: true
+  port: 443
+  type: vless
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  tls: true
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- name: 🇺🇸 美国 (United States) 16 - Jewell
   server: 2.24.124.64
   udp: true
   port: 443
@@ -142,21 +194,38 @@ proxies:
     public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
     short-id: 9f1fc5a631ef3126
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 12 R46 - Jewell
-  server: 207.244.243.12
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 17 - Jewell
+  server: 172.235.51.71
   udp: true
   port: 443
   type: vless
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  servername: itunes.apple.com
+  client-fingerprint: ''
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 (United States) 18 - Jewell
+  server: 216.167.96.231
+  udp: true
+  port: 40410
+  type: vless
+  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  servername: www.cloudflare.com
+    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
+    short-id: d24288ca
+  servername: explore.amd.com
   client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 13 - Jewell
+- name: 🇺🇸 美国 (United States) 19 - Jewell
   server: vps.wannian.fun
   udp: true
   port: 8444
@@ -164,25 +233,33 @@ proxies:
   password: self:x6uDCwbYrdqPUcmotDvuGXOi
   sni: vps.wannian.fun
   skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 14 - Jewell
-  server: 43.110.53.59
+- name: 🇺🇸 美国 (United States) 20 R57 - Jewell
+  server: v53.emfast.top
   udp: true
-  port: 443
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇺🇸 美国 (United States) 15 - Jewell
-  server: 103.246.248.3
+  port: 8881
+  type: vmess
+  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v53.emfast.top
+- name: 🇺🇸 美国 (United States) 21 R67 - Jewell
+  server: 15.204.97.219
   udp: true
-  port: 443
+  port: 23576
   type: vless
-  uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
   tls: true
-  servername: pl.slopworks.co.uk
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 16 - Jewell
-  server: 172.64.145.93
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+  servername: fuck.rkn
+  client-fingerprint: safari
+- name: 🇺🇸 美国 (United States) 22 - Jewell
+  server: 172.66.0.1
   udp: true
   port: 443
   type: vmess
@@ -197,15 +274,125 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: 🇺🇸 美国 (United States) 17 - Jewell
-  server: 8.211.48.219
+- name: 🇺🇸 美国 (United States) 23 - Jewell
+  server: genshin-v4-valley2.damaoooo.com
+  udp: true
+  port: 40000
+  type: hysteria2
+  password: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
+  sni: genshin-v4-valley2.damaoooo.com
+  skip-cert-verify: false
+- name: 🇺🇸 美国 (United States) 24 - Jewell
+  server: 195.123.240.65
+  udp: true
+  port: 443
+  type: vless
+  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
+    short-id: 19296c9f1bf9c7b1
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇺🇸 美国 (United States) 25 - Jewell
+  server: cf.0sm.com
+  udp: true
+  port: 443
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 美国 (United States) 26 R51 - Jewell
+  server: working.betti1.workers.dev
+  udp: true
+  port: 2096
+  type: vless
+  uuid: c9dbf14a-cf9c-4faf-97ee-52fc460b3edc
+  tls: true
+  servername: working.betti1.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: working.betti1.workers.dev
+- name: 🇺🇸 美国 (United States) 27 R46 - Jewell
+  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  udp: true
+  port: 443
+  type: vless
+  uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+  tls: true
+  servername: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ffeb22b7540ede98
+    headers:
+      Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+- name: 🇺🇸 美国 (United States) 28 R50 - Jewell
+  server: 198.98.53.130
   udp: true
   port: 443
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇺🇸 美国 (United States) 18 - Jewell
-  server: latvia-1.shared-download.vip
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: 🇺🇸 美国 (United States) 29 - Jewell
+  server: 83.243.86.189
+  udp: true
+  port: 443
+  type: vless
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  tls: true
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: 3d6eb45b18abfd6a
+  servername: www.tradingview.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 30 - Jewell
+  server: lists.damnsanket.link
+  udp: true
+  port: 48048
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+- name: 🇺🇸 美国 (United States) 31 - Jewell
+  server: 104.24.154.5
+  udp: true
+  port: 8443
+  type: vless
+  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+  tls: true
+  servername: flow-turbo-727.deloy10120.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: flow-turbo-727.deloy10120.workers.dev
+- name: 🇺🇸 美国 (United States) 32 - Jewell
+  server: 103.246.248.3
+  udp: true
+  port: 443
+  type: vless
+  uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+  tls: true
+  servername: pl.slopworks.co.uk
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 33 - Jewell
+  server: 150.241.75.79
   udp: true
   port: 443
   type: vless
@@ -216,6 +403,61 @@ proxies:
     public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
     short-id: 6ba85179e30d4fc2
   servername: latvia-1.shared-download.vip
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 34 - Jewell
+  server: 13.143.239.156
+  udp: true
+  port: 443
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o
+    short-id: 49fc8f7b5d9f71ad
+  servername: 020684g.us3.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7d66dffa43a4
+- name: 🇺🇸 美国 (United States) 35 - Jewell
+  server: 104.17.47.58
+  udp: true
+  port: 2087
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  tls: true
+  servername: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+- name: 🇺🇸 美国 (United States) 36 - Jewell
+  server: 148.135.208.211
+  udp: true
+  port: 24471
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio
+    short-id: a8a92bcc6870ff9d
+  servername: golubka-kzn.ru
+  client-fingerprint: firefox
+- name: 🇺🇸 美国 (United States) 37 - Jewell
+  server: 13.143.137.15
+  udp: true
+  port: 31011
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik
+    short-id: 2ca519018b29c299
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -224,22 +466,41 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 - Jewell
   - 🇺🇸 美国 (United States) 02 - Jewell
-  - 🇺🇸 美国 (United States) 03 R57 - Jewell
-  - 🇺🇸 美国 (United States) 04 R67 - Jewell
+  - 🇺🇸 美国 (United States) 03 - Jewell
+  - 🇺🇸 美国 (United States) 04 - Jewell
   - 🇺🇸 美国 (United States) 05 - Jewell
-  - 🇺🇸 美国 (United States) 06 R43 - Jewell
+  - 🇺🇸 美国 (United States) 06 - Jewell
   - 🇺🇸 美国 (United States) 07 - Jewell
   - 🇺🇸 美国 (United States) 08 - Jewell
-  - 🇺🇸 美国 (United States) 09 - Jewell
-  - 🇺🇸 美国 (United States) 10 R42 - Jewell
+  - 🇺🇸 美国 (United States) 09 R51 - Jewell
+  - 🇺🇸 美国 (United States) 10 - Jewell
   - 🇺🇸 美国 (United States) 11 - Jewell
-  - 🇺🇸 美国 (United States) 12 R46 - Jewell
+  - 🇺🇸 美国 (United States) 12 - Jewell
   - 🇺🇸 美国 (United States) 13 - Jewell
   - 🇺🇸 美国 (United States) 14 - Jewell
   - 🇺🇸 美国 (United States) 15 - Jewell
   - 🇺🇸 美国 (United States) 16 - Jewell
   - 🇺🇸 美国 (United States) 17 - Jewell
   - 🇺🇸 美国 (United States) 18 - Jewell
+  - 🇺🇸 美国 (United States) 19 - Jewell
+  - 🇺🇸 美国 (United States) 20 R57 - Jewell
+  - 🇺🇸 美国 (United States) 21 R67 - Jewell
+  - 🇺🇸 美国 (United States) 22 - Jewell
+  - 🇺🇸 美国 (United States) 23 - Jewell
+  - 🇺🇸 美国 (United States) 24 - Jewell
+  - 🇺🇸 美国 (United States) 25 - Jewell
+  - 🇺🇸 美国 (United States) 26 R51 - Jewell
+  - 🇺🇸 美国 (United States) 27 R46 - Jewell
+  - 🇺🇸 美国 (United States) 28 R50 - Jewell
+  - 🇺🇸 美国 (United States) 29 - Jewell
+  - 🇺🇸 美国 (United States) 30 - Jewell
+  - 🇺🇸 美国 (United States) 31 - Jewell
+  - 🇺🇸 美国 (United States) 32 - Jewell
+  - 🇺🇸 美国 (United States) 33 - Jewell
+  - 🇺🇸 美国 (United States) 34 - Jewell
+  - 🇺🇸 美国 (United States) 35 - Jewell
+  - 🇺🇸 美国 (United States) 36 - Jewell
+  - 🇺🇸 美国 (United States) 37 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -247,21 +508,40 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 - Jewell
   - 🇺🇸 美国 (United States) 02 - Jewell
-  - 🇺🇸 美国 (United States) 03 R57 - Jewell
-  - 🇺🇸 美国 (United States) 04 R67 - Jewell
+  - 🇺🇸 美国 (United States) 03 - Jewell
+  - 🇺🇸 美国 (United States) 04 - Jewell
   - 🇺🇸 美国 (United States) 05 - Jewell
-  - 🇺🇸 美国 (United States) 06 R43 - Jewell
+  - 🇺🇸 美国 (United States) 06 - Jewell
   - 🇺🇸 美国 (United States) 07 - Jewell
   - 🇺🇸 美国 (United States) 08 - Jewell
-  - 🇺🇸 美国 (United States) 09 - Jewell
-  - 🇺🇸 美国 (United States) 10 R42 - Jewell
+  - 🇺🇸 美国 (United States) 09 R51 - Jewell
+  - 🇺🇸 美国 (United States) 10 - Jewell
   - 🇺🇸 美国 (United States) 11 - Jewell
-  - 🇺🇸 美国 (United States) 12 R46 - Jewell
+  - 🇺🇸 美国 (United States) 12 - Jewell
   - 🇺🇸 美国 (United States) 13 - Jewell
   - 🇺🇸 美国 (United States) 14 - Jewell
   - 🇺🇸 美国 (United States) 15 - Jewell
   - 🇺🇸 美国 (United States) 16 - Jewell
   - 🇺🇸 美国 (United States) 17 - Jewell
   - 🇺🇸 美国 (United States) 18 - Jewell
+  - 🇺🇸 美国 (United States) 19 - Jewell
+  - 🇺🇸 美国 (United States) 20 R57 - Jewell
+  - 🇺🇸 美国 (United States) 21 R67 - Jewell
+  - 🇺🇸 美国 (United States) 22 - Jewell
+  - 🇺🇸 美国 (United States) 23 - Jewell
+  - 🇺🇸 美国 (United States) 24 - Jewell
+  - 🇺🇸 美国 (United States) 25 - Jewell
+  - 🇺🇸 美国 (United States) 26 R51 - Jewell
+  - 🇺🇸 美国 (United States) 27 R46 - Jewell
+  - 🇺🇸 美国 (United States) 28 R50 - Jewell
+  - 🇺🇸 美国 (United States) 29 - Jewell
+  - 🇺🇸 美国 (United States) 30 - Jewell
+  - 🇺🇸 美国 (United States) 31 - Jewell
+  - 🇺🇸 美国 (United States) 32 - Jewell
+  - 🇺🇸 美国 (United States) 33 - Jewell
+  - 🇺🇸 美国 (United States) 34 - Jewell
+  - 🇺🇸 美国 (United States) 35 - Jewell
+  - 🇺🇸 美国 (United States) 36 - Jewell
+  - 🇺🇸 美国 (United States) 37 - Jewell
 rules:
 - MATCH,PROXIES

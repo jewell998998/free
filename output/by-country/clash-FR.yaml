@@ -4,21 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇷 法国 (France) 01 R41 - Jewell
-  server: fr3.starmy.store
+- name: 🇫🇷 法国 (France) 01 - Jewell
+  server: 177.202.118.69
   udp: true
-  port: 443
+  port: 3356
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
   tls: true
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  servername: fr3.starmy.store
-  client-fingerprint: chrome
+  servername: fr1-v6k.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 - name: 🇫🇷 法国 (France) 02 R41 - Jewell
-  server: 46.105.222.156
+  server: 46.105.222.153
   udp: true
   port: 1270
   type: vmess
@@ -29,7 +29,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 R41 - Jewell
-  server: 37.235.217.201
+  server: 9.247.23.186
   udp: true
   port: 443
   type: vless
@@ -63,37 +63,170 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 R41 - Jewell
-  server: 91.134.35.72
+  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
   udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 07 R64 - Jewell
+  server: 136.176.67.243
+  udp: true
+  port: 8443
+  type: trojan
+  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
+  sni: fr.pipewer.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 08 R41 - Jewell
+  server: fr30.enzonic.com
+  udp: true
+  port: 25707
+  type: vless
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇫🇷 法国 (France) 09 R41 - Jewell
+  server: 212.16.92.154
+  udp: true
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 10 R41 - Jewell
+  server: 212.16.92.154
+  udp: true
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: ''
+- name: 🇫🇷 法国 (France) 11 R41 - Jewell
+  server: 194.122.84.180
+  udp: true
+  port: 443
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 12 - Jewell
+  server: 185.193.89.217
+  udp: true
+  port: 8080
+  type: vless
+  uuid: 2edf4781-3d6b-4a0f-baa7-1c166d13dc49
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BsaBR1NV5_VDYJaoFvl3BJTUNA53z6ZaWk7lISMckXo
+    short-id: 2110b4298865114c
+  servername: api.mindbox.ru
+  client-fingerprint: randomized
+- name: 🇫🇷 法国 (France) 13 R41 - Jewell
+  server: 37.235.217.177
+  udp: true
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 14 - Jewell
+  server: 159.194.246.98
+  udp: true
+  port: 2083
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 15 - Jewell
+  server: 13.143.137.15
+  udp: true
+  port: 31503
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs
+    short-id: baae652d789193fc
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 16 R41 - Jewell
+  server: kfz.enzonic.dev
+  udp: true
+  port: 443
+  type: vless
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  tls: true
+  servername: kfz.enzonic.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 (France) 01 R41 - Jewell
+  - 🇫🇷 法国 (France) 01 - Jewell
   - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
   - 🇫🇷 法国 (France) 06 R41 - Jewell
+  - 🇫🇷 法国 (France) 07 R64 - Jewell
+  - 🇫🇷 法国 (France) 08 R41 - Jewell
+  - 🇫🇷 法国 (France) 09 R41 - Jewell
+  - 🇫🇷 法国 (France) 10 R41 - Jewell
+  - 🇫🇷 法国 (France) 11 R41 - Jewell
+  - 🇫🇷 法国 (France) 12 - Jewell
+  - 🇫🇷 法国 (France) 13 R41 - Jewell
+  - 🇫🇷 法国 (France) 14 - Jewell
+  - 🇫🇷 法国 (France) 15 - Jewell
+  - 🇫🇷 法国 (France) 16 R41 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 (France) 01 R41 - Jewell
+  - 🇫🇷 法国 (France) 01 - Jewell
   - 🇫🇷 法国 (France) 02 R41 - Jewell
   - 🇫🇷 法国 (France) 03 R41 - Jewell
   - 🇫🇷 法国 (France) 04 R41 - Jewell
   - 🇫🇷 法国 (France) 05 R41 - Jewell
   - 🇫🇷 法国 (France) 06 R41 - Jewell
+  - 🇫🇷 法国 (France) 07 R64 - Jewell
+  - 🇫🇷 法国 (France) 08 R41 - Jewell
+  - 🇫🇷 法国 (France) 09 R41 - Jewell
+  - 🇫🇷 法国 (France) 10 R41 - Jewell
+  - 🇫🇷 法国 (France) 11 R41 - Jewell
+  - 🇫🇷 法国 (France) 12 - Jewell
+  - 🇫🇷 法国 (France) 13 R41 - Jewell
+  - 🇫🇷 法国 (France) 14 - Jewell
+  - 🇫🇷 法国 (France) 15 - Jewell
+  - 🇫🇷 法国 (France) 16 R41 - Jewell
 rules:
 - MATCH,PROXIES

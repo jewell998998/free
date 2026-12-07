@@ -17,17 +17,27 @@ proxies:
     short-id: 05f4f85fdc6c1379
   servername: w-mebel.pro
   client-fingerprint: firefox
+- name: 🇨🇿 捷克 (Czech) 02 - Jewell
+  server: vpn.line.sdcsduhsdhfgsdf.ru
+  udp: true
+  port: 443
+  type: hysteria2
+  password: dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8
+  sni: vpn.line.sdcsduhsdhfgsdf.ru
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - Jewell
+  - 🇨🇿 捷克 (Czech) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - Jewell
+  - 🇨🇿 捷克 (Czech) 02 - Jewell
 rules:
 - MATCH,PROXIES

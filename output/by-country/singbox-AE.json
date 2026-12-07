@@ -5,14 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell",
-      "server": "216.24.57.1",
-      "server_port": 2095,
-      "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
+      "tag": "🇦🇪 阿联酋 (UAE) 01 - Jewell",
+      "server": "217.60.147.54",
+      "server_port": 443,
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
+      "tls": {
+        "enabled": true,
+        "server_name": "217.60.147.54",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
       "transport": {
-        "type": "httpupgrade",
-        "path": "/",
-        "host": "xn--alspeedtest.net.onlinewebsite24.ir"
+        "type": "grpc"
       }
     },
     {
@@ -20,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell"
+        "🇦🇪 阿联酋 (UAE) 01 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell"
+        "🇦🇪 阿联酋 (UAE) 01 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

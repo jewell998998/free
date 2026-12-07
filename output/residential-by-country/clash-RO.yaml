@@ -4,27 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇦 乌克兰 (Ukraine) 01 - Jewell
-  server: 201.8.89.27
+- name: 🇷🇴 罗马尼亚 (Romania) 01 (家宽) - Jewell
+  server: 187.54.9.18
   udp: true
-  port: 2053
-  type: vless
-  uuid: b5d4af5d-2a55-4c29-804c-00c92f05a8e2
-  tls: true
-  servername: dunomu.com
+  port: 8443
+  type: hysteria2
+  password: 2b6935ab-328e-4689-82b2-5bb7a62e5166
+  sni: ro.static-s3.org
   skip-cert-verify: false
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇦 乌克兰 (Ukraine) 01 - Jewell
+  - 🇷🇴 罗马尼亚 (Romania) 01 (家宽) - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇦 乌克兰 (Ukraine) 01 - Jewell
+  - 🇷🇴 罗马尼亚 (Romania) 01 (家宽) - Jewell
 rules:
 - MATCH,PROXIES

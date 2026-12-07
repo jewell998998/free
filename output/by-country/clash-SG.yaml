@@ -5,6 +5,36 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - Jewell
+  server: help1.digikala-aparat-zula.com
+  udp: true
+  port: 443
+  type: vless
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  tls: true
+  servername: wallweb8.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
+- name: 🇸🇬 新加坡 (Singapore) 02 - Jewell
+  server: 104.24.181.93
+  udp: true
+  port: 8443
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 03 - Jewell
   server: 66.90.116.144
   udp: true
   port: 443
@@ -12,14 +42,55 @@ proxies:
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   sni: app.streamru30.net
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 02 R51 - Jewell
-  server: 128.199.172.224
+- name: 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  server: support.zoom.us
   udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 03 - Jewell
+  port: 80
+  type: vless
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🇸🇬 新加坡 (Singapore) 05 - Jewell
+  server: 140.245.113.33
+  udp: true
+  port: 443
+  type: vless
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+  servername: learn.microsoft.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 06 - Jewell
+  server: cloudzy.tvbs747.eu.cc
+  udp: true
+  port: 443
+  type: vless
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  tls: true
+  servername: cloudzy.tvbs747.eu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇸🇬 新加坡 (Singapore) 07 - Jewell
+  server: 92.243.74.21
+  udp: true
+  port: 443
+  type: vless
+  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
+  servername: gm2.omgcloud.ru
+  client-fingerprint: edge
+- name: 🇸🇬 新加坡 (Singapore) 08 - Jewell
   server: 66.90.116.78
   udp: true
   port: 443
@@ -32,63 +103,31 @@ proxies:
     short-id: e148f71a25c7f167
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 04 R51 - Jewell
-  server: 68.183.227.4
-  udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 R57 - Jewell
-  server: 172.237.73.233
-  udp: true
-  port: 1081
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: -W2B5aIckISJpMBMz-NaTw
-- name: 🇸🇬 新加坡 (Singapore) 06 - Jewell
-  server: 45.32.126.249
-  udp: true
-  port: 443
-  type: vless
-  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
-    short-id: aac3e885ab704d81
-  servername: www.microsoft.com
-  client-fingerprint: ''
-- name: 🇸🇬 新加坡 (Singapore) 07 R54 - Jewell
-  server: 128.1.186.73
-  udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 02 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
   - 🇸🇬 新加坡 (Singapore) 03 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 R51 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 R57 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
   - 🇸🇬 新加坡 (Singapore) 06 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 07 R54 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 07 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 02 R51 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
   - 🇸🇬 新加坡 (Singapore) 03 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 R51 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 R57 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
   - 🇸🇬 新加坡 (Singapore) 06 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 07 R54 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 07 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 - Jewell
 rules:
 - MATCH,PROXIES

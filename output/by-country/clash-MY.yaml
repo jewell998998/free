@@ -1,0 +1,54 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇲🇾 马来西亚 (Malaysia) 01 - Jewell
+  server: 47.250.209.214
+  udp: true
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾 马来西亚 (Malaysia) 02 - Jewell
+  server: 47.250.51.167
+  udp: true
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾 马来西亚 (Malaysia) 03 - Jewell
+  server: 47.250.88.209
+  udp: true
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾 马来西亚 (Malaysia) 04 - Jewell
+  server: 47.250.37.244
+  udp: true
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇲🇾 马来西亚 (Malaysia) 01 - Jewell
+  - 🇲🇾 马来西亚 (Malaysia) 02 - Jewell
+  - 🇲🇾 马来西亚 (Malaysia) 03 - Jewell
+  - 🇲🇾 马来西亚 (Malaysia) 04 - Jewell
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇲🇾 马来西亚 (Malaysia) 01 - Jewell
+  - 🇲🇾 马来西亚 (Malaysia) 02 - Jewell
+  - 🇲🇾 马来西亚 (Malaysia) 03 - Jewell
+  - 🇲🇾 马来西亚 (Malaysia) 04 - Jewell
+rules:
+- MATCH,PROXIES

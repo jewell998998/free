@@ -5,12 +5,52 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - Jewell
-  server: 66.90.116.144
+  server: 66.90.116.78
   udp: true
   port: 443
-  type: hysteria2
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  sni: app.streamru30.net
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 02 - Jewell
+  server: 144.172.85.49
+  udp: true
+  port: 443
+  type: vless
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8
+    short-id: c76239986946076a
+  servername: www.detik.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
+  server: 128.199.172.224
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
+  server: 68.183.227.45
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 05 R56 - Jewell
+  server: free.free-host.store
+  udp: true
+  port: 443
+  type: trojan
+  password: gkar06wxcx9xu4uw
+  sni: free.free-host.store
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -18,11 +58,19 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 R56 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 R56 - Jewell
 rules:
 - MATCH,PROXIES

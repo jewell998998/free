@@ -5,64 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - Jewell
-  server: 153.56.231.82
+  server: 130.78.31.226
   udp: true
   port: 443
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  tls: true
-  reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f285e2f0f29d
-- name: 🇵🇱 波兰 (Poland) 02 - Jewell
-  server: 151.245.112.156
-  udp: true
-  port: 443
-  type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  tls: true
-  reality-opts:
-    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-    short-id: 5a315c38f545398e
-  servername: 4f008dg.pl9.nodegate.club
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c93d46252fef
-- name: 🇵🇱 波兰 (Poland) 03 - Jewell
-  server: 201.8.64.248
-  udp: true
-  port: 443
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: a5c428d0-101b-49e6-b644-847b9eff71af
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
-    short-id: 187fa174c9540a27
-  servername: d6ae3ft.pl4.nodegate.club
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04 - Jewell
-  server: 85d9e9g.pl17.hopnode.icu
-  udp: true
-  port: 443
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: 5cbfeb6eeec6c9d0
-  servername: 85d9e9g.pl17.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇵🇱 波兰 (Poland) 05 - Jewell
+  servername: 130.78.31.226
+  skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇵🇱 波兰 (Poland) 02 - Jewell
   server: 217.60.25.67
   udp: true
   port: 443
@@ -80,9 +33,6 @@ proxy-groups:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01 - Jewell
   - 🇵🇱 波兰 (Poland) 02 - Jewell
-  - 🇵🇱 波兰 (Poland) 03 - Jewell
-  - 🇵🇱 波兰 (Poland) 04 - Jewell
-  - 🇵🇱 波兰 (Poland) 05 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,8 +40,5 @@ proxy-groups:
   proxies:
   - 🇵🇱 波兰 (Poland) 01 - Jewell
   - 🇵🇱 波兰 (Poland) 02 - Jewell
-  - 🇵🇱 波兰 (Poland) 03 - Jewell
-  - 🇵🇱 波兰 (Poland) 04 - Jewell
-  - 🇵🇱 波兰 (Poland) 05 - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - Jewell
-  server: 217.60.147.54
+  server: 31.59.169.173
   udp: true
   port: 443
   type: vless
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
   tls: true
-  servername: 217.60.147.54
-  skip-cert-verify: false
-  client-fingerprint: edge
+  reality-opts:
+    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
+    short-id: f3893dce87b95694
+  servername: 31-59-169-173.sslip.io
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: ''
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select

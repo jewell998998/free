@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 01 R47 - Jewell",
+      "tag": "🇨🇭 瑞士 (Switzerland) 01 R50 - Jewell",
       "server": "45.90.59.15",
       "server_port": 443,
       "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
@@ -15,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -45,43 +45,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 03 - Jewell",
-      "server": "4b7159t.ch3.nodegate.club",
-      "server_port": 443,
-      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "4b7159t.ch3.nodegate.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4",
-          "short_id": "2c2219a4915ce0b8"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇭 瑞士 (Switzerland) 01 R47 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 03 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 R50 - Jewell",
+        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇭 瑞士 (Switzerland) 01 R47 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 03 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 R50 - Jewell",
+        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

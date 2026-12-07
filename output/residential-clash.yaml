@@ -4,37 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (移动家宽) - Jewell
-  server: 172.67.67.178
-  udp: true
-  port: 443
-  type: vless
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  tls: true
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-- name: 🇩🇪 德国 (Germany) 02 (家宽) - Jewell
-  server: 172.64.88.98
-  udp: true
-  port: 443
-  type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
-  tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
-    headers:
-      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
-- name: 🇨🇦 加拿大 (Canada) 03 (家宽) - Jewell
+- name: 🇨🇦 加拿大 (Canada) 01 (家宽) - Jewell
   server: 184.107.141.234
   udp: true
   port: 443
@@ -54,16 +24,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (移动家宽) - Jewell
-  - 🇩🇪 德国 (Germany) 02 (家宽) - Jewell
-  - 🇨🇦 加拿大 (Canada) 03 (家宽) - Jewell
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (移动家宽) - Jewell
-  - 🇩🇪 德国 (Germany) 02 (家宽) - Jewell
-  - 🇨🇦 加拿大 (Canada) 03 (家宽) - Jewell
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇱 以色列 (Israel) 01 - Jewell
-  server: 196.242.10.64
+  server: 45.9.120.46
   udp: true
   port: 443
   type: vless
@@ -15,21 +15,36 @@ proxies:
     public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
     short-id: 93dc5bd3c245edc3
   servername: 00a70eg.il1.safetunn.shop
-  client-fingerprint: ''
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 6b8f273de0a8
+- name: 🇮🇱 以色列 (Israel) 02 - Jewell
+  server: 170.168.12.18
+  udp: true
+  port: 8443
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg
+    short-id: 583da7ff2ec7efa9
+  servername: betmenvpn.store
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇱 以色列 (Israel) 01 - Jewell
+  - 🇮🇱 以色列 (Israel) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇱 以色列 (Israel) 01 - Jewell
+  - 🇮🇱 以色列 (Israel) 02 - Jewell
 rules:
 - MATCH,PROXIES

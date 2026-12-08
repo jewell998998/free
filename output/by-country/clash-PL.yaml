@@ -5,16 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - Jewell
-  server: 130.78.31.226
+  server: 2.26.188.42
   udp: true
   port: 443
   type: vless
-  uuid: a5c428d0-101b-49e6-b644-847b9eff71af
+  uuid: dab82fd3-2ca5-4379-bf52-28aff793c106
   flow: xtls-rprx-vision
   tls: true
-  servername: 130.78.31.226
-  skip-cert-verify: false
-  client-fingerprint: edge
+  reality-opts:
+    public-key: FLQuXYIBNP3fvac0E06vV99qN-643NkUvTEVaDDD83Q
+    short-id: 4b
+  servername: pl2-balancer.gmsc.store
+  client-fingerprint: qq
 - name: 🇵🇱 波兰 (Poland) 02 - Jewell
   server: 217.60.25.67
   udp: true

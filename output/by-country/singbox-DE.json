@@ -6,22 +6,50 @@
     {
       "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 01 - Jewell",
-      "server": "files.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "server": "104.27.127.133",
+      "server_port": 2083,
+      "uuid": "d21d1bf2-206a-41c6-a40c-49bdd1f6f3be",
       "tls": {
         "enabled": true,
-        "server_name": "files.plumstatic.com",
-        "insecure": false
+        "server_name": "net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/ws"
+        "path": "/c216a10ece89acba",
+        "headers": {
+          "Host": "net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 02 - Jewell",
+      "server": "177.3.216.57",
+      "server_port": 443,
+      "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tradingview.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38",
+          "short_id": "8f3c6e2a1b5d4f09"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 03 - Jewell",
       "server": "31.58.182.10",
       "server_port": 443,
       "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
@@ -44,60 +72,161 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 04 - Jewell",
+      "server": "dc1.evilnet.lat",
+      "server_port": 443,
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "tls": {
+        "enabled": true,
+        "server_name": "dc1.evilnet.lat",
+        "insecure": false
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03 - Jewell",
+      "tag": "🇩🇪 德国 (Germany) 05 - Jewell",
+      "server": "62.60.217.179",
+      "server_port": 5201,
+      "method": "chacha20-ietf-poly1305",
+      "password": "BNDtU91x8eOgexH9fnkWAA=="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 06 - Jewell",
       "server": "167.233.182.220",
       "server_port": 4680,
       "method": "2022-blake3-aes-128-gcm",
       "password": "1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ=="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 07 - Jewell",
+      "server": "178.105.36.17",
+      "server_port": 4680,
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ=="
+    },
+    {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 04 - Jewell",
-      "server": "178.104.236.189",
-      "server_port": 8455,
-      "uuid": "fa6709ba-adf4-4303-a5b0-a6004fe5a584",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇩🇪 德国 (Germany) 08 - Jewell",
+      "server": "45.86.158.161",
+      "server_port": 443,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
       "tls": {
         "enabled": true,
-        "server_name": "sberbank.ru",
+        "server_name": "3b7aa1g.de15.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA",
-          "short_id": "802d309a6102f126"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 05 - Jewell",
-      "server": "172.67.74.177",
-      "server_port": 2083,
-      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-      "tls": {
-        "enabled": true,
-        "server_name": "site.check-looks.space",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "public_key": "zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng",
+          "short_id": "b6bad1d8c4bb927c"
         }
       },
       "transport": {
+        "type": "grpc",
+        "service_name": "70cb2491eae5"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 09 - Jewell",
+      "server": "45.139.196.53",
+      "server_port": 443,
+      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
+      "tls": {
+        "enabled": true,
+        "server_name": "us.oneokser.com",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 10 - Jewell",
+      "server": "45.139.196.56",
+      "server_port": 443,
+      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
+      "tls": {
+        "enabled": true,
+        "server_name": "edge1.oneokser.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 11 - Jewell",
+      "server": "62.60.217.179",
+      "server_port": 7777,
+      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+      "security": "auto",
+      "transport": {
         "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "site.check-looks.space"
+        "path": "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 12 - Jewell",
+      "server": "45.139.196.59",
+      "server_port": 443,
+      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
+      "tls": {
+        "enabled": true,
+        "server_name": "proxy.oneokser.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 13 - Jewell",
+      "server": "n-eu-kdcs.cedarloopsync.com",
+      "server_port": 3444,
+      "uuid": "ec55cce3-9349-42a5-a90e-75755f636a4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc",
+          "short_id": "ee51be1a0a1a8ca7"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 06 - Jewell",
+      "tag": "🇩🇪 德国 (Germany) 14 - Jewell",
+      "server": "n-eu-kdcs.cedarloopsync.com",
+      "server_port": 8443,
+      "uuid": "88896e1e-f57f-4756-8b8c-03c957c52638",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "n-eu-kdcs.cedarloopsync.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc",
+          "short_id": "05f38d9594e5b99b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 15 - Jewell",
       "server": "179.254.115.194",
       "server_port": 8443,
       "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
@@ -118,38 +247,17 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 07 - Jewell",
-      "server": "206.1.96.127",
-      "server_port": 443,
-      "uuid": "fdfd03d4-ba56-477d-b76d-ed7076a8f747",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "efdbect.de2.nodegate.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "yeXTH-kmORnUK1fPkXOa1yI8VkFmGPHd0Zdrc051cTc",
-          "short_id": "ed7319f5ae27a88a"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 08 - Jewell",
-      "server": "46.149.68.20",
-      "server_port": 8457,
-      "uuid": "fbcfc513-04da-40dc-ae87-c48466dd1d35",
+      "tag": "🇩🇪 德国 (Germany) 16 - Jewell",
+      "server": "178.104.236.189",
+      "server_port": 8455,
+      "uuid": "5b707e2d-cbcf-4867-8fad-1099a7c0b548",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "ads.x5.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -160,29 +268,180 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 09 - Jewell",
-      "server": "185.255.115.103",
+      "tag": "🇩🇪 德国 (Germany) 17 - Jewell",
+      "server": "37.46.199.138",
       "server_port": 443,
-      "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+      "uuid": "14185c26-c66d-0004-ac76-8718af263464",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "4935e4t.de25.h1clayd.click",
+        "server_name": "key-master-saver.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw",
-          "short_id": "6976d670818644cc"
+          "public_key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+          "short_id": "1c3e8241a8743df9"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 18 - Jewell",
+      "server": "n-eu-kdcs.cedarloopsync.com",
+      "server_port": 8444,
+      "password": "/ePbb0p3SYbaNNNHIaV+f9jineCeAv0h",
+      "tls": {
+        "enabled": true,
+        "server_name": "n-eu-kdcs.cedarloopsync.com",
+        "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "sKt8jyHeuoAfPlYZqNqULtZAknPZatHF"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 19 - Jewell",
+      "server": "n-eu-oidh.amberfieldtech.com",
+      "server_port": 3444,
+      "uuid": "3878cfe7-36be-44d3-916d-08eb1ae0cec0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw",
+          "short_id": "6470aaac3af29cfc"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 20 - Jewell",
+      "server": "n-eu-oidh.amberfieldtech.com",
+      "server_port": 9443,
+      "uuid": "3878cfe7-36be-44d3-916d-08eb1ae0cec0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw",
+          "short_id": "f0e7bc9cbdf5eab3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 21 - Jewell",
+      "server": "n-eu-oidh.amberfieldtech.com",
+      "server_port": 8443,
+      "uuid": "b8f74944-eece-4b77-bd5e-d7a37a737275",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "n-eu-oidh.amberfieldtech.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw",
+          "short_id": "3315a86ce173209a"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 22 - Jewell",
+      "server": "n-eu-oidh.amberfieldtech.com",
+      "server_port": 3443,
+      "uuid": "b8f74944-eece-4b77-bd5e-d7a37a737275",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw",
+          "short_id": "3b729f8520c65f30"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 23 - Jewell",
+      "server": "151.241.173.79",
+      "server_port": 443,
+      "uuid": "9be4a83d-3717-418d-a845-e49147cf7d63",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw",
+          "short_id": "c0129ed0f372d951"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 24 - Jewell",
+      "server": "n-eu-oidh.amberfieldtech.com",
+      "server_port": 8444,
+      "password": "PxIE6CPCwqanLO9RUSz88f9jELFR1H5B",
+      "tls": {
+        "enabled": true,
+        "server_name": "n-eu-oidh.amberfieldtech.com",
+        "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 25 - Jewell",
+      "server": "104.24.0.1",
+      "server_port": 2052,
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+      "transport": {
+        "type": "ws",
+        "path": "/rain1226",
+        "headers": {
+          "Host": "eu02.123450908.xyz"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪 德国 (Germany) 10 R65 - Jewell",
-      "server": "vlesse.fsonwon.tech",
+      "tag": "🇩🇪 德国 (Germany) 26 R65 - Jewell",
+      "server": "172.104.240.130",
       "server_port": 8080,
       "uuid": "1100b632-d82f-4427-ae6b-608cbeb48d46",
       "security": "auto",
@@ -191,6 +450,258 @@
         "path": "/vmess",
         "headers": {
           "Host": "vlesse.fsonwon.tech"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 27 - Jewell",
+      "server": "static.220.106.98.91.clients.your-server.de",
+      "server_port": 443,
+      "uuid": "bf8a56f8-f38b-4d7a-8a68-3332fa8a2223",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.129.175.55.162.clients.your-server.de",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 28 - Jewell",
+      "server": "2.26.11.234",
+      "server_port": 9543,
+      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 29 - Jewell",
+      "server": "n-eu-oidh.amberfieldtech.com",
+      "server_port": 2443,
+      "uuid": "b8f74944-eece-4b77-bd5e-d7a37a737275",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw",
+          "short_id": "a4dd201f832f2605"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 30 - Jewell",
+      "server": "brookhaven.moltex.click",
+      "server_port": 443,
+      "uuid": "13eb2cb0-2666-4f29-9807-338e808014dd",
+      "tls": {
+        "enabled": true,
+        "server_name": "brookhaven.moltex.click",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "glush.wifi.v1"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 31 R45 - Jewell",
+      "server": "57.129.113.16",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "NcAXc0UZI6yQJE1p8QmOv8"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 32 - Jewell",
+      "server": "217.199.254.76",
+      "server_port": 443,
+      "password": "4fe6b45f9f1a4556b3161ce716e7ebd3",
+      "tls": {
+        "enabled": true,
+        "server_name": "ru12.abyssguard.online",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 33 - Jewell",
+      "server": "172.64.150.13",
+      "server_port": 2083,
+      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+      "tls": {
+        "enabled": true,
+        "server_name": "site.check-looks.space",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "site.check-looks.space"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 34 - Jewell",
+      "server": "151.241.173.122",
+      "server_port": 443,
+      "uuid": "61e05716-d2dd-47e0-914e-8d1eb6e7f952",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA",
+          "short_id": "4fc5cca298754087"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 35 - Jewell",
+      "server": "areal1.greewebservices.ir",
+      "server_port": 2425,
+      "uuid": "805176fb-9aef-4dd9-88de-ffa8d66d7b83",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.googleapis.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o",
+          "short_id": "9b60d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 36 - Jewell",
+      "server": "46.149.68.20",
+      "server_port": 8457,
+      "uuid": "fbcfc513-04da-40dc-ae87-c48466dd1d35",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ads.x5.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA",
+          "short_id": "802d309a6102f126"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 37 - Jewell",
+      "server": "78.135.77.144",
+      "server_port": 443,
+      "uuid": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "875527t.de-p2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4",
+          "short_id": "21bd66a6eed6fbff"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 38 - Jewell",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 39 - Jewell",
+      "server": "132.243.163.125",
+      "server_port": 443,
+      "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "4935e4t.de25.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw",
+          "short_id": "6976d670818644cc"
         }
       }
     },
@@ -208,7 +719,36 @@
         "🇩🇪 德国 (Germany) 07 - Jewell",
         "🇩🇪 德国 (Germany) 08 - Jewell",
         "🇩🇪 德国 (Germany) 09 - Jewell",
-        "🇩🇪 德国 (Germany) 10 R65 - Jewell"
+        "🇩🇪 德国 (Germany) 10 - Jewell",
+        "🇩🇪 德国 (Germany) 11 - Jewell",
+        "🇩🇪 德国 (Germany) 12 - Jewell",
+        "🇩🇪 德国 (Germany) 13 - Jewell",
+        "🇩🇪 德国 (Germany) 14 - Jewell",
+        "🇩🇪 德国 (Germany) 15 - Jewell",
+        "🇩🇪 德国 (Germany) 16 - Jewell",
+        "🇩🇪 德国 (Germany) 17 - Jewell",
+        "🇩🇪 德国 (Germany) 18 - Jewell",
+        "🇩🇪 德国 (Germany) 19 - Jewell",
+        "🇩🇪 德国 (Germany) 20 - Jewell",
+        "🇩🇪 德国 (Germany) 21 - Jewell",
+        "🇩🇪 德国 (Germany) 22 - Jewell",
+        "🇩🇪 德国 (Germany) 23 - Jewell",
+        "🇩🇪 德国 (Germany) 24 - Jewell",
+        "🇩🇪 德国 (Germany) 25 - Jewell",
+        "🇩🇪 德国 (Germany) 26 R65 - Jewell",
+        "🇩🇪 德国 (Germany) 27 - Jewell",
+        "🇩🇪 德国 (Germany) 28 - Jewell",
+        "🇩🇪 德国 (Germany) 29 - Jewell",
+        "🇩🇪 德国 (Germany) 30 - Jewell",
+        "🇩🇪 德国 (Germany) 31 R45 - Jewell",
+        "🇩🇪 德国 (Germany) 32 - Jewell",
+        "🇩🇪 德国 (Germany) 33 - Jewell",
+        "🇩🇪 德国 (Germany) 34 - Jewell",
+        "🇩🇪 德国 (Germany) 35 - Jewell",
+        "🇩🇪 德国 (Germany) 36 - Jewell",
+        "🇩🇪 德国 (Germany) 37 - Jewell",
+        "🇩🇪 德国 (Germany) 38 - Jewell",
+        "🇩🇪 德国 (Germany) 39 - Jewell"
       ]
     },
     {
@@ -224,7 +764,36 @@
         "🇩🇪 德国 (Germany) 07 - Jewell",
         "🇩🇪 德国 (Germany) 08 - Jewell",
         "🇩🇪 德国 (Germany) 09 - Jewell",
-        "🇩🇪 德国 (Germany) 10 R65 - Jewell"
+        "🇩🇪 德国 (Germany) 10 - Jewell",
+        "🇩🇪 德国 (Germany) 11 - Jewell",
+        "🇩🇪 德国 (Germany) 12 - Jewell",
+        "🇩🇪 德国 (Germany) 13 - Jewell",
+        "🇩🇪 德国 (Germany) 14 - Jewell",
+        "🇩🇪 德国 (Germany) 15 - Jewell",
+        "🇩🇪 德国 (Germany) 16 - Jewell",
+        "🇩🇪 德国 (Germany) 17 - Jewell",
+        "🇩🇪 德国 (Germany) 18 - Jewell",
+        "🇩🇪 德国 (Germany) 19 - Jewell",
+        "🇩🇪 德国 (Germany) 20 - Jewell",
+        "🇩🇪 德国 (Germany) 21 - Jewell",
+        "🇩🇪 德国 (Germany) 22 - Jewell",
+        "🇩🇪 德国 (Germany) 23 - Jewell",
+        "🇩🇪 德国 (Germany) 24 - Jewell",
+        "🇩🇪 德国 (Germany) 25 - Jewell",
+        "🇩🇪 德国 (Germany) 26 R65 - Jewell",
+        "🇩🇪 德国 (Germany) 27 - Jewell",
+        "🇩🇪 德国 (Germany) 28 - Jewell",
+        "🇩🇪 德国 (Germany) 29 - Jewell",
+        "🇩🇪 德国 (Germany) 30 - Jewell",
+        "🇩🇪 德国 (Germany) 31 R45 - Jewell",
+        "🇩🇪 德国 (Germany) 32 - Jewell",
+        "🇩🇪 德国 (Germany) 33 - Jewell",
+        "🇩🇪 德国 (Germany) 34 - Jewell",
+        "🇩🇪 德国 (Germany) 35 - Jewell",
+        "🇩🇪 德国 (Germany) 36 - Jewell",
+        "🇩🇪 德国 (Germany) 37 - Jewell",
+        "🇩🇪 德国 (Germany) 38 - Jewell",
+        "🇩🇪 德国 (Germany) 39 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

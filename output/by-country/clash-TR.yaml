@@ -11,11 +11,23 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - Jewell
-  server: 188.132.174.237
+  server: 185.71.219.37
   udp: true
-  port: 44309
+  port: 2089
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: 🇹🇷 土耳其 (Turkey) 03 - Jewell
+  server: 83.141.70.194
+  udp: true
+  port: 443
   type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  uuid: 81307067-a97f-426b-a777-568bbd9204eb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 0igt8445.nexprox.tech
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -23,6 +35,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Jewell
   - 🇹🇷 土耳其 (Turkey) 02 - Jewell
+  - 🇹🇷 土耳其 (Turkey) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -30,5 +43,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Jewell
   - 🇹🇷 土耳其 (Turkey) 02 - Jewell
+  - 🇹🇷 土耳其 (Turkey) 03 - Jewell
 rules:
 - MATCH,PROXIES

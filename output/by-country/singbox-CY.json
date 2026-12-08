@@ -5,25 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - Jewell",
-      "server": "184.107.141.234",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - Jewell",
+      "server": "3ac64dg.msk5.hopnode.icu",
       "server_port": 443,
-      "uuid": "bf4d05cd-d7b3-44c5-96d2-7588d771f6ec",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "tls": {
         "enabled": true,
-        "server_name": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev",
-        "insecure": false,
+        "server_name": "3ac64dg.msk5.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
+          "short_id": "36042356472229fd"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev"
-        }
+        "type": "grpc",
+        "service_name": "df15f9ab7ee1"
       }
     },
     {
@@ -31,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇦 加拿大 (Canada) 01 (家宽) - Jewell"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇦 加拿大 (Canada) 01 (家宽) - Jewell"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

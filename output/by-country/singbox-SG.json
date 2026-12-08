@@ -4,8 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇸🇬 新加坡 (Singapore) 01 - Jewell",
+      "server": "66.90.116.144",
+      "server_port": 443,
+      "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.streamru30.net",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 02 - Jewell",
+      "server": "cloudzy.tvbs747.eu.cc",
+      "server_port": 443,
+      "uuid": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudzy.tvbs747.eu.cc",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "cloudzy.tvbs747.eu.cc"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 03 - Jewell",
       "server": "66.90.116.78",
       "server_port": 443,
       "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
@@ -15,7 +46,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -25,57 +56,36 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 02 - Jewell",
-      "server": "144.172.85.49",
-      "server_port": 443,
-      "uuid": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.detik.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8",
-          "short_id": "c76239986946076a"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 03 R50 - Jewell",
-      "server": "128.199.172.224",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
       "type": "shadowsocks",
       "tag": "🇸🇬 新加坡 (Singapore) 04 R50 - Jewell",
-      "server": "68.183.227.45",
+      "server": "68.183.235.122",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
-      "type": "trojan",
+      "type": "shadowsocks",
       "tag": "🇸🇬 新加坡 (Singapore) 05 R56 - Jewell",
-      "server": "free.free-host.store",
-      "server_port": 443,
-      "password": "gkar06wxcx9xu4uw",
-      "tls": {
-        "enabled": true,
-        "server_name": "free.free-host.store",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "server": "sg-telegram-khp25-viber-09773510813.premiumx.giize.com",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "3042ff85fdcd417596b4924248632819"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 06 R50 - Jewell",
+      "server": "68.183.227.4",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 07 R54 - Jewell",
+      "server": "128.1.186.73",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "selector",
@@ -84,9 +94,11 @@
         "auto",
         "🇸🇬 新加坡 (Singapore) 01 - Jewell",
         "🇸🇬 新加坡 (Singapore) 02 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 03 R50 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 03 - Jewell",
         "🇸🇬 新加坡 (Singapore) 04 R50 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 05 R56 - Jewell"
+        "🇸🇬 新加坡 (Singapore) 05 R56 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 06 R50 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 07 R54 - Jewell"
       ]
     },
     {
@@ -95,9 +107,11 @@
       "outbounds": [
         "🇸🇬 新加坡 (Singapore) 01 - Jewell",
         "🇸🇬 新加坡 (Singapore) 02 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 03 R50 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 03 - Jewell",
         "🇸🇬 新加坡 (Singapore) 04 R50 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 05 R56 - Jewell"
+        "🇸🇬 新加坡 (Singapore) 05 R56 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 06 R50 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 07 R54 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

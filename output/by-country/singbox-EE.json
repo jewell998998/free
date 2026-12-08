@@ -6,6 +6,18 @@
     {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell",
+      "server": "216.24.57.1",
+      "server_port": 2095,
+      "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/",
+        "host": "xn--alspeedtest.net.onlinewebsite24.ir"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell",
       "server": "2.27.243.120",
       "server_port": 443,
       "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
@@ -15,7 +27,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -24,18 +36,43 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell",
+      "server": "77.239.126.156",
+      "server_port": 443,
+      "uuid": "dab82fd3-2ca5-4379-bf52-28aff793c106",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ee2-balancer.gmsc.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "kEa6jlXPBrk-7NQGGR-mN6An1eXHEwSd2DMMNhtLQEU",
+          "short_id": "0922ca730299d13f"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell",
+        "🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell",
+        "🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell",
+        "🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell",
+        "🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

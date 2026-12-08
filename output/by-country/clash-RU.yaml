@@ -5,26 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - Jewell
-  server: 212.233.120.92
+  server: xinnusvpn.duckdns.org
   udp: true
-  port: 8880
+  port: 8443
   type: vless
-  uuid: f2423b77-323b-4b30-bb26-2605d9cc49d4
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   tls: true
-  servername: cdn.juk.su
+  servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /wsnl
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Jewell
-  server: 81.163.22.114
+  server: 81.177.219.4
   udp: true
   port: 443
   type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 3a0db1fb-e93b-0001-bbe8-a5e7fe82c4b1
   tls: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+  servername: slcsfwdmiiqqlcfmen.fcloudservices.site
   skip-cert-verify: false
   client-fingerprint: firefox
 proxy-groups:

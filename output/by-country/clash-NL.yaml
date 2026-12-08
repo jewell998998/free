@@ -5,6 +5,66 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 - Jewell
+  server: 172.64.147.22
+  udp: true
+  port: 443
+  type: vless
+  uuid: 13682b28-a4d6-409b-95d3-d703b87e5111
+  tls: true
+  servername: working.prodarsalan808.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: working.prodarsalan808.workers.dev
+- name: 🇳🇱 荷兰 (Netherlands) 02 - Jewell
+  server: www.speedtest.net
+  udp: true
+  port: 2053
+  type: vless
+  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
+  tls: true
+  servername: super-union-c1de.tyjdt4yy.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: super-union-c1de.tyjdt4yy.workers.dev
+- name: 🇳🇱 荷兰 (Netherlands) 03 - Jewell
+  server: www.speedtest.net
+  udp: true
+  port: 443
+  type: vless
+  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
+  tls: true
+  servername: super-union-c1de.tyjdt4yy.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: super-union-c1de.tyjdt4yy.workers.dev
+- name: 🇳🇱 荷兰 (Netherlands) 04 - Jewell
+  server: nl-egl-1.opentun.net
+  udp: true
+  port: 8443
+  type: vless
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
+- name: 🇳🇱 荷兰 (Netherlands) 05 - Jewell
   server: 177.3.219.101
   udp: true
   port: 443
@@ -15,47 +75,19 @@ proxies:
     public-key: bjwQx4aCvT8GP033WBFfZbjoABl4mTi5J9hIZS9lV0I
     short-id: 3275d5c8bbc36d9a
   servername: 177-3-219-101.sslip.io
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇳🇱 荷兰 (Netherlands) 02 - Jewell
-  server: 5.39.223.19
-  udp: true
-  port: 443
-  type: vless
-  uuid: 390117f1-8962-4d27-a904-a6cbfbb4b81d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0
-    short-id: 2f
-  servername: dl.google.com
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 03 - Jewell
+- name: 🇳🇱 荷兰 (Netherlands) 06 - Jewell
   server: 152.53.106.143
   udp: true
   port: 2342
   type: ss
   cipher: chacha20-ietf-poly1305
   password: 2bueDRvM0TvY7ttZCGy9AB
-- name: 🇳🇱 荷兰 (Netherlands) 04 - Jewell
-  server: 1c.hlclub.tech
-  udp: true
-  port: 8446
-  type: vless
-  uuid: dac0e736-5c69-4b7c-8b1d-27cbbc3bd948
-  tls: true
-  reality-opts:
-    public-key: XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA
-    short-id: 555ac69b22424282
-  servername: 1c.hlclub.tech
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: 🇳🇱 荷兰 (Netherlands) 05 - Jewell
-  server: 91.238.123.35
+- name: 🇳🇱 荷兰 (Netherlands) 07 - Jewell
+  server: 9.247.54.211
   udp: true
   port: 443
   type: vless
@@ -66,19 +98,95 @@ proxies:
     short-id: 3c32e1d148f1b29c
   servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 06 - Jewell
-  server: 153.56.229.81
+- name: 🇳🇱 荷兰 (Netherlands) 08 - Jewell
+  server: 1c.hlclub.tech
+  udp: true
+  port: 8446
+  type: vless
+  uuid: dac0e736-5c69-4b7c-8b1d-27cbbc3bd948
+  tls: true
+  reality-opts:
+    public-key: XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA
+    short-id: 555ac69b22424282
+  servername: 1c.hlclub.tech
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇱 荷兰 (Netherlands) 09 - Jewell
+  server: nl-egl-1.opentun.net
   udp: true
   port: 443
   type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.safetunn.shop
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 10 - Jewell
+  server: 213.176.16.147
+  udp: true
+  port: 1080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+- name: 🇳🇱 荷兰 (Netherlands) 11 - Jewell
+  server: 13.141.51.162
+  udp: true
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 07 - Jewell
+- name: 🇳🇱 荷兰 (Netherlands) 12 - Jewell
+  server: 77.221.157.45
+  udp: true
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
+    short-id: 6d289ff0f47c0aac
+  servername: 961ec0g.nl13.h1clayd.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7d5abcd7d8a1
+- name: 🇳🇱 荷兰 (Netherlands) 13 - Jewell
+  server: 185.134.203.106
+  udp: true
+  port: 443
+  type: vless
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 14 - Jewell
+  server: 176.124.212.24
+  udp: true
+  port: 443
+  type: vless
+  uuid: d0bd9cf5-adc4-42ab-9aae-97e304e02cce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4xVHbYEtjLfYjJ0qbHRU8rxW1JWsazAD3-SF0SBmbFQ
+    short-id: 4a8f26277e299d68
+  servername: adele.fastly-cdn.org
+  client-fingerprint: edge
+- name: 🇳🇱 荷兰 (Netherlands) 15 - Jewell
   server: 5.23.53.44
   udp: true
   port: 443
@@ -87,10 +195,25 @@ proxies:
   tls: true
   servername: baza221.wba-pn.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: safari
   network: ws
   ws-opts:
     path: /
+- name: 🇳🇱 荷兰 (Netherlands) 16 R50 - Jewell
+  server: 141.101.115.1
+  udp: true
+  port: 8443
+  type: vless
+  uuid: 027076da-bc18-4782-9bd0-507d0c02710f
+  tls: true
+  servername: cf-config-panel.sukot.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: cf-config-panel.sukot.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,6 +226,15 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 05 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 06 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 07 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 08 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 09 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 10 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 11 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 12 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 13 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 14 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 15 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 16 R50 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -115,5 +247,14 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 05 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 06 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 07 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 08 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 09 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 10 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 11 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 12 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 13 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 14 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 15 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 16 R50 - Jewell
 rules:
 - MATCH,PROXIES

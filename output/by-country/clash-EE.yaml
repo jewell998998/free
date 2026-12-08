@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell
+  server: 216.24.57.1
+  udp: true
+  port: 2095
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell
   server: 2.27.243.120
   udp: true
   port: 443
@@ -13,23 +24,40 @@ proxies:
   tls: true
   servername: germanyhetz.onlineblog.ir
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
       Host: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell
+  server: 77.239.126.156
+  udp: true
+  port: 443
+  type: vless
+  uuid: dab82fd3-2ca5-4379-bf52-28aff793c106
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: kEa6jlXPBrk-7NQGGR-mN6An1eXHEwSd2DMMNhtLQEU
+    short-id: 0922ca730299d13f
+  servername: ee2-balancer.gmsc.store
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - Jewell
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 - Jewell
 rules:
 - MATCH,PROXIES

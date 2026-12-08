@@ -5,47 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 01 R50 - Jewell",
-      "server": "45.90.59.15",
+      "tag": "🇨🇭 瑞士 (Switzerland) 01 - Jewell",
+      "server": "153.56.229.45",
       "server_port": 443,
-      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
-      "flow": "xtls-rprx-vision",
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "db66aft.ch1.h1clayd.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-          "short_id": "19253fae84102271"
+          "public_key": "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY",
+          "short_id": "8e80a263986b5eac"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 02 - Jewell",
-      "server": "fcbda2g.ch1.h1clayd.click",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-      "tls": {
-        "enabled": true,
-        "server_name": "fcbda2g.ch1.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk",
-          "short_id": "382b3627f689eb99"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "e5095a920705"
       }
     },
     {
@@ -53,16 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇭 瑞士 (Switzerland) 01 R50 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇭 瑞士 (Switzerland) 01 R50 - Jewell",
-        "🇨🇭 瑞士 (Switzerland) 02 - Jewell"
+        "🇨🇭 瑞士 (Switzerland) 01 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

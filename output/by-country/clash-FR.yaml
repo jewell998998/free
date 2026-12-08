@@ -5,18 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R40 - Jewell
-  server: 46.105.222.153
+  server: 79.137.99.183
   udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 02 R40 - Jewell
-  server: 46.105.222.156
+  server: 91.134.35.72
   udp: true
   port: 1270
   type: vmess
@@ -38,7 +34,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 R40 - Jewell
-  server: 91.134.35.72
+  server: 79.137.99.183
   udp: true
   port: 1270
   type: vmess
@@ -49,7 +45,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 05 R40 - Jewell
-  server: 46.105.222.155
+  server: 46.105.222.156
   udp: true
   port: 1270
   type: vmess
@@ -60,7 +56,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 R40 - Jewell
-  server: 194.122.84.180
+  server: 46.105.222.155
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 07 R40 - Jewell
+  server: fr3.starmy.store
   udp: true
   port: 443
   type: vless
@@ -71,31 +78,8 @@ proxies:
     public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 07 R56 - Jewell
-  server: presstv.com
-  udp: true
-  port: 443
-  type: vless
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  tls: true
-  servername: d3cpw53jfl2hkb.cloudfront.net
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d3cpw53jfl2hkb.cloudfront.net
+  client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 08 R40 - Jewell
-  server: fr30.enzonic.com
-  udp: true
-  port: 25707
-  type: vless
-  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇫🇷 法国 (France) 09 R40 - Jewell
   server: 46.105.222.157
   udp: true
   port: 1270
@@ -106,18 +90,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 10 R40 - Jewell
-  server: kfz.enzonic.dev
-  udp: true
-  port: 443
-  type: vless
-  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
-  tls: true
-  servername: kfz.enzonic.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,10 +101,8 @@ proxy-groups:
   - 🇫🇷 法国 (France) 04 R40 - Jewell
   - 🇫🇷 法国 (France) 05 R40 - Jewell
   - 🇫🇷 法国 (France) 06 R40 - Jewell
-  - 🇫🇷 法国 (France) 07 R56 - Jewell
+  - 🇫🇷 法国 (France) 07 R40 - Jewell
   - 🇫🇷 法国 (France) 08 R40 - Jewell
-  - 🇫🇷 法国 (France) 09 R40 - Jewell
-  - 🇫🇷 法国 (France) 10 R40 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -144,9 +114,7 @@ proxy-groups:
   - 🇫🇷 法国 (France) 04 R40 - Jewell
   - 🇫🇷 法国 (France) 05 R40 - Jewell
   - 🇫🇷 法国 (France) 06 R40 - Jewell
-  - 🇫🇷 法国 (France) 07 R56 - Jewell
+  - 🇫🇷 法国 (France) 07 R40 - Jewell
   - 🇫🇷 法国 (France) 08 R40 - Jewell
-  - 🇫🇷 法国 (France) 09 R40 - Jewell
-  - 🇫🇷 法国 (France) 10 R40 - Jewell
 rules:
 - MATCH,PROXIES

@@ -14,29 +14,32 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: z/yIxn3sBV03PkAxbnX8rg==
-- name: 🇧🇷 巴西 (Brazil) 02 - Jewell
-  server: 150.230.229.100
+- name: 🇧🇷 巴西 (Brazil) 02 R55 - Jewell
+  server: 172.233.21.78
   udp: true
-  port: 20000
-  type: hysteria2
-  password: CyG0RFxMjzs41uQD4OLuHQ==
-  sni: hy2-br2.whuiy.xyz
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
+  port: 65008
+  type: vless
+  uuid: bb7021de-934a-4d67-a339-9ca00c4ff2f3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇧🇷 巴西 (Brazil) 01 - Jewell
-  - 🇧🇷 巴西 (Brazil) 02 - Jewell
+  - 🇧🇷 巴西 (Brazil) 02 R55 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇧🇷 巴西 (Brazil) 01 - Jewell
-  - 🇧🇷 巴西 (Brazil) 02 - Jewell
+  - 🇧🇷 巴西 (Brazil) 02 R55 - Jewell
 rules:
 - MATCH,PROXIES

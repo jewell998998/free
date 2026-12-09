@@ -13,19 +13,11 @@ proxies:
   sni: se.alderfield.apruxdomain.xyz
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
-  server: 48.102.143.105
-  udp: true
-  port: 443
-  type: hysteria2
-  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-  sni: se-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
-  server: 136.148.213.56
+  server: 212.2.36.103
   udp: true
   port: 443
   type: vless
-  uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -33,6 +25,26 @@ proxies:
     short-id: a712c20c9ae9fc24
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  server: 85.117.240.159
+  udp: true
+  port: 443
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 04 - Jewell
+  server: 48.102.143.105
+  udp: true
+  port: 443
+  type: hysteria2
+  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +53,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
   - 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 04 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -49,5 +62,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
   - 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 04 - Jewell
 rules:
 - MATCH,PROXIES

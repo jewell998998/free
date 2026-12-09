@@ -6,22 +6,46 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01 - Jewell",
-      "server": "77.83.198.35",
-      "server_port": 443,
-      "uuid": "69c4d58e-b232-4668-97d7-b43d96b739fb",
+      "server": "mirror-poland.peregrine-sub.net",
+      "server_port": 25320,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6a64d6t.pl5.hopnode.icu",
+        "server_name": "mirror-poland.peregrine-sub.net",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA",
-          "short_id": "ade1cf236f098397"
+          "public_key": "B83DAn301ykYkwRRmvkZwB_3YAIuZxlC7LsROat4sk4",
+          "short_id": "f87d50c26ab9ee8e"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 02 - Jewell",
+      "server": "85d9e9g.pl17.hopnode.icu",
+      "server_port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "tls": {
+        "enabled": true,
+        "server_name": "85d9e9g.pl17.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w",
+          "short_id": "5cbfeb6eeec6c9d0"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "df97e0be0d84"
       }
     },
     {
@@ -29,14 +53,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01 - Jewell"
+        "🇵🇱 波兰 (Poland) 01 - Jewell",
+        "🇵🇱 波兰 (Poland) 02 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01 - Jewell"
+        "🇵🇱 波兰 (Poland) 01 - Jewell",
+        "🇵🇱 波兰 (Poland) 02 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

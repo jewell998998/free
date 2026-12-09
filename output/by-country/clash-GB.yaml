@@ -5,34 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - Jewell
-  server: dry-snow-82af.xncncnxnnsnz.workers.dev
-  udp: true
-  port: 8443
-  type: vless
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  tls: true
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
-  server: 188.114.96.9
-  udp: true
-  port: 443
-  type: vless
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  tls: true
-  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
   server: 82.148.230.250
   udp: true
   port: 443
@@ -44,14 +16,14 @@ proxies:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  client-fingerprint: ''
+- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
   server: 104.194.145.26
   udp: true
   port: 35546
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
   server: lond-1.turbo-tunnel.com
   udp: true
   port: 443
@@ -64,54 +36,41 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: assets0949de8b9829
-- name: 🇬🇧 英国 (United Kingdom) 06 - Jewell
-  server: de-fra-2.opentun.net
-  udp: true
-  port: 8443
-  type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: opentun-grpc
-- name: 🇬🇧 英国 (United Kingdom) 07 - Jewell
-  server: 191.44.108.172
-  udp: true
-  port: 443
-  type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 08 R58 - Jewell
-  server: gb002.fjolskylduoryggisverndar.com
+- name: 🇬🇧 英国 (United Kingdom) 04 R58 - Jewell
+  server: gb011.fjolskylduoryggisverndar.com
   udp: true
   port: 443
   type: anytls
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb002.fjolskylduoryggisverndar.com
+  sni: gb011.fjolskylduoryggisverndar.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 09 - Jewell
-  server: 84.75.64.174
+- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  server: xray-aluhxppg-sunny-comet-7.cloady.io
   udp: true
   port: 443
   type: vless
-  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
+  uuid: 86adcc37-9d3e-afaf-7229-0e9a8ba3b073
+  tls: true
+  servername: xray-aluhxppg-sunny-comet-7.cloady.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /d89b78726bc16da6
+    headers:
+      Host: xray-aluhxppg-sunny-comet-7.cloady.io
+- name: 🇬🇧 英国 (United Kingdom) 06 - Jewell
+  server: 191.44.108.172
+  udp: true
+  port: 443
+  type: vless
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho
-    short-id: 5e13aacb2a4c9c41
-  servername: be54bct.nl12.hopnode.icu
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -121,12 +80,9 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 R58 - Jewell
   - 🇬🇧 英国 (United Kingdom) 05 - Jewell
   - 🇬🇧 英国 (United Kingdom) 06 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 08 R58 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 09 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -135,11 +91,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 R58 - Jewell
   - 🇬🇧 英国 (United Kingdom) 05 - Jewell
   - 🇬🇧 英国 (United Kingdom) 06 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 08 R58 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 09 - Jewell
 rules:
 - MATCH,PROXIES

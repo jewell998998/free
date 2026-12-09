@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - Jewell",
+      "server": "217.168.247.60",
+      "server_port": 443,
+      "password": "1a3b48df-d2c8-0001-8b07-000ab70c941f",
+      "tls": {
+        "enabled": true,
+        "server_name": "yeknstiaipdvsxiygx.fcloudservices.site",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - Jewell",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -25,7 +37,27 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - Jewell",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - Jewell",
+      "server": "187.55.172.172",
+      "server_port": 443,
+      "uuid": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "news.cityguide.site",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - Jewell",
       "server": "3ac64dg.msk5.hopnode.icu",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -48,12 +80,41 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - Jewell",
+      "server": "178.170.197.156",
+      "server_port": 443,
+      "uuid": "286f916f-684b-4308-8550-7f53634b6e53",
+      "tls": {
+        "enabled": true,
+        "server_name": "spetsmashlo.online",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/stream/App9iDhytmdg",
+        "headers": {
+          "Host": "spetsmashlo.online"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - Jewell",
-        "🇷🇺 俄罗斯 (Russia) 02 - Jewell"
+        "🇷🇺 俄罗斯 (Russia) 02 - Jewell",
+        "🇷🇺 俄罗斯 (Russia) 03 - Jewell",
+        "🇷🇺 俄罗斯 (Russia) 04 - Jewell",
+        "🇷🇺 俄罗斯 (Russia) 05 - Jewell"
       ]
     },
     {
@@ -61,7 +122,10 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - Jewell",
-        "🇷🇺 俄罗斯 (Russia) 02 - Jewell"
+        "🇷🇺 俄罗斯 (Russia) 02 - Jewell",
+        "🇷🇺 俄罗斯 (Russia) 03 - Jewell",
+        "🇷🇺 俄罗斯 (Russia) 04 - Jewell",
+        "🇷🇺 俄罗斯 (Russia) 05 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

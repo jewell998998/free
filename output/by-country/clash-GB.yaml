@@ -5,6 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - Jewell
+  server: dry-snow-82af.xncncnxnnsnz.workers.dev
+  udp: true
+  port: 8443
+  type: vless
+  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
+  tls: true
+  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
+- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  server: 188.114.96.9
+  udp: true
+  port: 443
+  type: vless
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  tls: true
+  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
   server: 82.148.230.250
   udp: true
   port: 443
@@ -16,21 +44,15 @@ proxies:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
   servername: www.apple.com
-  client-fingerprint: ''
-- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
   server: 104.194.145.26
   udp: true
   port: 35546
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  server: 104.194.145.26
-  udp: true
-  port: 52856
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  server: 45.61.138.145
+- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  server: lond-1.turbo-tunnel.com
   udp: true
   port: 443
   type: vless
@@ -38,63 +60,39 @@ proxies:
   tls: true
   servername: lond-1.turbo-tunnel.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: assets0949de8b9829
-- name: 🇬🇧 英国 (United Kingdom) 05 R56 - Jewell
-  server: uk01a.anyco.vip
+- name: 🇬🇧 英国 (United Kingdom) 06 - Jewell
+  server: de-fra-2.opentun.net
   udp: true
-  port: 443
-  type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  alterId: 0
-  cipher: auto
+  port: 8443
+  type: vless
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
   tls: true
-  servername: uk01a.anyco.vip
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ccLS/fsldse_192.m3u8
-    headers:
-      Host: www.bing.com
-- name: 🇬🇧 英国 (United Kingdom) 06 R58 - Jewell
-  server: gb011.fjolskylduoryggisverndar.com
-  udp: true
-  port: 443
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb011.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
 - name: 🇬🇧 英国 (United Kingdom) 07 - Jewell
-  server: 45.9.120.46
+  server: 191.44.108.172
   udp: true
   port: 443
   type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
-    short-id: f29a40c384d08fe7
-  servername: 805c0et.il1.safetunn.shop
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 08 - Jewell
-  server: 45.88.176.232
-  udp: true
-  port: 24476
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  reality-opts:
-    public-key: m-mEwvXLTkkE8MgtmyVzTwEOl_deiiepHav6McPkZ30
-    short-id: ca97165046a795de
-  servername: d58353g.nl5.h1clayd.lol
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 29f03bb27727
-- name: 🇬🇧 英国 (United Kingdom) 09 R58 - Jewell
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 08 R58 - Jewell
   server: gb002.fjolskylduoryggisverndar.com
   udp: true
   port: 443
@@ -102,18 +100,18 @@ proxies:
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   sni: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 10 - Jewell
-  server: 45.88.176.232
+- name: 🇬🇧 英国 (United Kingdom) 09 - Jewell
+  server: 84.75.64.174
   udp: true
-  port: 24475
+  port: 443
   type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: KiDVh-3eqWU2ar7yT32242Gqbv_0k4xhbaWzA3bv0Do
-    short-id: d3ae50b6978da5d4
-  servername: c81246t.nl5.h1clayd.lol
+    public-key: 7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho
+    short-id: 5e13aacb2a4c9c41
+  servername: be54bct.nl12.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -124,12 +122,11 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 05 R56 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
   - 🇬🇧 英国 (United Kingdom) 07 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 08 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 09 R58 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 10 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 08 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 09 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -139,11 +136,10 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 05 R56 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
   - 🇬🇧 英国 (United Kingdom) 07 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 08 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 09 R58 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 10 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 08 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 09 - Jewell
 rules:
 - MATCH,PROXIES

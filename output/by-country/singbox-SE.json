@@ -6,16 +6,49 @@
     {
       "type": "hysteria2",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-      "server": "177.3.209.250",
+      "server": "177.3.209.210",
       "server_port": 443,
-      "password": "9ee33b58-056f-403a-bca7-4949d8fd0e36",
+      "password": "a297506d-7144-40dd-95a8-8f36294ca7ba",
       "tls": {
         "enabled": true,
-        "server_name": "buketmoi.online",
+        "server_name": "se.alderfield.apruxdomain.xyz",
         "insecure": false,
         "alpn": [
-          "h3"
+          "h2"
         ]
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+      "server": "48.102.143.105",
+      "server_port": 443,
+      "password": "bf4a73fb-a07f-4e76-9d60-254347aebea1",
+      "tls": {
+        "enabled": true,
+        "server_name": "se-reserv.alderfield.apruxdomain.xyz",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+      "server": "136.148.213.56",
+      "server_port": 443,
+      "uuid": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "e9cc2et.se-p1.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8",
+          "short_id": "a712c20c9ae9fc24"
+        }
       }
     },
     {
@@ -23,14 +56,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 瑞典 (Sweden) 01 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 01 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 瑞典 (Sweden) 01 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 01 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

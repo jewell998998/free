@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇶 IQ 01 - Jewell
-  server: gm2.cdnbeelinebp.space
+- name: 🇩🇰 丹麦 (Denmark) 01 - Jewell
+  server: 9.205.153.93
   udp: true
   port: 443
   type: vless
-  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY
-    short-id: 072e288e84e5dd58
-  servername: gm2.cdnbeelinebp.space
+    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
+    short-id: 3e58f1cd0d95a553
+  servername: www.msftconnecttest.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇶 IQ 01 - Jewell
+  - 🇩🇰 丹麦 (Denmark) 01 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇶 IQ 01 - Jewell
+  - 🇩🇰 丹麦 (Denmark) 01 - Jewell
 rules:
 - MATCH,PROXIES

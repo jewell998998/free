@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - Jewell
+  server: 194.147.88.91
+  udp: true
+  port: 20116
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  servername: betmenvpn.store
+  client-fingerprint: ''
+- name: 🇧🇬 保加利亚 (Bulgaria) 02 - Jewell
   server: 131.123.42.245
   udp: true
   port: 443
@@ -12,7 +25,20 @@ proxies:
   password: 93cd9d9c-5cb8-4377-8604-0c366d424282
   sni: bg.santexsaratov.com
   skip-cert-verify: false
-- name: 🇧🇬 保加利亚 (Bulgaria) 02 - Jewell
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - Jewell
+  server: 170.168.43.28
+  udp: true
+  port: 443
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  servername: betmenvpn.store
+  client-fingerprint: firefox
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 - Jewell
   server: 195.123.226.21
   udp: true
   port: 443
@@ -24,7 +50,7 @@ proxies:
     public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +58,8 @@ proxy-groups:
   - AUTO
   - 🇧🇬 保加利亚 (Bulgaria) 01 - Jewell
   - 🇧🇬 保加利亚 (Bulgaria) 02 - Jewell
+  - 🇧🇬 保加利亚 (Bulgaria) 03 - Jewell
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -39,5 +67,7 @@ proxy-groups:
   proxies:
   - 🇧🇬 保加利亚 (Bulgaria) 01 - Jewell
   - 🇧🇬 保加利亚 (Bulgaria) 02 - Jewell
+  - 🇧🇬 保加利亚 (Bulgaria) 03 - Jewell
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,24 +5,49 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Jewell
-  server: 177.3.209.250
+  server: 177.3.209.210
   udp: true
   port: 443
   type: hysteria2
-  password: 9ee33b58-056f-403a-bca7-4949d8fd0e36
-  sni: buketmoi.online
+  password: a297506d-7144-40dd-95a8-8f36294ca7ba
+  sni: se.alderfield.apruxdomain.xyz
   skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  server: 48.102.143.105
+  udp: true
+  port: 443
+  type: hysteria2
+  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  server: 136.148.213.56
+  udp: true
+  port: 443
+  type: vless
+  uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 rules:
 - MATCH,PROXIES

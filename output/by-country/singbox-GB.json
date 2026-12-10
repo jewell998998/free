@@ -15,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -25,50 +25,106 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 - Jewell",
-      "server": "104.194.145.26",
-      "server_port": 35546,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+      "type": "vmess",
+      "tag": "🇬🇧 英国 (United Kingdom) 02 R56 - Jewell",
+      "server": "uk01a.anyco.vip",
+      "server_port": 443,
+      "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk01a.anyco.vip",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ccLS/fsldse_192.m3u8",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
     },
     {
       "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 03 - Jewell",
-      "server": "lond-1.turbo-tunnel.com",
+      "server": "84.75.64.174",
       "server_port": 443,
-      "uuid": "afaa13a7-f578-4d29-9396-caf1cc7fe49b",
+      "uuid": "743aa979-b073-4884-a4fb-a67ad7683d25",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lond-1.turbo-tunnel.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "be54bct.nl12.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho",
+          "short_id": "5e13aacb2a4c9c41"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 04 - Jewell",
+      "server": "de-fra-2.opentun.net",
+      "server_port": 8443,
+      "uuid": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "short_id": "be7988e8"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "assets0949de8b9829"
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇬🇧 英国 (United Kingdom) 04 R58 - Jewell",
-      "server": "gb011.fjolskylduoryggisverndar.com",
-      "server_port": 443,
-      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
-      "tls": {
-        "enabled": true,
-        "server_name": "gb011.fjolskylduoryggisverndar.com",
-        "insecure": false
+        "service_name": "opentun-grpc"
       }
     },
     {
       "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 05 - Jewell",
+      "server": "191.44.108.172",
+      "server_port": 443,
+      "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "short_id": "be7988e8"
+        }
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇬🇧 英国 (United Kingdom) 06 R58 - Jewell",
+      "server": "gb002.fjolskylduoryggisverndar.com",
+      "server_port": 443,
+      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
+      "tls": {
+        "enabled": true,
+        "server_name": "gb002.fjolskylduoryggisverndar.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 07 - Jewell",
       "server": "xray-aluhxppg-sunny-comet-7.cloady.io",
       "server_port": 443,
       "uuid": "86adcc37-9d3e-afaf-7229-0e9a8ba3b073",
@@ -90,37 +146,17 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 06 - Jewell",
-      "server": "191.44.108.172",
-      "server_port": 443,
-      "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
-          "short_id": "be7988e8"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 02 - Jewell",
+        "🇬🇧 英国 (United Kingdom) 02 R56 - Jewell",
         "🇬🇧 英国 (United Kingdom) 03 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 04 R58 - Jewell",
+        "🇬🇧 英国 (United Kingdom) 04 - Jewell",
         "🇬🇧 英国 (United Kingdom) 05 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 06 - Jewell"
+        "🇬🇧 英国 (United Kingdom) 06 R58 - Jewell",
+        "🇬🇧 英国 (United Kingdom) 07 - Jewell"
       ]
     },
     {
@@ -128,11 +164,12 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 02 - Jewell",
+        "🇬🇧 英国 (United Kingdom) 02 R56 - Jewell",
         "🇬🇧 英国 (United Kingdom) 03 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 04 R58 - Jewell",
+        "🇬🇧 英国 (United Kingdom) 04 - Jewell",
         "🇬🇧 英国 (United Kingdom) 05 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 06 - Jewell"
+        "🇬🇧 英国 (United Kingdom) 06 R58 - Jewell",
+        "🇬🇧 英国 (United Kingdom) 07 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

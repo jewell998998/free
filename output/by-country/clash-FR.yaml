@@ -5,39 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R40 - Jewell
-  server: 46.105.222.156
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 02 R40 - Jewell
-  server: 91.134.35.72
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 03 R40 - Jewell
-  server: 162.19.82.57
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 04 R40 - Jewell
   server: 46.105.222.155
   udp: true
   port: 1270
@@ -48,7 +15,51 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 02 R40 - Jewell
+  server: 46.105.222.157
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 03 R40 - Jewell
+  server: 46.105.222.153
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 04 R40 - Jewell
+  server: 79.137.99.183
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 05 R40 - Jewell
+  server: 162.19.82.57
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 06 R40 - Jewell
   server: fr3.starmy.store
   udp: true
   port: 443
@@ -61,19 +72,6 @@ proxies:
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 06 R62 - Jewell
-  server: 94.183.234.245
-  udp: true
-  port: 443
-  type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
-  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +82,7 @@ proxy-groups:
   - 🇫🇷 法国 (France) 03 R40 - Jewell
   - 🇫🇷 法国 (France) 04 R40 - Jewell
   - 🇫🇷 法国 (France) 05 R40 - Jewell
-  - 🇫🇷 法国 (France) 06 R62 - Jewell
+  - 🇫🇷 法国 (France) 06 R40 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,6 +93,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 03 R40 - Jewell
   - 🇫🇷 法国 (France) 04 R40 - Jewell
   - 🇫🇷 法国 (France) 05 R40 - Jewell
-  - 🇫🇷 法国 (France) 06 R62 - Jewell
+  - 🇫🇷 法国 (France) 06 R40 - Jewell
 rules:
 - MATCH,PROXIES

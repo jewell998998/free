@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01 - Jewell
+  server: no2.starmy.store
+  udp: true
+  port: 443
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  servername: no2.starmy.store
+  client-fingerprint: chrome
+- name: 🇳🇴 挪威 (Norway) 02 - Jewell
   server: 185.181.61.35
   udp: true
   port: 8443
@@ -23,11 +36,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇳🇴 挪威 (Norway) 01 - Jewell
+  - 🇳🇴 挪威 (Norway) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇳🇴 挪威 (Norway) 01 - Jewell
+  - 🇳🇴 挪威 (Norway) 02 - Jewell
 rules:
 - MATCH,PROXIES

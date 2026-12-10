@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - Jewell
+  server: sin1.nihaoschool.space
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 0456b119-77f5-4262-9220-a4ce928de66a
+  sni: sin1.nihaoschool.space
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 02 - Jewell
   server: 66.90.116.144
   udp: true
   port: 443
@@ -12,48 +20,14 @@ proxies:
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   sni: app.streamru30.net
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 02 - Jewell
-  server: 66.90.116.78
-  udp: true
-  port: 443
-  type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  servername: www.apple.com
-  client-fingerprint: random
 - name: 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
-  server: 68.183.235.240
-  udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
-  server: 68.183.235.122
-  udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 R50 - Jewell
   server: 68.183.227.4
   udp: true
   port: 8080
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 06 R50 - Jewell
-  server: 128.199.172.224
-  udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 07 R50 - Jewell
+- name: 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
   server: 68.183.227.236
   udp: true
   port: 8080
@@ -69,9 +43,6 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 02 - Jewell
   - 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
   - 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 06 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 07 R50 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,8 +52,5 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 02 - Jewell
   - 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
   - 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 06 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 07 R50 - Jewell
 rules:
 - MATCH,PROXIES

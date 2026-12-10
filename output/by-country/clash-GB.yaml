@@ -16,35 +16,73 @@ proxies:
     public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
     short-id: 34d522eb873ccc55
   servername: www.apple.com
-  client-fingerprint: ''
-- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
-  server: 104.194.145.26
+  client-fingerprint: safari
+- name: 🇬🇧 英国 (United Kingdom) 02 R56 - Jewell
+  server: uk01a.anyco.vip
   udp: true
-  port: 35546
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  port: 443
+  type: vmess
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: uk01a.anyco.vip
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
 - name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  server: lond-1.turbo-tunnel.com
+  server: 84.75.64.174
   udp: true
   port: 443
   type: vless
-  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
+  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
+  flow: xtls-rprx-vision
   tls: true
-  servername: lond-1.turbo-tunnel.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho
+    short-id: 5e13aacb2a4c9c41
+  servername: be54bct.nl12.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  server: de-fra-2.opentun.net
+  udp: true
+  port: 8443
+  type: vless
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
   client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: assets0949de8b9829
-- name: 🇬🇧 英国 (United Kingdom) 04 R58 - Jewell
-  server: gb011.fjolskylduoryggisverndar.com
+    grpc-service-name: opentun-grpc
+- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
+  server: 191.44.108.172
+  udp: true
+  port: 443
+  type: vless
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 06 R58 - Jewell
+  server: gb002.fjolskylduoryggisverndar.com
   udp: true
   port: 443
   type: anytls
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb011.fjolskylduoryggisverndar.com
+  sni: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
+- name: 🇬🇧 英国 (United Kingdom) 07 - Jewell
   server: xray-aluhxppg-sunny-comet-7.cloady.io
   udp: true
   port: 443
@@ -59,40 +97,29 @@ proxies:
     path: /d89b78726bc16da6
     headers:
       Host: xray-aluhxppg-sunny-comet-7.cloady.io
-- name: 🇬🇧 英国 (United Kingdom) 06 - Jewell
-  server: 191.44.108.172
-  udp: true
-  port: 443
-  type: vless
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 02 R56 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 04 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 - Jewell
   - 🇬🇧 英国 (United Kingdom) 05 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 02 R56 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 04 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 - Jewell
   - 🇬🇧 英国 (United Kingdom) 05 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 06 R58 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
 rules:
 - MATCH,PROXIES

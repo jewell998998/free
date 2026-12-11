@@ -5,56 +5,74 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - Jewell
-  server: 31.76.21.209
+  server: 65.109.182.74
   udp: true
-  port: 443
-  type: hysteria2
-  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
-  sni: pine60.gazette.help
-  skip-cert-verify: false
+  port: 8585
+  type: vless
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 02 - Jewell
-  server: 31.76.103.217
+  server: 45.15.165.61
   udp: true
   port: 443
   type: vless
-  uuid: b61a0448-98a3-4244-8aa3-d96fc6f44901
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
   flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
-    short-id: e496f788cd4b7402
-  servername: fin.srv.hiddenmedia.pw
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - Jewell
-  server: 217.144.186.218
-  udp: true
-  port: 2053
-  type: vless
-  uuid: 98bf7a11-dc28-45d8-a10e-5182314adbe5
   tls: true
   reality-opts:
     public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
     short-id: 2d68a3ea032368b8
-  servername: cover.pulsedvpn.ru
+  servername: fi.nepulsed.org
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇫🇮 芬兰 (Finland) 04 - Jewell
-  server: d-fi3.mixerobxod.site
+- name: 🇫🇮 芬兰 (Finland) 03 - Jewell
+  server: 82.40.56.202
   udp: true
-  port: 2053
-  type: vless
-  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
-  tls: true
-  servername: d-fi3.mixerobxod.site
+  port: 2096
+  type: trojan
+  password: _dyRXTRxAXMb96u0mJSw-xxBZjeep7xU
+  sni: fl.connect-vasin.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /e836aaccf195
+    path: /assets/live/feed
+- name: 🇫🇮 芬兰 (Finland) 04 - Jewell
+  server: 82.40.56.202
+  udp: true
+  port: 8880
+  type: vless
+  uuid: 5fb2d1c2-ca6a-465b-8337-79a29caf4f22
+  tls: true
+  servername: fl.connect-vasin.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /media/hls/segment
     headers:
-      Host: d-fi3.mixerobxod.site
+      Host: fl.connect-vasin.ru
+- name: 🇫🇮 芬兰 (Finland) 05 - Jewell
+  server: 109.172.54.170
+  udp: true
+  port: 8443
+  type: vless
+  uuid: 9f195b92-1122-51ce-84de-13f339786fed
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc
+    short-id: 36a7c1d53916950c
+  servername: fi.illusion-vpn.ru
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 06 - Jewell
+  server: 185.230.53.103
+  udp: true
+  port: 443
+  type: vless
+  uuid: 837ed6e3-e711-0000-b141-26d629470ead
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ru1.venturavpn.club
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,6 +82,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - Jewell
   - 🇫🇮 芬兰 (Finland) 03 - Jewell
   - 🇫🇮 芬兰 (Finland) 04 - Jewell
+  - 🇫🇮 芬兰 (Finland) 05 - Jewell
+  - 🇫🇮 芬兰 (Finland) 06 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,5 +93,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - Jewell
   - 🇫🇮 芬兰 (Finland) 03 - Jewell
   - 🇫🇮 芬兰 (Finland) 04 - Jewell
+  - 🇫🇮 芬兰 (Finland) 05 - Jewell
+  - 🇫🇮 芬兰 (Finland) 06 - Jewell
 rules:
 - MATCH,PROXIES

@@ -5,7 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Jewell
-  server: 136.148.214.36
+  server: 212.2.36.103
+  udp: true
+  port: 443
+  type: vless
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  server: 136.148.222.188
   udp: true
   port: 443
   type: vless
@@ -22,11 +35,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 02 - Jewell
 rules:
 - MATCH,PROXIES

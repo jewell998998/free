@@ -4,31 +4,82 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡 (Singapore) 01 - Jewell
-  server: sin1.nihaoschool.space
-  udp: true
-  port: 443
-  type: hysteria2
-  password: 0456b119-77f5-4262-9220-a4ce928de66a
-  sni: sin1.nihaoschool.space
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 02 - Jewell
-  server: 66.90.116.144
-  udp: true
-  port: 443
-  type: hysteria2
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  sni: app.streamru30.net
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
-  server: 68.183.227.4
+- name: 🇸🇬 新加坡 (Singapore) 01 R49 - Jewell
+  server: 68.183.227.236
   udp: true
   port: 8080
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
-  server: 68.183.227.236
+- name: 🇸🇬 新加坡 (Singapore) 02 R49 - Jewell
+  server: 68.183.235.122
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 03 R49 - Jewell
+  server: 68.183.227.45
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  server: 66.90.116.78
+  udp: true
+  port: 443
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 05 - Jewell
+  server: 66.90.116.135
+  udp: true
+  port: 443
+  type: vless
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
+  server: 68.183.235.240
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 07 R55 - Jewell
+  server: free.free-host.store
+  udp: true
+  port: 443
+  type: trojan
+  password: gkar06wxcx9xu4uw
+  sni: free.free-host.store
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 08 ⚠R - Jewell
+  server: 140.99.130.146
+  udp: true
+  port: 443
+  type: vless
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  tls: true
+  reality-opts:
+    public-key: VZdSFLUPwTJf1EXfVYNOny9PZC3lwWDZ34Kk-GIgRkA
+    short-id: 58d26486e33eb62b
+  servername: sg01.ultahost.mirrorspeed.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 09 R55 - Jewell
+  server: 128.1.186.73
   udp: true
   port: 8080
   type: ss
@@ -39,18 +90,28 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 (Singapore) 01 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 01 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 03 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 07 R55 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 ⚠R - Jewell
+  - 🇸🇬 新加坡 (Singapore) 09 R55 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 (Singapore) 01 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 02 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 03 R50 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 R50 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 01 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 02 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 03 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 07 R55 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 ⚠R - Jewell
+  - 🇸🇬 新加坡 (Singapore) 09 R55 - Jewell
 rules:
 - MATCH,PROXIES

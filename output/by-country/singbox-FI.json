@@ -4,50 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - Jewell",
-      "server": "31.76.21.209",
-      "server_port": 443,
-      "password": "KeEPe6sQMHPMhcquOfu2x0nDArSinU2N",
-      "tls": {
-        "enabled": true,
-        "server_name": "pine60.gazette.help",
-        "insecure": false,
-        "alpn": [
-          "h3"
-        ]
-      }
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 02 - Jewell",
-      "server": "31.76.103.217",
+      "server": "45.15.165.61",
       "server_port": 443,
-      "uuid": "b61a0448-98a3-4244-8aa3-d96fc6f44901",
+      "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fin.srv.hiddenmedia.pw",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00",
-          "short_id": "e496f788cd4b7402"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - Jewell",
-      "server": "217.144.186.218",
-      "server_port": 2053,
-      "uuid": "98bf7a11-dc28-45d8-a10e-5182314adbe5",
-      "tls": {
-        "enabled": true,
-        "server_name": "cover.pulsedvpn.ru",
+        "server_name": "fi.nepulsed.org",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -57,35 +29,88 @@
           "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
           "short_id": "2d68a3ea032368b8"
         }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - Jewell",
+      "server": "82.40.56.202",
+      "server_port": 2096,
+      "password": "_dyRXTRxAXMb96u0mJSw-xxBZjeep7xU",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.connect-vasin.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
+        "type": "ws",
+        "path": "/assets/live/feed"
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 04 - Jewell",
-      "server": "d-fi3.mixerobxod.site",
-      "server_port": 2053,
-      "uuid": "b5bf9485-f066-448d-afb6-ad4a003573cd",
+      "server": "82.40.56.202",
+      "server_port": 8880,
+      "uuid": "5fb2d1c2-ca6a-465b-8337-79a29caf4f22",
       "tls": {
         "enabled": true,
-        "server_name": "d-fi3.mixerobxod.site",
+        "server_name": "fl.connect-vasin.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/media/hls/segment",
+        "host": "fl.connect-vasin.ru"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - Jewell",
+      "server": "109.172.54.170",
+      "server_port": 8443,
+      "uuid": "9f195b92-1122-51ce-84de-13f339786fed",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi.illusion-vpn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc",
+          "short_id": "36a7c1d53916950c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 06 - Jewell",
+      "server": "185.230.53.103",
+      "server_port": 443,
+      "uuid": "837ed6e3-e711-0000-b141-26d629470ead",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ru1.venturavpn.club",
         "insecure": false,
         "alpn": [
+          "h2",
           "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/e836aaccf195",
-        "headers": {
-          "Host": "d-fi3.mixerobxod.site"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -97,7 +122,9 @@
         "🇫🇮 芬兰 (Finland) 01 - Jewell",
         "🇫🇮 芬兰 (Finland) 02 - Jewell",
         "🇫🇮 芬兰 (Finland) 03 - Jewell",
-        "🇫🇮 芬兰 (Finland) 04 - Jewell"
+        "🇫🇮 芬兰 (Finland) 04 - Jewell",
+        "🇫🇮 芬兰 (Finland) 05 - Jewell",
+        "🇫🇮 芬兰 (Finland) 06 - Jewell"
       ]
     },
     {
@@ -107,7 +134,9 @@
         "🇫🇮 芬兰 (Finland) 01 - Jewell",
         "🇫🇮 芬兰 (Finland) 02 - Jewell",
         "🇫🇮 芬兰 (Finland) 03 - Jewell",
-        "🇫🇮 芬兰 (Finland) 04 - Jewell"
+        "🇫🇮 芬兰 (Finland) 04 - Jewell",
+        "🇫🇮 芬兰 (Finland) 05 - Jewell",
+        "🇫🇮 芬兰 (Finland) 06 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

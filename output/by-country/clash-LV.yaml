@@ -17,34 +17,17 @@ proxies:
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 02 - Jewell
-  server: 91.108.189.10
-  udp: true
-  port: 443
-  type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  tls: true
-  reality-opts:
-    public-key: Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M
-    short-id: cf24c8ef2fb0a005
-  servername: 91-108-189-10.sslip.io
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
-  - 🇱🇻 拉脱维亚 (Latvia) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇱🇻 拉脱维亚 (Latvia) 01 - Jewell
-  - 🇱🇻 拉脱维亚 (Latvia) 02 - Jewell
 rules:
 - MATCH,PROXIES

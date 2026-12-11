@@ -5,6 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - Jewell
+  server: 31.58.182.10
+  udp: true
+  port: 443
+  type: vless
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+  tls: true
+  reality-opts:
+    public-key: m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc
+    short-id: 011cbb7196964a86
+  servername: 31-58-182-10.sslip.io
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇩🇪 德国 (Germany) 02 - Jewell
+  server: 45.139.196.60
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: cache.oneokser.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 03 - Jewell
   server: 45.139.196.53
   udp: true
   port: 443
@@ -12,18 +35,16 @@ proxies:
   password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
   sni: us.oneokser.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 02 - Jewell
-  server: 46.62.152.237
+- name: 🇩🇪 德国 (Germany) 04 - Jewell
+  server: 45.139.196.59
   udp: true
-  port: 8009
-  type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  tls: true
-  servername: hy.cksurge.ir
+  port: 443
+  type: hysteria2
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: proxy.oneokser.com
   skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 03 - Jewell
-  server: 84.75.64.122
+- name: 🇩🇪 德国 (Germany) 05 - Jewell
+  server: 84.75.64.217
   udp: true
   port: 443
   type: vless
@@ -35,75 +56,15 @@ proxies:
     short-id: 21bd66a6eed6fbff
   servername: 875527t.de-p2.hopnode.icu
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 04 - Jewell
-  server: 45.139.196.60
-  udp: true
-  port: 443
-  type: hysteria2
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: cache.oneokser.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 05 - Jewell
-  server: 45.139.196.56
-  udp: true
-  port: 443
-  type: hysteria2
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: edge1.oneokser.com
-  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 06 - Jewell
-  server: 151.244.72.56
+  server: 179.254.160.10
   udp: true
-  port: 8443
-  type: vless
-  uuid: 88896e1e-f57f-4756-8b8c-03c957c52638
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
-    short-id: 05f38d9594e5b99b
-  servername: n-eu-kdcs.cedarloopsync.com
-  client-fingerprint: firefox
+  port: 443
+  type: hysteria2
+  password: 0d4fee0a-feb3-47c9-96d8-b44cd0d0969d:0d4fee0a-feb3-47c9-96d8-b44cd0d0969d
+  sni: de.minon.pro
+  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 07 - Jewell
-  server: 45.139.196.59
-  udp: true
-  port: 443
-  type: hysteria2
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: proxy.oneokser.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 08 - Jewell
-  server: n-eu-kdcs.cedarloopsync.com
-  udp: true
-  port: 3444
-  type: vless
-  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
-    short-id: ee51be1a0a1a8ca7
-  servername: cdn.jsdelivr.net
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 09 - Jewell
-  server: 201.58.184.209
-  udp: true
-  port: 443
-  type: hysteria2
-  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-  sni: de.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 10 - Jewell
-  server: n-eu-kdcs.cedarloopsync.com
-  udp: true
-  port: 8444
-  type: hysteria2
-  password: /ePbb0p3SYbaNNNHIaV+f9jineCeAv0h
-  sni: n-eu-kdcs.cedarloopsync.com
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: sKt8jyHeuoAfPlYZqNqULtZAknPZatHF
-- name: 🇩🇪 德国 (Germany) 11 - Jewell
   server: london1.herfeishoo20.com
   udp: true
   port: 443
@@ -114,23 +75,36 @@ proxies:
     path: /
     headers:
       Host: varzesh3.com
-- name: 🇩🇪 德国 (Germany) 12 - Jewell
-  server: 201.24.51.186
+- name: 🇩🇪 德国 (Germany) 08 - Jewell
+  server: 64.188.67.160
+  udp: true
+  port: 8443
+  type: vless
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 09 - Jewell
+  server: dc1.evilnet.lat
   udp: true
   port: 443
   type: hysteria2
-  password: 4fe6b45f9f1a4556b3161ce716e7ebd3
-  sni: ru12.abyssguard.online
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 13 - Jewell
-  server: 201.34.134.10
+- name: 🇩🇪 德国 (Germany) 10 R50 - Jewell
+  server: de004.fjolskylduoryggisverndar.com
   udp: true
   port: 443
-  type: hysteria2
-  password: 4fe6b45f9f1a4556b3161ce716e7ebd3
-  sni: ru12.abyssguard.online
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  sni: de004.fjolskylduoryggisverndar.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 14 - Jewell
+- name: 🇩🇪 德国 (Germany) 11 - Jewell
   server: 151.241.173.79
   udp: true
   port: 443
@@ -143,23 +117,51 @@ proxies:
     short-id: c0129ed0f372d951
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇩🇪 德国 (Germany) 15 - Jewell
-  server: 206.1.96.120
+- name: 🇩🇪 德国 (Germany) 12 - Jewell
+  server: 2.26.92.58
+  udp: true
+  port: 19305
+  type: hysteria2
+  password: de:KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+  sni: linen58.copperkiln.top
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 13 - Jewell
+  server: static.84.77.238.62.clients.your-server.de
   udp: true
   port: 443
   type: vless
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: de5cba37-6808-4f66-ae1f-184d51af0ed6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.116.109.222.5.clients.your-server.de
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 14 - Jewell
+  server: dr.lezzatflow.ir
+  udp: true
+  port: 8080
+  type: vless
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+  flow: xtls-rprx-vision
+  tls: true
+  servername: direct.tkteam-shop.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 15 - Jewell
+  server: 2.31.216.133
+  udp: true
+  port: 2083
+  type: vless
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: FOELi4JGyapB-VdrqkHfuhTBVK6sU_zprtlebSy2klo
-    short-id: 6b8523f2adffa1ee
-  servername: 91fa65g.de-p1.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 90732bd0dee6
+    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
+    short-id: e17a4b39c5853660
+  servername: tgju.org
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 16 - Jewell
-  server: 188.114.97.3
+  server: 172.64.150.43
   udp: true
   port: 2052
   type: vless
@@ -170,21 +172,15 @@ proxies:
     headers:
       Host: eu02.123450908.xyz
 - name: 🇩🇪 德国 (Germany) 17 - Jewell
-  server: 2.31.216.133
+  server: 46.62.152.237
   udp: true
-  port: 8080
+  port: 8009
   type: vless
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-  flow: xtls-rprx-vision
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   tls: true
-  servername: direct.tkteam-shop.com
+  servername: hy.cksurge.ir
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 18 - Jewell
-  server: 194.238.79.149
-  udp: true
-  port: 443
-  type: vless
-  uuid: bb48557d-6406-4b2a-b371-86876221eee6
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -199,7 +195,7 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 07 - Jewell
   - 🇩🇪 德国 (Germany) 08 - Jewell
   - 🇩🇪 德国 (Germany) 09 - Jewell
-  - 🇩🇪 德国 (Germany) 10 - Jewell
+  - 🇩🇪 德国 (Germany) 10 R50 - Jewell
   - 🇩🇪 德国 (Germany) 11 - Jewell
   - 🇩🇪 德国 (Germany) 12 - Jewell
   - 🇩🇪 德国 (Germany) 13 - Jewell
@@ -207,7 +203,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 15 - Jewell
   - 🇩🇪 德国 (Germany) 16 - Jewell
   - 🇩🇪 德国 (Germany) 17 - Jewell
-  - 🇩🇪 德国 (Germany) 18 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -222,7 +217,7 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 07 - Jewell
   - 🇩🇪 德国 (Germany) 08 - Jewell
   - 🇩🇪 德国 (Germany) 09 - Jewell
-  - 🇩🇪 德国 (Germany) 10 - Jewell
+  - 🇩🇪 德国 (Germany) 10 R50 - Jewell
   - 🇩🇪 德国 (Germany) 11 - Jewell
   - 🇩🇪 德国 (Germany) 12 - Jewell
   - 🇩🇪 德国 (Germany) 13 - Jewell
@@ -230,6 +225,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 15 - Jewell
   - 🇩🇪 德国 (Germany) 16 - Jewell
   - 🇩🇪 德国 (Germany) 17 - Jewell
-  - 🇩🇪 德国 (Germany) 18 - Jewell
 rules:
 - MATCH,PROXIES

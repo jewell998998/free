@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R40 - Jewell
-  server: 46.105.222.155
+  server: 91.134.35.72
   udp: true
   port: 1270
   type: vmess
@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 02 R40 - Jewell
-  server: 46.105.222.157
+  server: 46.105.222.156
   udp: true
   port: 1270
   type: vmess
@@ -27,17 +27,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 R40 - Jewell
-  server: 46.105.222.153
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 04 R40 - Jewell
   server: 79.137.99.183
   udp: true
   port: 1270
@@ -48,8 +37,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 04 R40 - Jewell
+  server: 46.105.222.157
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 05 R40 - Jewell
-  server: 162.19.82.57
+  server: 46.105.222.155
   udp: true
   port: 1270
   type: vmess
@@ -60,7 +60,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 R40 - Jewell
-  server: fr3.starmy.store
+  server: 194.122.84.180
   udp: true
   port: 443
   type: vless
@@ -71,7 +71,20 @@ proxies:
     public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 07 - Jewell
+  server: 161.97.160.224
+  udp: true
+  port: 443
+  type: vless
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  servername: passport.yandex.ru
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,6 +96,7 @@ proxy-groups:
   - 🇫🇷 法国 (France) 04 R40 - Jewell
   - 🇫🇷 法国 (France) 05 R40 - Jewell
   - 🇫🇷 法国 (France) 06 R40 - Jewell
+  - 🇫🇷 法国 (France) 07 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -94,5 +108,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 04 R40 - Jewell
   - 🇫🇷 法国 (France) 05 R40 - Jewell
   - 🇫🇷 法国 (France) 06 R40 - Jewell
+  - 🇫🇷 法国 (France) 07 - Jewell
 rules:
 - MATCH,PROXIES

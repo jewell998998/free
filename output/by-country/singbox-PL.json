@@ -5,25 +5,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 01 - Jewell",
-      "server": "dgmhuqm87ko3p.cloudfront.net",
+      "tag": "🇵🇱 波兰 (Poland) 01 - Jewell",
+      "server": "82.118.22.161",
       "server_port": 443,
-      "uuid": "2647a7d7-a909-44b4-a670-684620df1c3a",
+      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "dgmhuqm87ko3p.cloudfront.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short_id": "fa3ea655619a3e78"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
       }
     },
     {
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01 - Jewell"
+        "🇵🇱 波兰 (Poland) 01 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01 - Jewell"
+        "🇵🇱 波兰 (Poland) 01 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

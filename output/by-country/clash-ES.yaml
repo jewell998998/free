@@ -1,0 +1,44 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇪🇸 西班牙 (Spain) 01 - Jewell
+  server: 194.87.23.13
+  udp: true
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: F5nlhAUViBoxeX43
+- name: 🇪🇸 西班牙 (Spain) 02 - Jewell
+  server: 103.112.70.144
+  udp: true
+  port: 39812
+  type: vless
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  tls: true
+  reality-opts:
+    public-key: xHRSLbpAoxGuWocwmQS1UDl2QygQhffqJX-oyATKiwo
+    short-id: 630fc204d6e622b3
+  servername: es2.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3782f2ee24a9
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇪🇸 西班牙 (Spain) 01 - Jewell
+  - 🇪🇸 西班牙 (Spain) 02 - Jewell
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇪🇸 西班牙 (Spain) 01 - Jewell
+  - 🇪🇸 西班牙 (Spain) 02 - Jewell
+rules:
+- MATCH,PROXIES

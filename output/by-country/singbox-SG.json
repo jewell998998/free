@@ -4,32 +4,46 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 01 R49 - Jewell",
-      "server": "68.183.227.236",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 01 - Jewell",
+      "server": "172.67.247.113",
+      "server_port": 443,
+      "uuid": "9921b176-e013-4b66-adc3-a6bc33c3ab7d",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn-edge-334a28-gw.build-svc-987d46.workers.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/8a3c663fe6311479",
+        "headers": {
+          "Host": "cdn-edge-334a28-gw.build-svc-987d46.workers.dev"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 02 R49 - Jewell",
-      "server": "68.183.235.122",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 03 R49 - Jewell",
-      "server": "68.183.227.45",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
+      "type": "hysteria2",
+      "tag": "🇸🇬 新加坡 (Singapore) 02 - Jewell",
+      "server": "66.90.116.144",
+      "server_port": 443,
+      "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.streamru30.net",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 04 - Jewell",
+      "tag": "🇸🇬 新加坡 (Singapore) 03 - Jewell",
       "server": "66.90.116.78",
       "server_port": 443,
       "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
@@ -49,29 +63,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 05 - Jewell",
-      "server": "66.90.116.135",
-      "server_port": 443,
-      "uuid": "6b9aec02-7ea9-4760-bbfa-738341571e01",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI",
-          "short_id": "3694f3a8e358a29d"
-        }
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 (Singapore) 04 - Jewell",
+      "server": "13.140.68.94",
+      "server_port": 80,
+      "uuid": "32adde06-2036-416a-de77-2665d5205883",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/@nkka404"
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 06 R49 - Jewell",
+      "tag": "🇸🇬 新加坡 (Singapore) 05 R49 - Jewell",
       "server": "68.183.235.240",
       "server_port": 8080,
       "method": "rc4-md5",
@@ -79,7 +84,43 @@
     },
     {
       "type": "trojan",
-      "tag": "🇸🇬 新加坡 (Singapore) 07 R55 - Jewell",
+      "tag": "🇸🇬 新加坡 (Singapore) 06 - Jewell",
+      "server": "45.135.228.80",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "faithful-lemming.otter826.click",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 07 R49 - Jewell",
+      "server": "68.183.235.122",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 08 R49 - Jewell",
+      "server": "68.183.227.4",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 09 R55 - Jewell",
+      "server": "sg.sth-outline.giize.com",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "mXUlAb2kektPns0ThbCPmA"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬 新加坡 (Singapore) 10 R55 - Jewell",
       "server": "free.free-host.store",
       "server_port": 443,
       "password": "gkar06wxcx9xu4uw",
@@ -94,28 +135,16 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 08 ⚠R - Jewell",
-      "server": "140.99.130.146",
-      "server_port": 443,
-      "uuid": "bc4f0c67-f53b-579f-b555-43fdcc192f00",
-      "tls": {
-        "enabled": true,
-        "server_name": "sg01.ultahost.mirrorspeed.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VZdSFLUPwTJf1EXfVYNOny9PZC3lwWDZ34Kk-GIgRkA",
-          "short_id": "58d26486e33eb62b"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 11 R49 - Jewell",
+      "server": "128.199.172.224",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 09 R55 - Jewell",
+      "tag": "🇸🇬 新加坡 (Singapore) 12 R55 - Jewell",
       "server": "128.1.186.73",
       "server_port": 8080,
       "method": "rc4-md5",
@@ -126,30 +155,36 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇬 新加坡 (Singapore) 01 R49 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 02 R49 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 03 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 01 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 02 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 03 - Jewell",
         "🇸🇬 新加坡 (Singapore) 04 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 05 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 06 R49 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 07 R55 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 08 ⚠R - Jewell",
-        "🇸🇬 新加坡 (Singapore) 09 R55 - Jewell"
+        "🇸🇬 新加坡 (Singapore) 05 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 06 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 07 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 08 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 09 R55 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 10 R55 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 11 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 12 R55 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇬 新加坡 (Singapore) 01 R49 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 02 R49 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 03 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 01 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 02 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 03 - Jewell",
         "🇸🇬 新加坡 (Singapore) 04 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 05 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 06 R49 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 07 R55 - Jewell",
-        "🇸🇬 新加坡 (Singapore) 08 ⚠R - Jewell",
-        "🇸🇬 新加坡 (Singapore) 09 R55 - Jewell"
+        "🇸🇬 新加坡 (Singapore) 05 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 06 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 07 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 08 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 09 R55 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 10 R55 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 11 R49 - Jewell",
+        "🇸🇬 新加坡 (Singapore) 12 R55 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

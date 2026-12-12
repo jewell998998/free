@@ -5,18 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 R40 - Jewell
-  server: 91.134.35.72
+  server: 79.137.99.183
   udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 02 R40 - Jewell
-  server: 46.105.222.156
+  server: 46.105.222.157
   udp: true
   port: 1270
   type: vmess
@@ -38,17 +34,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 R40 - Jewell
-  server: 46.105.222.157
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 05 R40 - Jewell
   server: 46.105.222.155
   udp: true
   port: 1270
@@ -59,20 +44,39 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 05 - Jewell
+  server: fr3.umarketvpn.pro
+  udp: true
+  port: 443
+  type: hysteria2
+  password: 0debbafb-d40b-43ec-81e8-1d2566d714c1
+  sni: fr3.umarketvpn.pro
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 R40 - Jewell
-  server: 194.122.84.180
+  server: 162.19.82.57
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 07 - Jewell
+  server: d1vz8dy683j0c3.cloudfront.net
   udp: true
   port: 443
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
   tls: true
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  servername: fr3.starmy.store
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 07 - Jewell
+  servername: d1vz8dy683j0c3.cloudfront.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇫🇷 法国 (France) 08 - Jewell
   server: 161.97.160.224
   udp: true
   port: 443
@@ -84,7 +88,7 @@ proxies:
     public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
     short-id: e6
   servername: passport.yandex.ru
-  client-fingerprint: random
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -94,9 +98,10 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R40 - Jewell
   - 🇫🇷 法国 (France) 03 R40 - Jewell
   - 🇫🇷 法国 (France) 04 R40 - Jewell
-  - 🇫🇷 法国 (France) 05 R40 - Jewell
+  - 🇫🇷 法国 (France) 05 - Jewell
   - 🇫🇷 法国 (France) 06 R40 - Jewell
   - 🇫🇷 法国 (France) 07 - Jewell
+  - 🇫🇷 法国 (France) 08 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,8 +111,9 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 R40 - Jewell
   - 🇫🇷 法国 (France) 03 R40 - Jewell
   - 🇫🇷 法国 (France) 04 R40 - Jewell
-  - 🇫🇷 法国 (France) 05 R40 - Jewell
+  - 🇫🇷 法国 (France) 05 - Jewell
   - 🇫🇷 法国 (France) 06 R40 - Jewell
   - 🇫🇷 法国 (France) 07 - Jewell
+  - 🇫🇷 法国 (France) 08 - Jewell
 rules:
 - MATCH,PROXIES

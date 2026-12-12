@@ -5,30 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Jewell
-  server: 212.2.36.103
+  server: priceedge.cleanfoodshop.org
   udp: true
   port: 443
   type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  uuid: bb58b86a-3769-40a8-a478-56692ec808d8
+  tls: true
+  servername: priceedge.cleanfoodshop.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: priceedge.cleanfoodshop.org
+- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  server: main.rf-video.shop
+  udp: true
+  port: 443
+  type: trojan
+  password: Y5_fErurskT3YJfadgoznTR3nYfmMzam
+  sni: main.rf-video.shop
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: trgrpc
+- name: 🇸🇪 瑞典 (Sweden) 03 - Jewell
+  server: 136.148.213.56
+  udp: true
+  port: 443
+  type: vless
+  uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
     short-id: a712c20c9ae9fc24
   servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 02 - Jewell
-  server: 136.148.222.188
-  udp: true
-  port: 443
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +50,7 @@ proxy-groups:
   - AUTO
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,5 +58,6 @@ proxy-groups:
   proxies:
   - 🇸🇪 瑞典 (Sweden) 01 - Jewell
   - 🇸🇪 瑞典 (Sweden) 02 - Jewell
+  - 🇸🇪 瑞典 (Sweden) 03 - Jewell
 rules:
 - MATCH,PROXIES

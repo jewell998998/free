@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇩 摩尔多瓦 (Moldova) 01 - Jewell
-  server: 89.35.14.41
+- name: 🇦🇱 AL 01 - Jewell
+  server: 151.123.187.113
   udp: true
   port: 443
   type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  uuid: 47ae93c8-ad8a-461f-8404-c2f78e07c954
+  flow: xtls-rprx-vision
   tls: true
-  servername: feeds-k8uw.sagereef.org
-  skip-cert-verify: false
+  reality-opts:
+    public-key: hBtRckg7qRD4K9h5kNdEoHv9xASIPWcl_WKRX1cPW2o
+    short-id: 5f596a73dcebca61
+  servername: al.core-metrics.online
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇩 摩尔多瓦 (Moldova) 01 - Jewell
+  - 🇦🇱 AL 01 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇩 摩尔多瓦 (Moldova) 01 - Jewell
+  - 🇦🇱 AL 01 - Jewell
 rules:
 - MATCH,PROXIES

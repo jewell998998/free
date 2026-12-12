@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - Jewell
-  server: 82.148.230.250
-  udp: true
-  port: 443
-  type: vless
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
-    short-id: 34d522eb873ccc55
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
   server: 82.148.230.249
   udp: true
   port: 443
@@ -30,41 +17,27 @@ proxies:
     short-id: ae003b493b7cb759
   servername: www.apple.com
   client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  server: 193.106.222.179
+  udp: true
+  port: 1080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF
 - name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  server: 104.194.145.26
+  server: 109.248.59.57
   udp: true
-  port: 35546
+  port: 9444
   type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  server: 84.75.64.174
-  udp: true
-  port: 443
-  type: vless
-  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
+  uuid: 7ac9ebfc-2c32-4087-ab11-8728d2b004f9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho
-    short-id: 5e13aacb2a4c9c41
-  servername: be54bct.nl12.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 05 - Jewell
-  server: 67.159.56.5
-  udp: true
-  port: 8388
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ~4HT,}bC@heiRai
-- name: 🇬🇧 英国 (United Kingdom) 06 R62 - Jewell
-  server: gb002.fjolskylduoryggisverndar.com
-  udp: true
-  port: 443
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb002.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 07 - Jewell
+    public-key: htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY
+    short-id: 4d5a8177213c0979
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
   server: 83.147.19.242
   udp: true
   port: 8448
@@ -77,6 +50,22 @@ proxies:
     path: /xray/vmess
     headers:
       Host: google.com
+- name: 🇬🇧 英国 (United Kingdom) 05 R55 - Jewell
+  server: uk01a.anyco.vip
+  udp: true
+  port: 443
+  type: vmess
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: uk01a.anyco.vip
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,9 +75,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 05 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 R62 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 05 R55 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -98,8 +85,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 05 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 R62 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 07 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 05 R55 - Jewell
 rules:
 - MATCH,PROXIES

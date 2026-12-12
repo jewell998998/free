@@ -6,16 +6,62 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-      "server": "212.2.36.103",
+      "server": "priceedge.cleanfoodshop.org",
       "server_port": 443,
-      "uuid": "6b15d456-3843-411d-9812-da7a57df4e0a",
+      "uuid": "bb58b86a-3769-40a8-a478-56692ec808d8",
+      "tls": {
+        "enabled": true,
+        "server_name": "priceedge.cleanfoodshop.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/",
+        "headers": {
+          "Host": "priceedge.cleanfoodshop.org"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+      "server": "main.rf-video.shop",
+      "server_port": 443,
+      "password": "Y5_fErurskT3YJfadgoznTR3nYfmMzam",
+      "tls": {
+        "enabled": true,
+        "server_name": "main.rf-video.shop",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trgrpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - Jewell",
+      "server": "136.148.213.56",
+      "server_port": 443,
+      "uuid": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "e9cc2et.se-p1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -25,32 +71,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - Jewell",
-      "server": "136.148.222.188",
-      "server_port": 443,
-      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
-      "tls": {
-        "enabled": true,
-        "server_name": "6d0d3ct.se5.h1clayd.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-          "short_id": "5d790b096b251cd7"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-        "🇸🇪 瑞典 (Sweden) 02 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
       ]
     },
     {
@@ -58,7 +85,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-        "🇸🇪 瑞典 (Sweden) 02 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 02 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 03 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

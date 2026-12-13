@@ -24,7 +24,7 @@ proxies:
     public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
     short-id: c940a3b6d60b8611
   servername: learn.microsoft.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇸🇬 新加坡 (Singapore) 03 - Jewell
   server: 66.90.116.78
   udp: true
@@ -38,30 +38,42 @@ proxies:
     short-id: e148f71a25c7f167
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇸🇬 新加坡 (Singapore) 04 R49 - Jewell
-  server: 68.183.235.122
+- name: 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  server: 66.90.116.135
   udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 05 - Jewell
-  server: 31.56.184.37
-  udp: true
-  port: 37447
-  type: hysteria2
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  sni: sin.wolfrzb.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 06 R55 - Jewell
+  port: 443
+  type: vless
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 05 R55 - Jewell
   server: sg.sth-outline.giize.com
   udp: true
   port: 1081
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: mXUlAb2kektPns0ThbCPmA
+  password: vuguVfag2Zt5GjVeOGAp4A
+- name: 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
+  server: 68.183.235.240
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 07 R49 - Jewell
-  server: 68.183.227.236
+  server: 68.183.227.4
+  udp: true
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 08 R49 - Jewell
+  server: 128.199.172.224
   udp: true
   port: 8080
   type: ss
@@ -75,10 +87,11 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
   - 🇸🇬 新加坡 (Singapore) 02 - Jewell
   - 🇸🇬 新加坡 (Singapore) 03 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 R49 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 06 R55 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 R55 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
   - 🇸🇬 新加坡 (Singapore) 07 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 R49 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,9 +100,10 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
   - 🇸🇬 新加坡 (Singapore) 02 - Jewell
   - 🇸🇬 新加坡 (Singapore) 03 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 R49 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 06 R55 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 05 R55 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
   - 🇸🇬 新加坡 (Singapore) 07 R49 - Jewell
+  - 🇸🇬 新加坡 (Singapore) 08 R49 - Jewell
 rules:
 - MATCH,PROXIES

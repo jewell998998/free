@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - Jewell
+  server: console.leadns.org
+  udp: true
+  port: 443
+  type: vless
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: G5tb1LbsjiSn2F8mMZQPmprjl6h-WD_saip0Kdnxuxk
+    short-id: 1b0b728960f835eb
+  servername: console.leadns.org
+  client-fingerprint: firefox
+- name: 🇨🇦 加拿大 (Canada) 02 - Jewell
   server: 103.106.229.177
   udp: true
   port: 21003
@@ -15,8 +28,8 @@ proxies:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: f3602a3a1cf928b7
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 02 - Jewell
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 03 - Jewell
   server: 103.106.229.177
   udp: true
   port: 21002
@@ -26,18 +39,6 @@ proxies:
   reality-opts:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: d9a6b52e98121db2
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇨🇦 加拿大 (Canada) 03 - Jewell
-  server: 103.106.229.177
-  udp: true
-  port: 21004
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
   servername: www.cloudflare.com
   client-fingerprint: firefox
 - name: 🇨🇦 加拿大 (Canada) 04 - Jewell
@@ -51,7 +52,7 @@ proxies:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: a51c3ccb2320024a
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select

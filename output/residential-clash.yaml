@@ -1,0 +1,81 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
+  server: 172.64.88.98
+  udp: true
+  port: 443
+  type: vless
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  tls: true
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    headers:
+      Host: 1v5vp5jsq611a5dsm.pages.dev
+- name: 🇺🇸 美国 (United States) 02 (家宽) - Jewell
+  server: 204.138.145.163
+  udp: true
+  port: 443
+  type: vless
+  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
+    short-id: 296654cee8d6832e
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 03 (家宽) - Jewell
+  server: 162.159.250.246
+  udp: true
+  port: 443
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  tls: true
+  servername: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - Jewell
+  server: 188.132.174.106
+  udp: true
+  port: 443
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
+  - 🇺🇸 美国 (United States) 02 (家宽) - Jewell
+  - 🇺🇸 美国 (United States) 03 (家宽) - Jewell
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - Jewell
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇩🇪 德国 (Germany) 01 (家宽) - Jewell
+  - 🇺🇸 美国 (United States) 02 (家宽) - Jewell
+  - 🇺🇸 美国 (United States) 03 (家宽) - Jewell
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - Jewell
+rules:
+- MATCH,PROXIES

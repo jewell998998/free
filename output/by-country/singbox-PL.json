@@ -6,21 +6,38 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01 - Jewell",
-      "server": "193.42.127.33",
+      "server": "rn.q1t.fun",
       "server_port": 443,
-      "uuid": "7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff",
+      "uuid": "6b8c81fc-a8a8-4888-b063-163b35eb93d5",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "guide.leadns.org",
+        "server_name": "rn.q1t.fun",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 02 - Jewell",
+      "server": "91.196.161.76",
+      "server_port": 443,
+      "uuid": "7f595d0e-3400-40f3-b375-75dc9bc23f73",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl3.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "fl-1TlVHZCtS4EyeLo9c7rckBhjDPESZJMYQaF_nIiE",
-          "short_id": "39b669871ccf7b18"
+          "public_key": "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM",
+          "short_id": ""
         }
       }
     },
@@ -29,14 +46,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01 - Jewell"
+        "🇵🇱 波兰 (Poland) 01 - Jewell",
+        "🇵🇱 波兰 (Poland) 02 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01 - Jewell"
+        "🇵🇱 波兰 (Poland) 01 - Jewell",
+        "🇵🇱 波兰 (Poland) 02 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

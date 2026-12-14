@@ -5,29 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - Jewell
-  server: 193.42.127.33
+  server: rn.q1t.fun
   udp: true
   port: 443
   type: vless
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rn.q1t.fun
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 02 - Jewell
+  server: 91.196.161.76
+  udp: true
+  port: 443
+  type: vless
+  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: fl-1TlVHZCtS4EyeLo9c7rckBhjDPESZJMYQaF_nIiE
-    short-id: 39b669871ccf7b18
-  servername: guide.leadns.org
-  client-fingerprint: firefox
+    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
+  servername: pl3.omgcloud.ru
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇱 波兰 (Poland) 01 - Jewell
+  - 🇵🇱 波兰 (Poland) 02 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇱 波兰 (Poland) 01 - Jewell
+  - 🇵🇱 波兰 (Poland) 02 - Jewell
 rules:
 - MATCH,PROXIES

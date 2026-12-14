@@ -4,27 +4,11 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 01 - Jewell",
-      "server": "16.216.65.71",
-      "server_port": 2096,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 02 R49 - Jewell",
-      "server": "138.197.89.234",
-      "server_port": 28960,
-      "method": "chacha20-ietf-poly1305",
-      "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
-    },
-    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 03 R46 - Jewell",
-      "server": "207.244.243.12",
+      "tag": "🇺🇸 美国 (United States) 01 - Jewell",
+      "server": "195.211.98.43",
       "server_port": 443,
-      "uuid": "a33f9fb8-51bb-46d0-8d3a-6b54fdc15943",
+      "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -35,22 +19,113 @@
         },
         "reality": {
           "enabled": true,
+          "public_key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
+          "short_id": "9c56fddf237e8eaf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 02 - Jewell",
+      "server": "104.26.13.54",
+      "server_port": 8443,
+      "uuid": "70bd7e36-518b-4ff7-a185-9085d220bdda",
+      "tls": {
+        "enabled": true,
+        "server_name": "dry-snow-82af.xncncnxnnsnz.workers.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "dry-snow-82af.xncncnxnnsnz.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 03 - Jewell",
+      "server": "3.15.21.206",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 04 - Jewell",
+      "server": "18.225.77.180",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 05 - Jewell",
+      "server": "16.216.65.71",
+      "server_port": 2096,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0="
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 06 R46 - Jewell",
+      "server": "207.244.243.12",
+      "server_port": 443,
+      "uuid": "a33f9fb8-51bb-46d0-8d3a-6b54fdc15943",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
           "public_key": "7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg",
           "short_id": "d5f348390b201e86"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 04 - Jewell",
-      "server": "108.181.9.202",
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 07 - Jewell",
+      "server": "129.146.138.113",
+      "server_port": 58,
+      "uuid": "9045d71f-4157-4cbd-a129-f7992926f4b6"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 08 - Jewell",
+      "server": "38.125.120.177",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "G5p6ww4o67HB"
+      "uuid": "58c71bfc-ec29-4b4a-b255-b32d9bc4b125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8",
+          "short_id": "472c65f5eb2cec18"
+        }
+      }
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 05 - Jewell",
+      "tag": "🇺🇸 美国 (United States) 09 - Jewell",
       "server": "154.9.249.77",
       "server_port": 20244,
       "uuid": "b085d8e6-42c1-4d24-9d88-f55ec5b68842",
@@ -65,61 +140,81 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 06 - Jewell",
-      "server": "172.235.50.209",
+      "tag": "🇺🇸 美国 (United States) 10 R44 - Jewell",
+      "server": "104.17.145.145",
       "server_port": 443,
-      "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
+      "uuid": "49788819-8727-41dc-8b9d-221e45e8ef3c",
       "tls": {
         "enabled": true,
-        "server_name": "itunes.apple.com",
+        "server_name": "youtube-user1980ai.894565.xyz",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU",
-          "short_id": "0c2ca327"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/youtube-user1980ai",
         "headers": {
-          "Host": "itunes.apple.com"
+          "Host": "youtube-user1980ai.894565.xyz"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 07 - Jewell",
-      "server": "172.233.129.172",
-      "server_port": 443,
-      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
+      "tag": "🇺🇸 美国 (United States) 11 R65 - Jewell",
+      "server": "172.67.75.172",
+      "server_port": 8443,
+      "uuid": "70bd7e36-518b-4ff7-a185-9085d220bdda",
       "tls": {
         "enabled": true,
-        "server_name": "itunes.apple.com",
+        "server_name": "dry-snow-82af.xncncnxnnsnz.workers.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4",
-          "short_id": "5818adc3"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/?ed=2560",
         "headers": {
-          "Host": "itunes.apple.com"
+          "Host": "dry-snow-82af.xncncnxnnsnz.workers.dev"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 08 - Jewell",
+      "tag": "🇺🇸 美国 (United States) 12 - Jewell",
+      "server": "147.185.161.123",
+      "server_port": 443,
+      "uuid": "1d16c6e0-1bbe-435b-b661-90043fee999c",
+      "tls": {
+        "enabled": true,
+        "server_name": "notls.lukongtou.eu.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Telegram-WangCai2",
+        "headers": {
+          "Host": "notls.lukongtou.eu.org"
+        },
+        "max_early_data": 2560,
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 13 - Jewell",
       "server": "172.236.241.130",
       "server_port": 443,
       "uuid": "21117a67-21c2-4e2a-ba8f-bc49e23b0ae8",
@@ -128,7 +223,7 @@
         "server_name": "itunes.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -138,33 +233,48 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 09 - Jewell",
-      "server": "38.125.120.177",
-      "server_port": 443,
-      "uuid": "58c71bfc-ec29-4b4a-b255-b32d9bc4b125",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8",
-          "short_id": "472c65f5eb2cec18"
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 10 - Jewell",
+      "tag": "🇺🇸 美国 (United States) 14 - Jewell",
+      "server": "195.123.240.65",
+      "server_port": 443,
+      "uuid": "ce18d0eb-5c71-41f9-96e5-1632e22456e4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE",
+          "short_id": "19296c9f1bf9c7b1"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇺🇸 美国 (United States) 15 R43 - Jewell",
+      "server": "173.249.207.119",
+      "server_port": 443,
+      "password": "eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4",
+      "tls": {
+        "enabled": true,
+        "server_name": "cfg.summerleaf.me",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 16 - Jewell",
       "server": "172.235.32.253",
       "server_port": 443,
       "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
@@ -188,7 +298,58 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 11 R50 - Jewell",
+      "tag": "🇺🇸 美国 (United States) 17 - Jewell",
+      "server": "172.233.129.172",
+      "server_port": 443,
+      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4",
+          "short_id": "5818adc3"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 18 - Jewell",
+      "server": "172.235.50.209",
+      "server_port": 443,
+      "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU",
+          "short_id": "0c2ca327"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 19 R50 - Jewell",
       "server": "15.204.97.216",
       "server_port": 23576,
       "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
@@ -198,7 +359,7 @@
         "server_name": "fuck.rkn",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -209,23 +370,180 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 12 - Jewell",
-      "server": "186.241.105.25",
+      "tag": "🇺🇸 美国 (United States) 20 - Jewell",
+      "server": "216.205.52.123",
       "server_port": 443,
-      "uuid": "3fa19440-0e1f-468d-ba4b-fcc5f08d4573",
+      "uuid": "1d16c6e0-1bbe-435b-b661-90043fee999c",
       "tls": {
         "enabled": true,
-        "server_name": "tt.hysenvedio.top",
+        "server_name": "notls.lukongtou.eu.org",
         "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Telegram-WangCai2",
+        "headers": {
+          "Host": "notls.lukongtou.eu.org"
+        },
+        "max_early_data": 2560,
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 美国 (United States) 21 - Jewell",
+      "server": "107.172.3.234",
+      "server_port": 8443,
+      "uuid": "f05aa8f7-2dea-41d8-abbe-425de0eca7dd",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/609f98eb5e487534"
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 13 - Jewell",
+      "tag": "🇺🇸 美国 (United States) 22 R55 - Jewell",
+      "server": "5.34.178.120",
+      "server_port": 443,
+      "uuid": "23b848b7-93e5-4d96-b36d-ed704912e5b7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw",
+          "short_id": "e16bbf1a5bee2321"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 23 - Jewell",
+      "server": "82.148.230.249",
+      "server_port": 443,
+      "uuid": "308e77f3-497c-44e9-bdd7-fef91bde53ac",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8",
+          "short_id": "ae003b493b7cb759"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 24 - Jewell",
+      "server": "192.65.217.123",
+      "server_port": 443,
+      "uuid": "1d16c6e0-1bbe-435b-b661-90043fee999c",
+      "tls": {
+        "enabled": true,
+        "server_name": "notls.lukongtou.eu.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Telegram-WangCai2",
+        "headers": {
+          "Host": "notls.lukongtou.eu.org"
+        },
+        "max_early_data": 2560,
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 25 - Jewell",
+      "server": "154.211.8.123",
+      "server_port": 443,
+      "uuid": "1d16c6e0-1bbe-435b-b661-90043fee999c",
+      "tls": {
+        "enabled": true,
+        "server_name": "notls.lukongtou.eu.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Telegram-WangCai2",
+        "headers": {
+          "Host": "notls.lukongtou.eu.org"
+        },
+        "max_early_data": 2560,
+        "early_data_header_name": "Sec-WebSocket-Protocol"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 26 - Jewell",
+      "server": "172.235.51.71",
+      "server_port": 443,
+      "uuid": "3c17ead6-201a-4fba-8246-6327b911a1be",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
+          "short_id": "4bf84b30"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 27 - Jewell",
+      "server": "us02.dedione.mirrorspeed.com",
+      "server_port": 443,
+      "uuid": "a0cbcae7-53b0-5972-a140-c896694207c2",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw",
+          "short_id": "85338d3f6157600a"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 28 - Jewell",
       "server": "82.148.230.250",
       "server_port": 443,
       "uuid": "bc912911-ebd1-4df7-85aa-8173ff03637c",
@@ -246,136 +564,39 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 14 - Jewell",
-      "server": "142.111.17.243",
-      "server_port": 443,
-      "uuid": "a0cbcae7-53b0-5972-a140-c896694207c2",
+      "tag": "🇺🇸 美国 (United States) 29 - Jewell",
+      "server": "104.26.12.54",
+      "server_port": 8443,
+      "uuid": "70bd7e36-518b-4ff7-a185-9085d220bdda",
       "tls": {
         "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw",
-          "short_id": "85338d3f6157600a"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 15 - Jewell",
-      "server": "104.16.79.73",
-      "server_port": 443,
-      "uuid": "92bc3b48-60a2-4a2a-8146-9fc471cfe1f5",
-      "tls": {
-        "enabled": true,
-        "server_name": "jkafhkak.jy.edus.lovie.me",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pg/lzy1258-5675ea7a3f631ef6",
-        "headers": {
-          "Host": "jkafhkak.jy.edus.lovie.me"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 16 - Jewell",
-      "server": "api.ashfieldatlas.top",
-      "server_port": 443,
-      "uuid": "c833fdae-5e94-4528-98a9-69d6e72fdf6f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api.ashfieldatlas.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 17 R57 - Jewell",
-      "server": "154.40.137.87",
-      "server_port": 443,
-      "uuid": "48b0e993-c3a4-4f7e-a771-36c64095fb0e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng",
-          "short_id": "93923204863bd5bd"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 18 - Jewell",
-      "server": "104.16.117.43",
-      "server_port": 443,
-      "uuid": "92bc3b48-60a2-4a2a-8146-9fc471cfe1f5",
-      "tls": {
-        "enabled": true,
-        "server_name": "jkafhkak.jy.edus.lovie.me",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pg/lzy1258-5675ea7a3f631ef6",
-        "headers": {
-          "Host": "jkafhkak.jy.edus.lovie.me"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 19 - Jewell",
-      "server": "103.232.95.89",
-      "server_port": 443,
-      "uuid": "92bc3b48-60a2-4a2a-8146-9fc471cfe1f5",
-      "tls": {
-        "enabled": true,
-        "server_name": "jkafhkak.jy.edus.lovie.me",
+        "server_name": "dry-snow-82af.xncncnxnnsnz.workers.dev",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/pg/lzy1258-5675ea7a3f631ef6",
+        "path": "/?ed=2560",
         "headers": {
-          "Host": "jkafhkak.jy.edus.lovie.me"
+          "Host": "dry-snow-82af.xncncnxnnsnz.workers.dev"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 20 - Jewell",
-      "server": "103.232.95.89",
-      "server_port": 443,
-      "uuid": "92bc3b48-60a2-4a2a-8146-9fc471cfe1f5",
+      "tag": "🇺🇸 美国 (United States) 30 R40 - Jewell",
+      "server": "panel-silence.snqko10.workers.dev",
+      "server_port": 2087,
+      "uuid": "f81540ad-60b1-4217-ac84-60489b09d0aa",
       "tls": {
         "enabled": true,
-        "server_name": "jkafhkak.jy.edus.lovie.me",
+        "server_name": "panel-silence.snqko10.workers.dev",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -384,37 +605,157 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/pg/lzy1258-5675ea7a3f631ef6",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 31 - Jewell",
+      "server": "104.26.0.1",
+      "server_port": 443,
+      "uuid": "e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "ezaccess-project-f62c30.pages.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
         "headers": {
-          "Host": "jkafhkak.jy.edus.lovie.me"
+          "Host": "ezaccess-project-f62c30.pages.dev"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 21 R50 - Jewell",
-      "server": "38.180.192.162",
+      "tag": "🇺🇸 美国 (United States) 32 - Jewell",
+      "server": "186.244.245.117",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "uuid": "753c69a3-c2c5-42fc-b212-d65be44eff11",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "usa2.nfnpx.online",
+        "server_name": "gateway.icloud.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-          "short_id": "c47eebaddf019503"
+          "public_key": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
+          "short_id": "c5265be9bcd5c30c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 33 R42 - Jewell",
+      "server": "104.25.99.169",
+      "server_port": 8443,
+      "uuid": "3bbc98cb-46b1-4441-9d55-02a100000020",
+      "tls": {
+        "enabled": true,
+        "server_name": "cf-smart-354.pnihastam7021.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/sync",
+        "headers": {
+          "Host": "cf-smart-354.pnihastam7021.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 34 R52 - Jewell",
+      "server": "ld.235231.xyz",
+      "server_port": 443,
+      "uuid": "65d3f9b3-d289-4a8e-9c87-90bba156de30",
+      "tls": {
+        "enabled": true,
+        "server_name": "ld.235231.xyz",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ld.235231.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 35 - Jewell",
+      "server": "working.betti1.workers.dev",
+      "server_port": 2096,
+      "uuid": "c9dbf14a-cf9c-4faf-97ee-52fc460b3edc",
+      "tls": {
+        "enabled": true,
+        "server_name": "working.betti1.workers.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2048",
+        "headers": {
+          "Host": "working.betti1.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 36 - Jewell",
+      "server": "47.251.252.188",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 37 - Jewell",
+      "server": "176.122.158.11",
+      "server_port": 2087,
+      "uuid": "154c54e0-028d-4c8a-9512-7ad1588cce2a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dV6-Xn1FCpiYvbJ1o79HjMr0IJg29xacSQcaD4jeKAM",
+          "short_id": "f8d85e1a92219c3c"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 22 - Jewell",
-      "server": "104.16.6.70",
+      "tag": "🇺🇸 美国 (United States) 38 - Jewell",
+      "server": "guanwang.awsno.com",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
       "security": "auto",
@@ -433,37 +774,56 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 23 - Jewell",
-      "server": "83.243.86.189",
-      "server_port": 443,
-      "uuid": "cd78f948-69a7-43e6-b1b3-fa09eba50d5d",
+      "tag": "🇺🇸 美国 (United States) 39 - Jewell",
+      "server": "ustv.hkdsync.com",
+      "server_port": 2083,
+      "uuid": "1d7177e4-bd16-455e-888d-3ae272ddf52a",
       "tls": {
         "enabled": true,
-        "server_name": "www.tradingview.com",
+        "server_name": "us-dl2.fileuscloud.xyz",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk",
-          "short_id": "3d6eb45b18abfd6a"
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/uslag",
+        "headers": {
+          "Host": "us-dl2.fileuscloud.xyz"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 24 - Jewell",
-      "server": "52.84.222.33",
+      "tag": "🇺🇸 美国 (United States) 40 - Jewell",
+      "server": "a2c.ir",
       "server_port": 443,
-      "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+      "uuid": "bc591bd5-3fc9-9f3e-b194-939100000004",
       "tls": {
         "enabled": true,
-        "server_name": "d2cm0e01u53o0i.cloudfront.net",
+        "server_name": "flow-turbo-727.deloy10120.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/fp=chrome",
+        "headers": {
+          "Host": "flow-turbo-727.deloy10120.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 41 R49 - Jewell",
+      "server": "netmelli-ch.free-servis-111.workers.dev",
+      "server_port": 443,
+      "uuid": "5f0b85cd-8342-47d4-aad7-bf46f82eed74",
+      "tls": {
+        "enabled": true,
+        "server_name": "netmelli-ch.free-servis-111.workers.dev",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -471,15 +831,23 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/stream/DEVCOP/bf46f82eed74/loc-1?ed=2048",
         "headers": {
-          "Host": "d2cm0e01u53o0i.cloudfront.net"
+          "Host": "netmelli-ch.free-servis-111.workers.dev"
         }
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 42 - Jewell",
+      "server": "lists.damnsanket.link",
+      "server_port": 48048,
+      "method": "chacha20-ietf-poly1305",
+      "password": "wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj"
+    },
+    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 25 R46 - Jewell",
+      "tag": "🇺🇸 美国 (United States) 43 R46 - Jewell",
       "server": "xray-fqer2v7f-workspace-v5kuc1.cloady.io",
       "server_port": 443,
       "uuid": "04716e85-9051-f320-8d18-a6e4396b80ac",
@@ -499,7 +867,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 26 - Jewell",
+      "tag": "🇺🇸 美国 (United States) 44 - Jewell",
       "server": "2.24.124.64",
       "server_port": 443,
       "uuid": "719b9354-45e2-4718-8709-d965b64554db",
@@ -509,7 +877,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -519,36 +887,178 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 45 - Jewell",
+      "server": "de132.tcpnet.fun",
+      "server_port": 443,
+      "uuid": "a8f26491-1297-40b8-bbec-8d2213fca049",
+      "tls": {
+        "enabled": true,
+        "server_name": "de132.tcpnet.fun",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/shop/checkout/merge",
+        "headers": {
+          "Host": "de132.tcpnet.fun"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 46 R65 - Jewell",
+      "server": "172.67.167.179",
+      "server_port": 443,
+      "uuid": "a8b1d666-d3ba-4b17-90c4-ba7514c74f78",
+      "tls": {
+        "enabled": true,
+        "server_name": "xstack.mahanfixe.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/xiron",
+        "headers": {
+          "Host": "xstack.mahanfixe.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 47 R40 - Jewell",
+      "server": "104.21.70.21",
+      "server_port": 8080,
+      "uuid": "a8b1d666-d3ba-4b17-90c4-ba7514c74f78",
+      "transport": {
+        "type": "ws",
+        "path": "/xiron",
+        "headers": {
+          "Host": "xstack.mahanfixe.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 48 R47 - Jewell",
+      "server": "199.181.197.99",
+      "server_port": 443,
+      "uuid": "70756c73-0000-4000-8000-650000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "parsa-panel-u48we.wotic15356.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pulsefp=chrome",
+        "headers": {
+          "Host": "parsa-panel-u48we.wotic15356.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 49 R49 - Jewell",
+      "server": "netmelli-ch.free-servis-111.workers.dev",
+      "server_port": 443,
+      "uuid": "5f0b85cd-8342-47d4-aad7-bf46f82eed74",
+      "tls": {
+        "enabled": true,
+        "server_name": "netmelli-ch.free-servis-111.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/DEVCOP/bf46f82eed74/loc-0?ed=2048",
+        "headers": {
+          "Host": "netmelli-ch.free-servis-111.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 50 - Jewell",
+      "server": "84.75.64.196",
+      "server_port": 443,
+      "uuid": "cd600c44-1030-4a83-aab0-39ce3504c22d",
+      "tls": {
+        "enabled": true,
+        "server_name": "794b2ft.us9.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE",
+          "short_id": "8885adebb7620569"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇺🇸 美国 (United States) 01 - Jewell",
-        "🇺🇸 美国 (United States) 02 R49 - Jewell",
-        "🇺🇸 美国 (United States) 03 R46 - Jewell",
+        "🇺🇸 美国 (United States) 02 - Jewell",
+        "🇺🇸 美国 (United States) 03 - Jewell",
         "🇺🇸 美国 (United States) 04 - Jewell",
         "🇺🇸 美国 (United States) 05 - Jewell",
-        "🇺🇸 美国 (United States) 06 - Jewell",
+        "🇺🇸 美国 (United States) 06 R46 - Jewell",
         "🇺🇸 美国 (United States) 07 - Jewell",
         "🇺🇸 美国 (United States) 08 - Jewell",
         "🇺🇸 美国 (United States) 09 - Jewell",
-        "🇺🇸 美国 (United States) 10 - Jewell",
-        "🇺🇸 美国 (United States) 11 R50 - Jewell",
+        "🇺🇸 美国 (United States) 10 R44 - Jewell",
+        "🇺🇸 美国 (United States) 11 R65 - Jewell",
         "🇺🇸 美国 (United States) 12 - Jewell",
         "🇺🇸 美国 (United States) 13 - Jewell",
         "🇺🇸 美国 (United States) 14 - Jewell",
-        "🇺🇸 美国 (United States) 15 - Jewell",
+        "🇺🇸 美国 (United States) 15 R43 - Jewell",
         "🇺🇸 美国 (United States) 16 - Jewell",
-        "🇺🇸 美国 (United States) 17 R57 - Jewell",
+        "🇺🇸 美国 (United States) 17 - Jewell",
         "🇺🇸 美国 (United States) 18 - Jewell",
-        "🇺🇸 美国 (United States) 19 - Jewell",
+        "🇺🇸 美国 (United States) 19 R50 - Jewell",
         "🇺🇸 美国 (United States) 20 - Jewell",
-        "🇺🇸 美国 (United States) 21 R50 - Jewell",
-        "🇺🇸 美国 (United States) 22 - Jewell",
+        "🇺🇸 美国 (United States) 21 - Jewell",
+        "🇺🇸 美国 (United States) 22 R55 - Jewell",
         "🇺🇸 美国 (United States) 23 - Jewell",
         "🇺🇸 美国 (United States) 24 - Jewell",
-        "🇺🇸 美国 (United States) 25 R46 - Jewell",
-        "🇺🇸 美国 (United States) 26 - Jewell"
+        "🇺🇸 美国 (United States) 25 - Jewell",
+        "🇺🇸 美国 (United States) 26 - Jewell",
+        "🇺🇸 美国 (United States) 27 - Jewell",
+        "🇺🇸 美国 (United States) 28 - Jewell",
+        "🇺🇸 美国 (United States) 29 - Jewell",
+        "🇺🇸 美国 (United States) 30 R40 - Jewell",
+        "🇺🇸 美国 (United States) 31 - Jewell",
+        "🇺🇸 美国 (United States) 32 - Jewell",
+        "🇺🇸 美国 (United States) 33 R42 - Jewell",
+        "🇺🇸 美国 (United States) 34 R52 - Jewell",
+        "🇺🇸 美国 (United States) 35 - Jewell",
+        "🇺🇸 美国 (United States) 36 - Jewell",
+        "🇺🇸 美国 (United States) 37 - Jewell",
+        "🇺🇸 美国 (United States) 38 - Jewell",
+        "🇺🇸 美国 (United States) 39 - Jewell",
+        "🇺🇸 美国 (United States) 40 - Jewell",
+        "🇺🇸 美国 (United States) 41 R49 - Jewell",
+        "🇺🇸 美国 (United States) 42 - Jewell",
+        "🇺🇸 美国 (United States) 43 R46 - Jewell",
+        "🇺🇸 美国 (United States) 44 - Jewell",
+        "🇺🇸 美国 (United States) 45 - Jewell",
+        "🇺🇸 美国 (United States) 46 R65 - Jewell",
+        "🇺🇸 美国 (United States) 47 R40 - Jewell",
+        "🇺🇸 美国 (United States) 48 R47 - Jewell",
+        "🇺🇸 美国 (United States) 49 R49 - Jewell",
+        "🇺🇸 美国 (United States) 50 - Jewell"
       ]
     },
     {
@@ -556,31 +1066,55 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 美国 (United States) 01 - Jewell",
-        "🇺🇸 美国 (United States) 02 R49 - Jewell",
-        "🇺🇸 美国 (United States) 03 R46 - Jewell",
+        "🇺🇸 美国 (United States) 02 - Jewell",
+        "🇺🇸 美国 (United States) 03 - Jewell",
         "🇺🇸 美国 (United States) 04 - Jewell",
         "🇺🇸 美国 (United States) 05 - Jewell",
-        "🇺🇸 美国 (United States) 06 - Jewell",
+        "🇺🇸 美国 (United States) 06 R46 - Jewell",
         "🇺🇸 美国 (United States) 07 - Jewell",
         "🇺🇸 美国 (United States) 08 - Jewell",
         "🇺🇸 美国 (United States) 09 - Jewell",
-        "🇺🇸 美国 (United States) 10 - Jewell",
-        "🇺🇸 美国 (United States) 11 R50 - Jewell",
+        "🇺🇸 美国 (United States) 10 R44 - Jewell",
+        "🇺🇸 美国 (United States) 11 R65 - Jewell",
         "🇺🇸 美国 (United States) 12 - Jewell",
         "🇺🇸 美国 (United States) 13 - Jewell",
         "🇺🇸 美国 (United States) 14 - Jewell",
-        "🇺🇸 美国 (United States) 15 - Jewell",
+        "🇺🇸 美国 (United States) 15 R43 - Jewell",
         "🇺🇸 美国 (United States) 16 - Jewell",
-        "🇺🇸 美国 (United States) 17 R57 - Jewell",
+        "🇺🇸 美国 (United States) 17 - Jewell",
         "🇺🇸 美国 (United States) 18 - Jewell",
-        "🇺🇸 美国 (United States) 19 - Jewell",
+        "🇺🇸 美国 (United States) 19 R50 - Jewell",
         "🇺🇸 美国 (United States) 20 - Jewell",
-        "🇺🇸 美国 (United States) 21 R50 - Jewell",
-        "🇺🇸 美国 (United States) 22 - Jewell",
+        "🇺🇸 美国 (United States) 21 - Jewell",
+        "🇺🇸 美国 (United States) 22 R55 - Jewell",
         "🇺🇸 美国 (United States) 23 - Jewell",
         "🇺🇸 美国 (United States) 24 - Jewell",
-        "🇺🇸 美国 (United States) 25 R46 - Jewell",
-        "🇺🇸 美国 (United States) 26 - Jewell"
+        "🇺🇸 美国 (United States) 25 - Jewell",
+        "🇺🇸 美国 (United States) 26 - Jewell",
+        "🇺🇸 美国 (United States) 27 - Jewell",
+        "🇺🇸 美国 (United States) 28 - Jewell",
+        "🇺🇸 美国 (United States) 29 - Jewell",
+        "🇺🇸 美国 (United States) 30 R40 - Jewell",
+        "🇺🇸 美国 (United States) 31 - Jewell",
+        "🇺🇸 美国 (United States) 32 - Jewell",
+        "🇺🇸 美国 (United States) 33 R42 - Jewell",
+        "🇺🇸 美国 (United States) 34 R52 - Jewell",
+        "🇺🇸 美国 (United States) 35 - Jewell",
+        "🇺🇸 美国 (United States) 36 - Jewell",
+        "🇺🇸 美国 (United States) 37 - Jewell",
+        "🇺🇸 美国 (United States) 38 - Jewell",
+        "🇺🇸 美国 (United States) 39 - Jewell",
+        "🇺🇸 美国 (United States) 40 - Jewell",
+        "🇺🇸 美国 (United States) 41 R49 - Jewell",
+        "🇺🇸 美国 (United States) 42 - Jewell",
+        "🇺🇸 美国 (United States) 43 R46 - Jewell",
+        "🇺🇸 美国 (United States) 44 - Jewell",
+        "🇺🇸 美国 (United States) 45 - Jewell",
+        "🇺🇸 美国 (United States) 46 R65 - Jewell",
+        "🇺🇸 美国 (United States) 47 R40 - Jewell",
+        "🇺🇸 美国 (United States) 48 R47 - Jewell",
+        "🇺🇸 美国 (United States) 49 R49 - Jewell",
+        "🇺🇸 美国 (United States) 50 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

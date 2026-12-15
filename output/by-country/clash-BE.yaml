@@ -4,25 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 泰国 (Thailand) 01 - Jewell
-  server: 43.152.242.198
+- name: 🇧🇪 比利时 (Belgium) 01 - Jewell
+  server: 82.152.192.110
   udp: true
-  port: 39796
+  port: 1270
   type: vmess
-  uuid: e30edbbd-c5cf-4547-ec6b-4496a7fa643f
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 泰国 (Thailand) 01 - Jewell
+  - 🇧🇪 比利时 (Belgium) 01 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 泰国 (Thailand) 01 - Jewell
+  - 🇧🇪 比利时 (Belgium) 01 - Jewell
 rules:
 - MATCH,PROXIES

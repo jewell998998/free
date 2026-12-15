@@ -4,39 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 R43 - Jewell
-  server: peaceful-lamprey.otter826.click
+- name: 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
+  server: 47.242.116.137
   udp: true
-  port: 443
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
-  server: 210.0.244.253
-  udp: true
-  port: 443
-  type: vless
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-  tls: true
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  servername: cloudflare.com
-  client-fingerprint: firefox
+  port: 10612
+  type: ss
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 R43 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 R43 - Jewell
-  - 🇭🇰 中国香港 (Hong Kong) 02 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
 rules:
 - MATCH,PROXIES

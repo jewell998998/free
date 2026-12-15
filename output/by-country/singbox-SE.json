@@ -6,37 +6,47 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - Jewell",
-      "server": "37.228.117.66",
+      "server": "109.66.98.59",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "uuid": "90b92c89-a06d-4e83-8ea9-75f95bdb3824",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "city-notes.ru",
+        "server_name": "e9cc2et.se-p1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "short_id": "0ce2fa2646efd228"
+          "public_key": "I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc",
+          "short_id": "174f04d72624a174"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 R63 - Jewell",
+      "server": "45.159.13.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 瑞典 (Sweden) 01 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 01 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 02 R63 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 瑞典 (Sweden) 01 - Jewell"
+        "🇸🇪 瑞典 (Sweden) 01 - Jewell",
+        "🇸🇪 瑞典 (Sweden) 02 R63 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

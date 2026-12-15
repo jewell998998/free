@@ -5,6 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - Jewell
+  server: 31.58.212.10
+  udp: true
+  port: 443
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 02 - Jewell
+  server: 31.58.212.162
+  udp: true
+  port: 443
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 03 - Jewell
   server: 31.59.169.173
   udp: true
   port: 443
@@ -19,34 +45,8 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇦🇪 阿联酋 (UAE) 02 - Jewell
-  server: 31.58.212.10
-  udp: true
-  port: 443
-  type: vless
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: eng.milas.top
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 03 - Jewell
-  server: 78.40.197.42
-  udp: true
-  port: 443
-  type: vless
-  uuid: 1faed7da-db1b-43e6-a5c6-9d765c230c22
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: 99b8d353e73e0b27
-  servername: www.blokker.nl
-  client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 04 - Jewell
-  server: 217.60.132.11
+  server: 217.60.132.14
   udp: true
   port: 443
   type: vless
@@ -58,6 +58,19 @@ proxies:
     short-id: c787e06189a11366
   servername: fra.milas.top
   client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 05 - Jewell
+  server: 217.60.132.11
+  udp: true
+  port: 443
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,6 +80,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - Jewell
   - 🇦🇪 阿联酋 (UAE) 03 - Jewell
   - 🇦🇪 阿联酋 (UAE) 04 - Jewell
+  - 🇦🇪 阿联酋 (UAE) 05 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -76,5 +90,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - Jewell
   - 🇦🇪 阿联酋 (UAE) 03 - Jewell
   - 🇦🇪 阿联酋 (UAE) 04 - Jewell
+  - 🇦🇪 阿联酋 (UAE) 05 - Jewell
 rules:
 - MATCH,PROXIES

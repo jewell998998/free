@@ -6,29 +6,30 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 01 - Jewell",
-      "server": "64.188.98.2",
-      "server_port": 8444,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 - Jewell",
       "server": "67.159.56.5",
       "server_port": 8388,
       "method": "chacha20-ietf-poly1305",
       "password": "~4HT,}bC@heiRai"
     },
     {
-      "type": "hysteria2",
-      "tag": "🇬🇧 英国 (United Kingdom) 03 ⚠R - Jewell",
-      "server": "143.246.139.172",
-      "server_port": 1701,
-      "password": "NS7FURzCx_K7nfa50vG69q3qEUjgj5jy",
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 02 - Jewell",
+      "server": "lnd.onlysima.com",
+      "server_port": 443,
+      "uuid": "7fea49de-12e9-4a44-adf9-a3ada7ad0cfb",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ukprocom.lahey.one",
-        "insecure": false
+        "server_name": "lnd.onlysima.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4",
+          "short_id": ""
+        }
       }
     },
     {
@@ -37,8 +38,7 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 02 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 03 ⚠R - Jewell"
+        "🇬🇧 英国 (United Kingdom) 02 - Jewell"
       ]
     },
     {
@@ -46,8 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 02 - Jewell",
-        "🇬🇧 英国 (United Kingdom) 03 ⚠R - Jewell"
+        "🇬🇧 英国 (United Kingdom) 02 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

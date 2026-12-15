@@ -4,40 +4,35 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 01 - Jewell",
-      "server": "172.67.209.246",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 01 ⚠R - Jewell",
+      "server": "178.93.212.231",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
+        "server_name": "xmfhlpy.com",
         "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
-        "headers": {
-          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
-        }
       }
     },
     {
       "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 02 - Jewell",
-      "server": "rezblheru5ds.8cznx9eeukls.workers.dev",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
+      "server": "103.106.229.177",
+      "server_port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "tls": {
         "enabled": true,
-        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
-        "headers": {
-          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+          "short_id": "a51c3ccb2320024a"
         }
       }
     },
@@ -52,7 +47,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -65,19 +60,19 @@
       "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 04 - Jewell",
       "server": "103.106.229.177",
-      "server_port": 21001,
+      "server_port": 21002,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-          "short_id": "a51c3ccb2320024a"
+          "short_id": "d9a6b52e98121db2"
         }
       }
     },
@@ -92,7 +87,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -102,48 +97,26 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 06 - Jewell",
-      "server": "103.106.229.177",
-      "server_port": 21002,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-          "short_id": "d9a6b52e98121db2"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇦 加拿大 (Canada) 01 - Jewell",
+        "🇨🇦 加拿大 (Canada) 01 ⚠R - Jewell",
         "🇨🇦 加拿大 (Canada) 02 - Jewell",
         "🇨🇦 加拿大 (Canada) 03 - Jewell",
         "🇨🇦 加拿大 (Canada) 04 - Jewell",
-        "🇨🇦 加拿大 (Canada) 05 - Jewell",
-        "🇨🇦 加拿大 (Canada) 06 - Jewell"
+        "🇨🇦 加拿大 (Canada) 05 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇦 加拿大 (Canada) 01 - Jewell",
+        "🇨🇦 加拿大 (Canada) 01 ⚠R - Jewell",
         "🇨🇦 加拿大 (Canada) 02 - Jewell",
         "🇨🇦 加拿大 (Canada) 03 - Jewell",
         "🇨🇦 加拿大 (Canada) 04 - Jewell",
-        "🇨🇦 加拿大 (Canada) 05 - Jewell",
-        "🇨🇦 加拿大 (Canada) 06 - Jewell"
+        "🇨🇦 加拿大 (Canada) 05 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,24 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 - Jewell
-  server: trtn.fusetea.ir
+- name: 🇹🇭 泰国 (Thailand) 01 - Jewell
+  server: 43.152.242.198
   udp: true
-  port: 4050
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+  port: 39796
+  type: vmess
+  uuid: e30edbbd-c5cf-4547-ec6b-4496a7fa643f
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 - Jewell
+  - 🇹🇭 泰国 (Thailand) 01 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 - Jewell
+  - 🇹🇭 泰国 (Thailand) 01 - Jewell
 rules:
 - MATCH,PROXIES

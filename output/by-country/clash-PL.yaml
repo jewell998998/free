@@ -5,15 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - Jewell
-  server: 89.111.141.132
+  server: 31.59.159.24
   udp: true
-  port: 9445
-  type: hysteria2
-  password: 2WfsTR3PvPGMllVw6fhDy9CHEr9T3ciH7a7W8g
-  sni: aiapi.aiagenfordocru.ru
-  skip-cert-verify: false
+  port: 443
+  type: vless
+  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 02 - Jewell
-  server: 31.59.159.29
+  server: 31.59.159.20
   udp: true
   port: 443
   type: vless
@@ -26,7 +31,7 @@ proxies:
   servername: plk.milas.click
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 03 - Jewell
-  server: 31.59.159.28
+  server: 31.59.159.22
   udp: true
   port: 443
   type: vless
@@ -37,21 +42,8 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04 - Jewell
-  server: 31.59.159.27
-  udp: true
-  port: 443
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 05 - Jewell
+- name: 🇵🇱 波兰 (Poland) 04 - Jewell
   server: 31.59.159.25
   udp: true
   port: 443
@@ -63,34 +55,21 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 06 - Jewell
-  server: plk.milas.click
-  udp: true
-  port: 443
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 07 - Jewell
-  server: plk.milas.click
-  udp: true
-  port: 443
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 - Jewell
+- name: 🇵🇱 波兰 (Poland) 05 - Jewell
+  server: 31.59.159.27
+  udp: true
+  port: 443
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: random
+- name: 🇵🇱 波兰 (Poland) 06 - Jewell
   server: 82.40.62.137
   udp: true
   port: 8443
@@ -103,32 +82,71 @@ proxies:
     short-id: 52c92aac1925af3b
   servername: pl.illusion-vpn.ru
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 09 - Jewell
-  server: 188.130.139.13
-  udp: true
-  port: 8506
-  type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: figuno.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 10 - Jewell
-  server: dc56f0g.pl6.hopnode.icu
+- name: 🇵🇱 波兰 (Poland) 07 - Jewell
+  server: 31.59.159.21
   udp: true
   port: 443
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: random
+- name: 🇵🇱 波兰 (Poland) 08 - Jewell
+  server: 31.59.159.28
+  udp: true
+  port: 443
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 09 - Jewell
+  server: plk.milas.click
+  udp: true
+  port: 443
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 10 - Jewell
+  server: plk.milas.click
+  udp: true
+  port: 443
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f285e2f0f29d
+- name: 🇵🇱 波兰 (Poland) 11 - Jewell
+  server: 31.59.159.30
+  udp: true
+  port: 443
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -144,6 +162,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 08 - Jewell
   - 🇵🇱 波兰 (Poland) 09 - Jewell
   - 🇵🇱 波兰 (Poland) 10 - Jewell
+  - 🇵🇱 波兰 (Poland) 11 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -159,5 +178,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 08 - Jewell
   - 🇵🇱 波兰 (Poland) 09 - Jewell
   - 🇵🇱 波兰 (Poland) 10 - Jewell
+  - 🇵🇱 波兰 (Poland) 11 - Jewell
 rules:
 - MATCH,PROXIES

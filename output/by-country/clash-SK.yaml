@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇷 希腊 (Greece) 01 R63 - Jewell
-  server: 82.47.179.24
+- name: 🇸🇰 斯洛伐克 (Slovakia) 01 R63 - Jewell
+  server: 178.83.150.6
   udp: true
   port: 11371
   type: vmess
@@ -15,8 +15,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇷 希腊 (Greece) 02 R63 - Jewell
-  server: 82.47.179.25
+- name: 🇸🇰 斯洛伐克 (Slovakia) 02 R63 - Jewell
+  server: 178.83.150.7
   udp: true
   port: 52014
   type: vless
@@ -27,20 +27,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇷 希腊 (Greece) 01 R63 - Jewell
-  - 🇬🇷 希腊 (Greece) 02 R63 - Jewell
+  - 🇸🇰 斯洛伐克 (Slovakia) 01 R63 - Jewell
+  - 🇸🇰 斯洛伐克 (Slovakia) 02 R63 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇷 希腊 (Greece) 01 R63 - Jewell
-  - 🇬🇷 希腊 (Greece) 02 R63 - Jewell
+  - 🇸🇰 斯洛伐克 (Slovakia) 01 R63 - Jewell
+  - 🇸🇰 斯洛伐克 (Slovakia) 02 R63 - Jewell
 rules:
 - MATCH,PROXIES

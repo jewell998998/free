@@ -16,6 +16,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 02 R63 - Jewell
+  server: 82.40.51.17
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇴 挪威 (Norway) 03 R63 - Jewell
   server: 82.40.51.16
   udp: true
   port: 52014
@@ -27,7 +38,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇳🇴 挪威 (Norway) 01 R63 - Jewell
   - 🇳🇴 挪威 (Norway) 02 R63 - Jewell
+  - 🇳🇴 挪威 (Norway) 03 R63 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇳🇴 挪威 (Norway) 01 R63 - Jewell
   - 🇳🇴 挪威 (Norway) 02 R63 - Jewell
+  - 🇳🇴 挪威 (Norway) 03 R63 - Jewell
 rules:
 - MATCH,PROXIES

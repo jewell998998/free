@@ -23,9 +23,9 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 03 - Jewell
-  server: 46.105.222.155
+  server: 91.134.35.39
   udp: true
-  port: 1270
+  port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -34,7 +34,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 04 - Jewell
-  server: 46.105.222.157
+  server: 46.105.222.155
   udp: true
   port: 1270
   type: vmess
@@ -56,7 +56,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 06 - Jewell
-  server: 46.105.222.153
+  server: 91.134.35.106
   udp: true
   port: 1270
   type: vmess
@@ -67,7 +67,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 07 - Jewell
-  server: 91.134.35.72
+  server: 91.134.54.237
   udp: true
   port: 1270
   type: vmess
@@ -78,7 +78,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 08 - Jewell
-  server: 162.19.82.57
+  server: 46.105.222.153
+  udp: true
+  port: 8443
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: ''
+- name: 🇫🇷 法国 (France) 09 - Jewell
+  server: 91.134.35.72
   udp: true
   port: 1270
   type: vmess
@@ -88,7 +101,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 09 - Jewell
+- name: 🇫🇷 法国 (France) 10 - Jewell
+  server: 82.25.63.64
+  udp: true
+  port: 443
+  type: vless
+  uuid: 035751c7-260e-5884-aba8-9f50273e0830
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jgDs6wm8w5FODCzLSawgKBkHSAyqUIf_mlKtOcij7zk
+    short-id: b08d1e33
+  servername: www.univ-amu.fr
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 11 - Jewell
   server: 169.58.236.100
   udp: true
   port: 443
@@ -100,6 +126,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless-ws
+    headers:
+      Host: testas.hspro.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,6 +142,8 @@ proxy-groups:
   - 🇫🇷 法国 (France) 07 - Jewell
   - 🇫🇷 法国 (France) 08 - Jewell
   - 🇫🇷 法国 (France) 09 - Jewell
+  - 🇫🇷 法国 (France) 10 - Jewell
+  - 🇫🇷 法国 (France) 11 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -128,5 +158,7 @@ proxy-groups:
   - 🇫🇷 法国 (France) 07 - Jewell
   - 🇫🇷 法国 (France) 08 - Jewell
   - 🇫🇷 法国 (France) 09 - Jewell
+  - 🇫🇷 法国 (France) 10 - Jewell
+  - 🇫🇷 法国 (France) 11 - Jewell
 rules:
 - MATCH,PROXIES

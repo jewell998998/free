@@ -5,21 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 - Jewell
-  server: 82.24.145.31
+  server: 195.206.235.232
   udp: true
   port: 443
   type: vless
-  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   reality-opts:
-    public-key: Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY
-    short-id: b562c58e1a4c8839
-  servername: 64fcdag.nl28.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 320cf91358c1
-- name: 🇳🇱 荷兰 (Netherlands) 02 R57 - Jewell
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: random
+- name: 🇳🇱 荷兰 (Netherlands) 02 - Jewell
+  server: 82.38.31.79
+  udp: true
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 03 R57 - Jewell
   server: 188.166.109.59
   udp: true
   port: 52014
@@ -31,8 +35,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 03 - Jewell
+  client-fingerprint: ''
+- name: 🇳🇱 荷兰 (Netherlands) 04 R53 - Jewell
+  server: 217.217.212.52
+  udp: true
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 05 - Jewell
   server: 31.59.197.17
   udp: true
   port: 443
@@ -45,7 +62,57 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: nld.milas.click
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 04 R57 - Jewell
+- name: 🇳🇱 荷兰 (Netherlands) 06 - Jewell
+  server: 1c.hlclub.tech
+  udp: true
+  port: 27020
+  type: vless
+  uuid: d199d953-be71-4e19-807b-7df54286733f
+  tls: true
+  reality-opts:
+    public-key: XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA
+    short-id: 555ac69b22424282
+  servername: 1c.hlclub.tech
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇱 荷兰 (Netherlands) 07 - Jewell
+  server: 13.141.37.181
+  udp: true
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- name: 🇳🇱 荷兰 (Netherlands) 08 R49 - Jewell
+  server: vip12.farvyboy.ir
+  udp: true
+  port: 39182
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: TUBNn9B/0qyKsCHPhcDXQxk3MCEXT4P9ZfcSAKRB6ug=:XSIhH96GHmznuDSqHAGxAFdIvl/FtQQqNZf8pzBanf0=
+- name: 🇳🇱 荷兰 (Netherlands) 09 - Jewell
+  server: 31.59.197.10
+  udp: true
+  port: 443
+  type: vless
+  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
+    short-id: 4fa44664f6a566d3
+  servername: nld.milas.click
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 10 R57 - Jewell
   server: 188.166.109.59
   udp: true
   port: 8443
@@ -58,12 +125,12 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
   client-fingerprint: random
-- name: 🇳🇱 荷兰 (Netherlands) 05 - Jewell
-  server: 31.59.197.38
+- name: 🇳🇱 荷兰 (Netherlands) 11 - Jewell
+  server: 31.59.197.58
   udp: true
   port: 443
   type: vless
-  uuid: ce60038e-92df-41ab-8a8b-91ae2bd16c04
+  uuid: 532f1424-1d3b-45bf-974d-6376671dad1d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -71,72 +138,64 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: nld.milas.click
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 06 - Jewell
-  server: 48.102.167.68
+- name: 🇳🇱 荷兰 (Netherlands) 12 - Jewell
+  server: 91.238.123.35
   udp: true
   port: 443
   type: vless
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  flow: xtls-rprx-vision
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   tls: true
   reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-    short-id: b79e34c67850ba15
-  servername: www.asus.com
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 07 - Jewell
-  server: 91.132.190.191
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 13 R50 - Jewell
+  server: 95.155.131.114
   udp: true
-  port: 443
-  type: vless
-  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
-  flow: xtls-rprx-vision
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
-    short-id: 793396d68d218397
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 08 - Jewell
-  server: 195.206.235.74
-  udp: true
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-    short-id: 6d289ff0f47c0aac
-  servername: 961ec0g.nl13.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7d5abcd7d8a1
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 02 R57 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 03 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 04 R57 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 02 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 03 R57 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 04 R53 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 05 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 06 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 07 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 08 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 08 R49 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 09 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 10 R57 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 11 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 12 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 13 R50 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 02 R57 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 03 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 04 R57 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 02 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 03 R57 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 04 R53 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 05 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 06 - Jewell
   - 🇳🇱 荷兰 (Netherlands) 07 - Jewell
-  - 🇳🇱 荷兰 (Netherlands) 08 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 08 R49 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 09 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 10 R57 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 11 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 12 - Jewell
+  - 🇳🇱 荷兰 (Netherlands) 13 R50 - Jewell
 rules:
 - MATCH,PROXIES

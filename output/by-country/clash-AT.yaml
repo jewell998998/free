@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇺 匈牙利 (Hungary) 01 R63 - Jewell
-  server: 212.11.29.35
+- name: 🇦🇹 奥地利 (Austria) 01 - Jewell
+  server: 31.77.117.17
   udp: true
   port: 1270
   type: vmess
@@ -20,12 +20,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇺 匈牙利 (Hungary) 01 R63 - Jewell
+  - 🇦🇹 奥地利 (Austria) 01 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇺 匈牙利 (Hungary) 01 R63 - Jewell
+  - 🇦🇹 奥地利 (Austria) 01 - Jewell
 rules:
 - MATCH,PROXIES

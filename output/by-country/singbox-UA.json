@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 01 - Jewell",
-      "server": "8.213.215.69",
-      "server_port": 53612,
-      "uuid": "7128f6c8-785b-4b6e-ea19-c54334e36341",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/111"
-      }
+      "type": "shadowsocks",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 01 R63 - Jewell",
+      "server": "178.94.237.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 - Jewell"
+        "🇺🇦 乌克兰 (Ukraine) 01 R63 - Jewell"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 - Jewell"
+        "🇺🇦 乌克兰 (Ukraine) 01 R63 - Jewell"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

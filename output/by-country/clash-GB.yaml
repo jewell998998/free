@@ -5,24 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - Jewell
+  server: 64.188.98.2
+  udp: true
+  port: 8444
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
+- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
   server: 67.159.56.5
   udp: true
   port: 8388
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ~4HT,}bC@heiRai
-- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
-  server: lnd.onlysima.com
+- name: 🇬🇧 英国 (United Kingdom) 03 R63 - Jewell
+  server: 57.128.164.21
+  udp: true
+  port: 80
+  type: vmess
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+- name: 🇬🇧 英国 (United Kingdom) 04 R55 - Jewell
+  server: uk01a.anyco.vip
   udp: true
   port: 443
-  type: vless
-  uuid: 7fea49de-12e9-4a44-adf9-a3ada7ad0cfb
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4
-  servername: lnd.onlysima.com
-  client-fingerprint: ''
+  servername: uk01a.anyco.vip
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +54,8 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 03 R63 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 R55 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -37,5 +63,7 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
   - 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 03 R63 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 04 R55 - Jewell
 rules:
 - MATCH,PROXIES

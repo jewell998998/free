@@ -5,7 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 比利时 (Belgium) 01 - Jewell
-  server: 82.152.192.110
+  server: 82.152.192.64
+  udp: true
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 02 - Jewell
+  server: 82.152.192.38
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 03 - Jewell
+  server: 82.152.192.21
+  udp: true
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 04 - Jewell
+  server: 82.152.192.233
   udp: true
   port: 1270
   type: vmess
@@ -21,11 +54,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇧🇪 比利时 (Belgium) 01 - Jewell
+  - 🇧🇪 比利时 (Belgium) 02 - Jewell
+  - 🇧🇪 比利时 (Belgium) 03 - Jewell
+  - 🇧🇪 比利时 (Belgium) 04 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇧🇪 比利时 (Belgium) 01 - Jewell
+  - 🇧🇪 比利时 (Belgium) 02 - Jewell
+  - 🇧🇪 比利时 (Belgium) 03 - Jewell
+  - 🇧🇪 比利时 (Belgium) 04 - Jewell
 rules:
 - MATCH,PROXIES

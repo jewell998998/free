@@ -4,24 +4,62 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
-  server: 47.242.116.137
+- name: 🇭🇰 中国香港 (Hong Kong) 01 R63 - Jewell
+  server: 151.247.44.9
   udp: true
-  port: 10612
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 02 R63 - Jewell
+  server: 151.247.44.8
+  udp: true
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 03 R63 - Jewell
+  server: 151.247.44.7
+  udp: true
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 04 R43 - Jewell
+  server: 185.14.47.138
+  udp: true
+  port: 443
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 01 R63 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 R63 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 04 R43 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 01 R63 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 02 R63 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 03 R63 - Jewell
+  - 🇭🇰 中国香港 (Hong Kong) 04 R43 - Jewell
 rules:
 - MATCH,PROXIES

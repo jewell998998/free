@@ -4,20 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 - Jewell
-  server: 103.137.215.121
+- name: 🇯🇵 日本 (Japan) 01 R63 - Jewell
+  server: 163.8.44.9
+  udp: true
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 02 R43 - Jewell
+  server: 94.177.131.173
   udp: true
   port: 443
-  type: vless
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 02 - Jewell
+  type: trojan
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 03 - Jewell
   server: 38.207.136.179
   udp: true
   port: 443
@@ -29,24 +31,38 @@ proxies:
     public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
     short-id: e60808a5876b245d
   servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 03 R43 - Jewell
-  server: 94.177.131.173
-  udp: true
-  port: 443
-  type: trojan
-  password: UX82473651
-  sni: logical-kodiak.otter826.click
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇯🇵 日本 (Japan) 04 - Jewell
-  server: oracle.fuxe-source.top
+  server: 103.137.215.121
   udp: true
   port: 443
-  type: hysteria2
-  password: FuxeHy2_2026Pass
-  sni: oracle.fuxe-source.top
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 05 R55 - Jewell
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 05 R41 - Jewell
+  server: 45.63.127.213
+  udp: true
+  port: 443
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  tls: true
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 06 R55 - Jewell
   server: 139.162.91.235
   udp: true
   port: 443
@@ -61,6 +77,72 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
+- name: 🇯🇵 日本 (Japan) 07 R55 - Jewell
+  server: 139.162.91.247
+  udp: true
+  port: 443
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 08 R55 - Jewell
+  server: 139.162.91.209
+  udp: true
+  port: 443
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 09 R55 - Jewell
+  server: 139.162.91.137
+  udp: true
+  port: 443
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 10 R55 - Jewell
+  server: 139.162.91.182
+  udp: true
+  port: 443
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
     headers:
       Host: itunes.apple.com
 proxy-groups:
@@ -68,20 +150,30 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 - Jewell
-  - 🇯🇵 日本 (Japan) 02 - Jewell
-  - 🇯🇵 日本 (Japan) 03 R43 - Jewell
+  - 🇯🇵 日本 (Japan) 01 R63 - Jewell
+  - 🇯🇵 日本 (Japan) 02 R43 - Jewell
+  - 🇯🇵 日本 (Japan) 03 - Jewell
   - 🇯🇵 日本 (Japan) 04 - Jewell
-  - 🇯🇵 日本 (Japan) 05 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 05 R41 - Jewell
+  - 🇯🇵 日本 (Japan) 06 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 07 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 08 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 09 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 10 R55 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 - Jewell
-  - 🇯🇵 日本 (Japan) 02 - Jewell
-  - 🇯🇵 日本 (Japan) 03 R43 - Jewell
+  - 🇯🇵 日本 (Japan) 01 R63 - Jewell
+  - 🇯🇵 日本 (Japan) 02 R43 - Jewell
+  - 🇯🇵 日本 (Japan) 03 - Jewell
   - 🇯🇵 日本 (Japan) 04 - Jewell
-  - 🇯🇵 日本 (Japan) 05 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 05 R41 - Jewell
+  - 🇯🇵 日本 (Japan) 06 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 07 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 08 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 09 R55 - Jewell
+  - 🇯🇵 日本 (Japan) 10 R55 - Jewell
 rules:
 - MATCH,PROXIES

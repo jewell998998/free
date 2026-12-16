@@ -5,12 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - Jewell
-  server: 65.109.182.74
+  server: ru25.addonway.top
   udp: true
-  port: 8585
+  port: 443
   type: vless
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  uuid: 703911ba-0247-474b-bd58-61a6a7ac1c4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7FHkLyvjMXLuRv_BUv5ZMcj-Ik73-x0q6Uy0X6EjLxY
+    short-id: cf87d86271b63fcb
+  servername: ru25.addonway.top
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02 - Jewell
+  server: 65.109.187.2
+  udp: true
+  port: 443
+  type: vless
+  uuid: 894bfb03-ccd6-46b8-bc62-42a081b3e539
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cd6-46b8-b-fi-d.pclients.de
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - Jewell
   server: 109.172.54.170
   udp: true
   port: 8443
@@ -22,7 +40,7 @@ proxies:
     public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc
     short-id: 36a7c1d53916950c
   servername: fi.illusion-vpn.ru
-  client-fingerprint: ''
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +48,7 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - Jewell
   - 🇫🇮 芬兰 (Finland) 02 - Jewell
+  - 🇫🇮 芬兰 (Finland) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -37,5 +56,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - Jewell
   - 🇫🇮 芬兰 (Finland) 02 - Jewell
+  - 🇫🇮 芬兰 (Finland) 03 - Jewell
 rules:
 - MATCH,PROXIES

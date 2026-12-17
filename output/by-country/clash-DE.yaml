@@ -5,120 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - Jewell
-  server: 31.77.10.49
+  server: 64.204.147.207
   udp: true
-  port: 443
-  type: vless
-  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
-    short-id: b7f1063a40
-  servername: www.nvidia.com
-  client-fingerprint: chrome
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 02 - Jewell
-  server: 82.153.62.154
+  server: 64.204.147.198
   udp: true
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 03 R52 - Jewell
-  server: 151.242.31.162
+- name: 🇩🇪 德国 (Germany) 03 - Jewell
+  server: 64.204.147.180
   udp: true
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 04 R52 - Jewell
-  server: 151.242.31.171
-  udp: true
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 05 R45 - Jewell
-  server: 57.129.113.16
-  udp: true
-  port: 8388
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 06 ⚠R - Jewell
-  server: 95.177.109.37
-  udp: true
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 07 - Jewell
-  server: 31.58.118.183
-  udp: true
-  port: 443
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 08 - Jewell
-  server: 144.31.63.56
-  udp: true
-  port: 8444
-  type: vless
-  uuid: 5e310fae-5cf6-4643-b6a2-953717cd35e8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM
-    short-id: 565fe1
-  servername: anima.ragnarok-it.ru
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 09 - Jewell
-  server: 64.204.147.150
-  udp: true
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 10 - Jewell
-  server: 217.216.243.8
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 11 - Jewell
-  server: 64.204.147.124
-  udp: true
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 12 - Jewell
-  server: 64.204.147.96
-  udp: true
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -126,16 +32,7 @@ proxy-groups:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 - Jewell
   - 🇩🇪 德国 (Germany) 02 - Jewell
-  - 🇩🇪 德国 (Germany) 03 R52 - Jewell
-  - 🇩🇪 德国 (Germany) 04 R52 - Jewell
-  - 🇩🇪 德国 (Germany) 05 R45 - Jewell
-  - 🇩🇪 德国 (Germany) 06 ⚠R - Jewell
-  - 🇩🇪 德国 (Germany) 07 - Jewell
-  - 🇩🇪 德国 (Germany) 08 - Jewell
-  - 🇩🇪 德国 (Germany) 09 - Jewell
-  - 🇩🇪 德国 (Germany) 10 - Jewell
-  - 🇩🇪 德国 (Germany) 11 - Jewell
-  - 🇩🇪 德国 (Germany) 12 - Jewell
+  - 🇩🇪 德国 (Germany) 03 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -143,15 +40,6 @@ proxy-groups:
   proxies:
   - 🇩🇪 德国 (Germany) 01 - Jewell
   - 🇩🇪 德国 (Germany) 02 - Jewell
-  - 🇩🇪 德国 (Germany) 03 R52 - Jewell
-  - 🇩🇪 德国 (Germany) 04 R52 - Jewell
-  - 🇩🇪 德国 (Germany) 05 R45 - Jewell
-  - 🇩🇪 德国 (Germany) 06 ⚠R - Jewell
-  - 🇩🇪 德国 (Germany) 07 - Jewell
-  - 🇩🇪 德国 (Germany) 08 - Jewell
-  - 🇩🇪 德国 (Germany) 09 - Jewell
-  - 🇩🇪 德国 (Germany) 10 - Jewell
-  - 🇩🇪 德国 (Germany) 11 - Jewell
-  - 🇩🇪 德国 (Germany) 12 - Jewell
+  - 🇩🇪 德国 (Germany) 03 - Jewell
 rules:
 - MATCH,PROXIES

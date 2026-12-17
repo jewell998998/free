@@ -5,92 +5,81 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - Jewell
-  server: 64.188.98.2
+  server: 172.67.130.187
   udp: true
-  port: 8444
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
-- name: 🇬🇧 英国 (United Kingdom) 02 R73 - Jewell
-  server: 38.114.120.212
-  udp: true
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 2053
+  type: vless
+  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
   tls: true
-  servername: xmfhlpy.com
+  servername: FaNs.livErpoOl.qZZ.io
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
-  server: 67.159.56.5
-  udp: true
-  port: 8388
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ~4HT,}bC@heiRai
-- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  server: lnd.onlysima.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZXlpMnFWRURmWkp5ZCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: fans.liverpool.qzz.io
+- name: 🇬🇧 英国 (United Kingdom) 02 - Jewell
+  server: 172.67.235.78
   udp: true
   port: 443
   type: vless
-  uuid: 7fea49de-12e9-4a44-adf9-a3ada7ad0cfb
-  flow: xtls-rprx-vision
+  uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
   tls: true
-  reality-opts:
-    public-key: b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4
-  servername: lnd.onlysima.com
-  client-fingerprint: ''
-- name: 🇬🇧 英国 (United Kingdom) 05 R63 - Jewell
-  server: 57.128.164.21
-  udp: true
-  port: 80
-  type: vmess
-  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
-  alterId: 0
-  cipher: auto
+  servername: web-flow-263808-gw.poryya22o.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /d3d3LmlyYW5ob3N0LmNvbQ==
+    path: /1e0b190b5bbf9d36
     headers:
-      Host: https.http.www.net.com.ramseyv2.ir.
-- name: 🇬🇧 英国 (United Kingdom) 06 R55 - Jewell
-  server: uk01a.anyco.vip
+      Host: web-flow-263808-gw.poryya22o.workers.dev
+- name: 🇬🇧 英国 (United Kingdom) 03 - Jewell
+  server: 172.66.47.45
   udp: true
   port: 443
-  type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
   tls: true
-  servername: uk01a.anyco.vip
+  servername: ezaccess-project-f62c30.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
+- name: 🇬🇧 英国 (United Kingdom) 04 - Jewell
+  server: 104.21.84.217
+  udp: true
+  port: 443
+  type: vless
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  tls: true
+  servername: ws.holograms.media
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ccLS/fsldse_192.m3u8
+    path: /ws
     headers:
-      Host: www.bing.com
+      Host: ws.holograms.media
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 02 R73 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 05 R63 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 R55 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 02 R73 - Jewell
+  - 🇬🇧 英国 (United Kingdom) 02 - Jewell
   - 🇬🇧 英国 (United Kingdom) 03 - Jewell
   - 🇬🇧 英国 (United Kingdom) 04 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 05 R63 - Jewell
-  - 🇬🇧 英国 (United Kingdom) 06 R55 - Jewell
 rules:
 - MATCH,PROXIES

@@ -15,45 +15,11 @@ proxies:
 - name: 🇸🇬 新加坡 (Singapore) 02 - Jewell
   server: 158.178.239.36
   udp: true
-  port: 46236
+  port: 63360
   type: vmess
-  uuid: 056cbc6a-8a51-4d1d-b825-555f4a269f64
+  uuid: 2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 03 - Jewell
-  server: 178.83.114.78
-  udp: true
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 04 - Jewell
-  server: 168.138.161.153
-  udp: true
-  port: 16435
-  type: hysteria2
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 05 - Jewell
-  server: 45.135.228.80
-  udp: true
-  port: 443
-  type: trojan
-  password: UX82473651
-  sni: faithful-lemming.otter826.click
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
-  server: 68.183.235.240
-  udp: true
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,10 +27,6 @@ proxy-groups:
   - AUTO
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
   - 🇸🇬 新加坡 (Singapore) 02 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 03 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,9 +34,5 @@ proxy-groups:
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01 - Jewell
   - 🇸🇬 新加坡 (Singapore) 02 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 03 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 04 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 05 - Jewell
-  - 🇸🇬 新加坡 (Singapore) 06 R49 - Jewell
 rules:
 - MATCH,PROXIES

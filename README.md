@@ -10,9 +10,9 @@
 
 | 客户端 / 格式类型 | 节点总数 | 免翻 CDN 订阅直链 (国内直连) | 官方原生 Raw 直链 (开启代理) |
 | :--- | :---: | :--- | :--- |
-| 🚀 **Clash (YAML 格式)** | `200` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/clash.yaml?v=1797652183) | [官方 Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/clash.yaml?v=1797652183) |
-| ⚡ **V2RayN (Base64 格式)** | `200` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/v2ray.txt?v=1797652183) | [官方 Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/v2ray.txt?v=1797652183) |
-| 📦 **sing-box (JSON 格式)** | `200` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/singbox.json?v=1797652183) | [官方 Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/singbox.json?v=1797652183) |
+| 🚀 **Clash (YAML 格式)** | `200` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/clash.yaml?v=1797681082) | [官方 Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/clash.yaml?v=1797681082) |
+| ⚡ **V2RayN (Base64 格式)** | `200` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/v2ray.txt?v=1797681082) | [官方 Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/v2ray.txt?v=1797681082) |
+| 📦 **sing-box (JSON 格式)** | `200` | [免翻 CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/singbox.json?v=1797681082) | [官方 Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/singbox.json?v=1797681082) |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 家宽地区 | 节点数 | V2RayN 专属订阅 | Clash 专属订阅 | sing-box 专属订阅 |
 | :--- | :---: | :---: | :---: | :---: |
-| 🇺🇸 美国 (United States) | 1 | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/residential-by-country/US.txt?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/residential-by-country/US.txt?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/residential-by-country/clash-US.yaml?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/residential-by-country/clash-US.yaml?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/residential-by-country/singbox-US.json?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/residential-by-country/singbox-US.json?v=1797652183) |
+| 暂无可用节点 | 0 | - | - | - |
 
 ---
 
@@ -30,9 +30,9 @@
 
 | 地区/国家 | 节点数 | V2RayN 专属订阅 | Clash 专属订阅 | sing-box 专属订阅 |
 | :--- | :---: | :---: | :---: | :---: |
-| 🇺🇸 美国 (United States) | 183 | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/US.txt?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/US.txt?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/clash-US.yaml?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/clash-US.yaml?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/singbox-US.json?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/singbox-US.json?v=1797652183) |
-| 🇨🇦 加拿大 (Canada) | 15 | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/CA.txt?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/CA.txt?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/clash-CA.yaml?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/clash-CA.yaml?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/singbox-CA.json?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/singbox-CA.json?v=1797652183) |
-| 🇲🇽 墨西哥 (Mexico) | 1 | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/MX.txt?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/MX.txt?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/clash-MX.yaml?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/clash-MX.yaml?v=1797652183) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/singbox-MX.json?v=1797652183) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/singbox-MX.json?v=1797652183) |
+| 🇺🇸 美国 (United States) | 181 | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/US.txt?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/US.txt?v=1797681082) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/clash-US.yaml?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/clash-US.yaml?v=1797681082) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/singbox-US.json?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/singbox-US.json?v=1797681082) |
+| 🇨🇦 加拿大 (Canada) | 18 | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/CA.txt?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/CA.txt?v=1797681082) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/clash-CA.yaml?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/clash-CA.yaml?v=1797681082) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/singbox-CA.json?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/singbox-CA.json?v=1797681082) |
+| 🇲🇽 墨西哥 (Mexico) | 1 | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/MX.txt?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/MX.txt?v=1797681082) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/clash-MX.yaml?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/clash-MX.yaml?v=1797681082) | [CDN 直链](https://cdn.jsdelivr.net/gh/jewell998998/free@main/output/by-country/singbox-MX.json?v=1797681082) · [Raw 直链](https://raw.githubusercontent.com/jewell998998/free/main/output/by-country/singbox-MX.json?v=1797681082) |
 
 ---
 
